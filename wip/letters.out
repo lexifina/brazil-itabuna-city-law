@@ -1,1 +1,6 @@
-12 versions checked, 0 mismatches
+MISMATCH lei-2023-02629 2023-06-14: matched 1639/2589; next source: 'Art6ºOExecutivoregulamentaráapresenteLeinoprazode60sessentadiasacontardadatadesu'; unplaced: ['art-0006', 'art-0007', 'art-0008', 'art-0009']
+MISMATCH lei-2023-02626 2023-05-24: matched 1570/2579; next source: 'Art5ºFicaoPoderExecutivoMunicipalautorizadoaprocederasalteraçõesorçamentáriasnec'; unplaced: ['art-0005', 'art-0006', 'art-0007']
+MISMATCH lei-2023-02625 2023-05-24: matched 1092/4718; next source: 'CAPÍTULOIICondicionantesArt3ºParateracessoaobenefícioinstituídocomainclusãodoInd'; unplaced: ['art-0003', 'art-0004', 'art-0005', 'art-0006', 'art-0007']
+MISMATCH lei-2023-02621 2023-05-24: matched 1100/2878; next source: 'Art3ºParafinsdotratamentodadoporestaLeiàssociedadesuniprofissionaisoIMPOSTOSOBRE'; unplaced: ['art-0003', 'art-0004', 'art-0005', 'art-0006']
+MISMATCH lei-2023-02619 2023-03-20: matched 1795/3234; next source: 'Art6ºParapagamentodoprincipaljurostarifasbancáriasedemaisencargosfinanceirosedes'; unplaced: ['art-0006', 'art-0007', 'art-0008']
+7 versions checked, 5 mismatches
