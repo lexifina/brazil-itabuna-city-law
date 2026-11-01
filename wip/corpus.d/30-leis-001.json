@@ -1,0 +1,804 @@
+{
+ "country": {
+  "code": "BR-BA-ITABUNA",
+  "name": "Itabuna",
+  "slug": "brazil-itabuna-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Itabuna (SAPL)",
+   "email": "sapl@itabuna.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Itabuna, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "12 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-02759": {
+   "label": "Lei nº 2.759, de 30 de março de 2026",
+   "title": "Altera denominação de Secretarias Municipais, instituídas pela Lei Municipal n.º 2.755, de 02 de março de 2026 - Organização Administrativa do Poder Executivo do Município de Itabuna e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-31",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/1013",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-02758": {
+   "label": "Lei nº 2.758, de 30 de março de 2026",
+   "title": "Autoriza o Poder Executivo Municipal, proceder, no Orçamento Fiscal e da Seguridade Social do Município para o exercício de 2026, a TRANSPOSIÇÃO, mediante deslocamento de categorias de programação, no valor de R$5.188.300,00 (cinco milhões, cento e oitenta e oito mil e trezentos reais), na forma que indica e, dá outras providências",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-30",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/1012",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-02757": {
+   "label": "Lei nº 2.757, de 30 de março de 2026",
+   "title": "Autoriza a abertura de CRÉDITO ADICIONAL ESPECIAL e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-30",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/1011",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-02753": {
+   "label": "Lei nº 2.753, de 12 de janeiro de 2026",
+   "title": "Inclui livros de natureza histórico-cultural e de influência civilizatória, inclusive a Bíblia, como materiais de referência paradidática facultativa no âmbito da Rede Municipal de Ensino de Itabuna e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-01-12",
+   "published": "2026-01-16",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/1007",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02739": {
+   "label": "Lei nº 2.739, de 7 de novembro de 2025",
+   "title": "Dispõe sobre o atendimento prioritário aos CORRETORES DE IMÓVEIS no âmbito do Município de Itabuna e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-07",
+   "published": "2025-11-07",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/993",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02735": {
+   "label": "Lei nº 2.735, de 8 de outubro de 2025",
+   "title": "Autoriza o Poder Executivo Municipal a doar um imóvel pertencente ao Patrimônio Público Municipal ao Instituto Federal de Educação, Ciência e Tecnologia da Bahia - IFBA, bem como, alterar o Decreto nº 16.562 de 28/08/2025, para revogar a afetação da utilidade pública sobre o imóvel a ser doado e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-10-08",
+   "published": "2025-10-08",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/989",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02734": {
+   "label": "Lei nº 2.734, de 24 de setembro de 2025",
+   "title": "Dispõe sobre a denominação de via pública, na forma que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-24",
+   "published": "2025-09-24",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/988",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02733": {
+   "label": "Lei nº 2.733, de 23 de setembro de 2025",
+   "title": "Dispõe sobre o reconhecimento como de Utilidade Pública Municipal da entidade que indica e, dá outras providências",
+   "kind": "law",
+   "enacted": "2025-09-23",
+   "published": "2025-09-23",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/987",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02732": {
+   "label": "Lei nº 2.732, de 23 de setembro de 2025",
+   "title": "Dispõe sobre o reconhecimento de Utilidade Pública Municipal da entidade que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-23",
+   "published": "2025-09-23",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/986",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02731": {
+   "label": "Lei nº 2.731, de 10 de setembro de 2025",
+   "title": "Dispõe sobre a alteração da Lei Municipal nº. 2.344, de 30 de dezembro de 2015, na forma que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-10",
+   "published": "2025-09-22",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/985",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02730": {
+   "label": "Lei nº 2.730, de 10 de setembro de 2025",
+   "title": "Dispõe sobre a alteração da Lei Municipal nº. 2.178, de 21 de dezembro de 2010, na forma que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-10",
+   "published": "2025-09-22",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/984",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02716": {
+   "label": "Lei nº 2.716, de 9 de junho de 2025",
+   "title": "Prorroga o período de vigência do PLANO MUNICIPAL DE EDUCAÇÃO DE ITABUNA - PME e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-06-09",
+   "published": "2025-06-09",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/972",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-02759",
+   "short": "Lei 2759/2026",
+   "title": "Lei nº 2.759, de 30 de março de 2026",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/1013",
+   "first_law": "lei-2026-02759",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-31",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2026/1013/lei_2759.pdf",
+     "sha256": "bfa0b74ad8b0337c4aa5cb012e913c71fcd3779a158d78810412c09216166c4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.759, DE 30 DE MARÇO DE 2026 Altera denominação de Secretarias Municipais, instituídas pela Lei Municipal n.º 2.755, de 02 de março de 2026 - Organização Administrativa do Poder Executivo do Município de Itabuna e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Esta Lei dispõe sobre a inclusão e alteração de nomenclaturas de Secretarias Municipais, referidas na Lei Municipal n.º 2.750 de 23 de dezembro de 2025 - Estima a Receita e Fixa a Despesa do Orçamento Anual do Município de ITABUNA, para o Exercício Financeiro de 2026.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° As secretarias municipais referidas na lei citada no artigo anterior passarão a vigorar com a seguinte redação:\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. Caberá ao órgão competente da Administração Pública Municipal, promover as adequações necessárias para aplicação do disposto nesta lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A alteração de denominação promovida por esta lei, aplica-se aos atos normativos e administrativos vigentes, independentemente de alteração específica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5°. Esta lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 30 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.759, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-02758",
+   "short": "Lei 2758/2026",
+   "title": "Lei nº 2.758, de 30 de março de 2026",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/1012",
+   "first_law": "lei-2026-02758",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-30",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2026/1012/lei_2758.pdf",
+     "sha256": "f6aa27eef18192a933d1881d5beb2c035b411690cd1fce9501b93b737930118a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.758, DE 30 DE MARÇO DE 2026 Autoriza o Poder Executivo Municipal, proceder, no Orçamento Fiscal e da Seguridade Social do Município para o exercício de 2026, a TRANSPOSIÇÃO, mediante deslocamento de categorias de programação, no valor de R$5.188.300,00 (cinco milhões, cento e oitenta e oito mil e trezentos reais), na forma que indica e, dá outras providências O PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder no Orçamento Fiscal e da Seguridade Social do Município para o exercício de 2026, com base no art. 167 da Constituição Federal, a TRANSPOSIÇÃO, mediante deslocamento de categorias de programação no valor de R$5.188.300,00 (cinco milhões, cento e oitenta e oito mil e trezentos reais), a ser consignado na forma abaixo:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para realização da transposição discriminada no artigo anterior, serão utilizados os recursos referidos no art. 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, conforme discriminados a seguir:\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As modificações de Categorias de Programações Orçamentárias, decorrentes das transposições efetuadas por esta Lei, ficam consignadas à Estrutura de Custos dos Órgãos/Secretarias a que se referem e incorporadas ao Quadro de Detalhamento de Despesas das respectivas Unidades Orçamentárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Ficam alterados e atualizados os Anexos do Plano Plurianual 2026/2029, das Diretrizes Orçamentárias, em decorrência da transposição autorizada por esta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A transposição, autorizada por esta Lei, será incorporada ao Quadro de Detalhamento da Despesas (QDD) na referida Unidade.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Fica o setor de contabilidade municipal autorizado a efetuar os registros necessários à execução desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 30 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.758, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-02757",
+   "short": "Lei 2757/2026",
+   "title": "Lei nº 2.757, de 30 de março de 2026",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/1011",
+   "first_law": "lei-2026-02757",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-30",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2026/1011/lei_2757.pdf",
+     "sha256": "0b277ab76f2416b082a6f9d534c087385f0aa1fe681597f5df9979c4a856938e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.757, DE 30 DE MARÇO DE 2026 Autoriza a abertura de CRÉDITO ADICIONAL ESPECIAL e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a abrir CRÉDITO ADICIONAL ESPECIAL destinado à criação de Unidade Orçamentária, bem como ação orçamentária, a ser incorporada ao Programa de Trabalho das Unidades Orçamentárias, conforme detalhado abaixo:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para abertura do CRÉDITO ADICIONAL ESPECIAL discriminado na forma do disposto neste artigo, serão utilizados os recursos referidos no art. 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, abaixo discriminados:\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Fica o Poder Executivo autorizado a realizar abertura de crédito suplementar, bem como proceder alteração no Quadro de Detalhamento de Despesas - QDD, na referida ação orçamentária criada nos termos do art. 1° desta lei, nos limites estabelecidos na Lei Orçamentária Anual e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Ficam alterados e atualizados os Anexos do Plano Plurianual 2026/2029, e das Diretrizes Orçamentárias, em decorrência do Crédito Especial autorizado por esta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O Crédito Adicional Especial autorizado na forma do disposto nesta Lei, será incorporado ao Quadro de Detalhamento de Despesas (QDD) na referida Unidade.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 30 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.757, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-02753",
+   "short": "Lei 2753/2026",
+   "title": "Lei nº 2.753, de 12 de janeiro de 2026",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/1007",
+   "first_law": "lei-2026-02753",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-16",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2026/1007/lei_2753.pdf",
+     "sha256": "02f11baa5eb85d7a1cc3e80aaca1bda65e32b85d0e682504b88c5213dc83866b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.753, DE 12 DE JANEIRO DE 2026 Inclui livros de natureza histórico-cultural e de influência civilizatória, inclusive a Bíblia, como materiais de referência paradidática facultativa no âmbito da Rede Municipal de Ensino de Itabuna e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faz saber que a Câmara de Vereadores aprova e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica autorizada a utilização de obras de reconhecido impacto histórico e cultural na formação das civilizações ocidentais e afro-brasileiras, incluindo obras de diversas tradições religiosas, como referências paradidáticas facultativas nas atividades pedagógicas da Rede Municipal de Ensino de Itabuna.\nParágrafo único. A inclusão limita-se a obras disponíveis em bibliotecas públicas municipais, ou adquiridas mediante doações, sendo a aquisição de novos exemplares com recursos públicos, ocorrerá após esgotadas as modalidades anteriores.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A utilização das obras previstas nos termos do artigo anterior, será da seguinte forma:\nI - não obrigatória, vedada qualquer forma de indução religiosa;\nII - compatível com o Projeto Político-Pedagógico (PPP) das escolas;\nIII - orientada pelos princípios da laicidade do Estado, da pluralidade cultural, do respeito à diversidade e da liberdade de crença e de não crença;\nIV - exclusivamente com finalidade histórico-cultural, literária, ética ou sócio-civilizatória, não se permitindo o ensino confessional.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A Secretaria Municipal da Educação deverá, a seu critério, incluir em orientações pedagógicas referências bibliográficas que contemplem:\nI - textos clássicos da literatura;\nII - documentos históricos e filosóficos;\nIII - obras que influenciaram processos civilizatórios, sociopolíticos ou culturais;\nLEIS SEXTA-FEIRA, 16 DE JANEIRO DE 2026 ANO XIV | N º 6551 PREFEITURA MUNICIPAL DE ITABUNA Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nIV - livros formadores do patrimônio cultural material e imaterial dos povos;\nV - livros exclusivamente de domínio público ou com licenças livres, sem custo ao erário público municipal.\n§1º A Secretaria Municipal da Educação promoverá a formação continuada dos profissionais da educação para o uso adequado dos materiais paradidáticos.\n§ 2º Fica vedada a utilização das obras para fins de doutrinação política ou ideológica.\n§ 3º Fica vedada a aquisição de materiais que priorizem conteúdos confessionais de qualquer credo específico.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Fica autorizada a manutenção, exposição e disponibilização de obras de diversas tradições religiosas, bem assim àquelas de relevância histórico-cultural nas bibliotecas públicas, escolares e espaços públicos de leitura, cultura e convivência, respeitado o caráter não confessional e o princípio da liberdade de crença e de consciência.\n§1º. A disponibilização das obras referidas no \"caput\" deste artigo não constitui ato de proselitismo religioso, mas sim, medida de valorização do patrimônio literário e histórico universal.\n§ 2º. A Secretaria Municipal da Educação e a Fundação Itabunense de Cultura e Cidadania -FICC, poderão promover ações de leitura e incentivo cultural que contemplem o estudo dessas obras sob perspectiva acadêmica, ética e civilizatória.\n§ 3º. A disponibilização restringe-se a exemplares existentes, proibida impressão, compra ou promoção de eventos temáticos que impliquem despesa municipal superior a 0,1% (zero vírgula um por cento) do orçamento educacional anual.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. As aquisições ficam submetidas ao conselho de educação e representantes da sociedade civil para acompanhar a implementação desta lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. É vedada a adoção das obras referidas nesta Lei:\nI - como material didático obrigatório;\nII - como instrumento de proselitismo ou catequese;\nLEIS SEXTA-FEIRA, 16 DE JANEIRO DE 2026 ANO XIV | N º 6551 PREFEITURA MUNICIPAL DE ITABUNA Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nIII - de forma a violar a liberdade religiosa dos estudantes e profissionais da educação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. A aplicação do disposto nesta Lei observará integralmente:\nI - o art. 19, inciso I, da Constituição Federal;\nII - a Lei de Diretrizes e Bases da Educação Nacional (Lei 9.394/1996);\nIII - o Plano Municipal de Educação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Ficam revogados as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 12 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.753, de 12 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02739",
+   "short": "Lei 2739/2025",
+   "title": "Lei nº 2.739, de 7 de novembro de 2025",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/993",
+   "first_law": "lei-2025-02739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-07",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2025/993/lei_2739.pdf",
+     "sha256": "17e7f0e5d747be4f16cc69e252cee6a73ec683dd5983c0106876cfa072f46783",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.739, DE 07 DE NOVEMBRO DE 2025 EMENTA: Dispõe sobre o atendimento prioritário aos CORRETORES DE IMÓVEIS no âmbito do Município de Itabuna e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Fica garantido aos Corretores de Imóveis, no exercício da profissão e nos limites da circunscrição desta Municipalidade, atendimento prioritário, durante o horário de funcionamento, nos órgãos da Administração Pública Direta, Indireta, Autárquica, Fundacional, Empresas de Economia Mista do Município de Itabuna, Estado da Bahia, bem assim, nas concessionárias e permissionárias prestadoras de serviços públicos municipais.\n§ 1º. São considerados Corretores de Imóveis, para fins do atendimento prioritário, aqueles legalmente habilitados, que realizaram o curso Técnico em Transações Imobiliárias (TTI - Nível Técnico) ou o curso superior em negócios imobiliários e que se encontram regularmente inscritos no CRECI-BA.\n§ 2º. Para fins do disposto no \"caput\" deste artigo, o atendimento prioritário dar-se-á por meio de serviço individualizado dispensado aos Corretores de Imóveis, observando a ordem de chegada destes profissionais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A garantia do atendimento prioritário se dará estritamente para o desenvolvimento de sua atividade profissional, no exercício de suas atribuições legais, em representação aos seus clientes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Para o gozo da prioridade caberá aos profissionais, previamente e todas as vezes que for solicitado por funcionários do órgão, identificar-se, apresentando a respectiva carteira funcional.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Os atendimentos prioritários institucionalizados por esta Lei deverão também ser concedidos pelos Cartórios de Notas e de Registros de Imóveis, pelas empresas da iniciativa privada, bancos e instituições financeiras de crédito que possuam escritório, sede ou filial na jurisdição deste Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Os órgãos da Administração Pública Direta, Indireta, Autárquica, Fundacional, Empresas de Economia Mista do Município de Itabuna, Estado da Bahia, as concessionárias e permissionárias prestadoras de serviços públicos municipais, os Cartórios e Empresas referidos no art. 4º desta Lei, terão o prazo de até 90 (noventa) dias, contados da data de publicação desta Legislação no Diário Oficial Eletrônico da Prefeitura desta Municipalidade, para implementarem e operacionalizarem o atendimento prioritário normatizado por este Diploma Jurídico.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. O descumprimento do disposto nesta Lei pelos órgãos da Administração Direta, Indireta, Autárquica, Fundacional, pelos Cartórios de Notas e de Registros de Imóveis LEIS SEXTA-FEIRA, 07 DE NOVEMBRO DE 2025 ANO XIII | N º 6505 PREFEITURA MUNICIPAL DE ITABUNA Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano e Empresas da iniciativa privada, Bancos e Instituições Financeiras de Crédito referidos no art. 4º desta Legislação, ensejará a aplicação de penalidade de multa diária de 0,5 (meia) Unidade Fiscal Municipal - UFM, precedido do contraditório.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Ao agente público municipal, ocupante de cargo de provimento efetivo ou em comissão, declarado em lei de livre nomeação e exoneração, bem assim, àquele sob o regime de contratação temporária, autor da conduta que resultou no descumprimento das regras contidas nesta Legislação, por aplicação extensiva das normas do inciso VIII, do art.\n73 e art. 80 da Lei Orgânica deste Município, e inciso VII, do art. 4º do Decreto-Lei Federal nº. 201, de 27 de fevereiro de 1967, imputar-se-á prática de infração político-administrativa, que será objeto do Processo Administrativo para apuração da responsabilidade e aplicação de penalidade cabível, assegurando-se o contraditório e observando-se tanto quanto possível as normas definidas na Lei Municipal nº. 2.442, de 06 de março de 2019.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. O Poder Executivo, quando da emissão do Alvará de Localização e Funcionamento para os Cartórios de Notas e de Registros de Imóveis, para as empresas da iniciativa privada, bancos e instituições financeiras de crédito que possuam escritório, sede ou filial na jurisdição deste Município, referidos no art. 4º desta Legislação e, da mesma forma quando da celebração de ajustes com as concessionárias e permissionárias prestadoras de serviços públicos municipais, dará ciência das normativas contidas nesta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. O Chefe do Poder Executivo, no âmbito de suas competências, dará publicidade dos termos desta Lei aos órgãos da Administração Pública Direta, Indireta, Autárquica, Fundacional e Empresas de Economia Mista deste Município.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo Municipal regulamentará a presente Lei no que couber.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei entrará em vigor na data de sua publicação, a qual, se processará nos termos do art. 107 da Lei Orgânica do Município de Itabuna, sem prejuízo da publicidade no Diário Oficial Eletrônico.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 07 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.739, de 7 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02735",
+   "short": "Lei 2735/2025",
+   "title": "Lei nº 2.735, de 8 de outubro de 2025",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/989",
+   "first_law": "lei-2025-02735",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-08",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2025/989/lei_2735.pdf",
+     "sha256": "a8c07ad721f96ea0242037ca8f5d46eefe8944caa92df095b5864a3def5deb26",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.735, de 08 de outubro de 2025 EMENTA: Autoriza o Poder Executivo Municipal a doar um imóvel pertencente ao Patrimônio Público Municipal ao Instituto Federal de Educação, Ciência e Tecnologia da Bahia - IFBA, bem como, alterar o Decreto nº 16.562 de 28/08/2025, para revogar a afetação da utilidade pública sobre o imóvel a ser doado e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica desafetada do domínio público a ÁREA DE TERRA integrante do Patrimônio Público Municipal, situada na BR-101 com a BR-415, antiga Fazenda Bananeira - Gleba I, nesta Cidade, perímetro 995,91m, medindo em sua totalidade 50.173,00m² (cinquenta mil, cento e setenta e três metros quadrados), avaliada em R$ 6.020.760,00 (seis milhões, vinte mil e setecentos e sessenta reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Chefe do Executivo Municipal autorizado, nos termos do disposto no art. 149, da Lei Orgânica do Município de Itabuna a efetuar DOAÇÃO ao Instituto Federal de Educação, Ciência e Tecnologia da Bahia-IFBA, área de terra citada no \"caput\" do art.\n1º desta Lei.\nParágrafo único - A área de terra objeto da presente doação, nos termos em que dispõe o \"caput\" deste artigo, encontra-se devidamente descrita em Laudo de Avaliação, Memorial Descritivo e Planta Topográfica, que integram a presente Lei.\nLEIS QUARTA-FEIRA, 08 DE OUTUBRO DE 2025 ANO XIII | N º 6486 PREFEITURA MUNICIPAL DE ITABUNA Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A área de terra objeto da doação de que trata esta Lei, destina-se exclusivamente a construção e implantação de um campus educacional do Instituto Federal de Educação, Ciência e Tecnologia da Bahia - IFBA.\n§1º - O descumprimento à finalidade da doação disposta no \"caput\" deste artigo, acarretará na revogação da doação, de forma automática, revertendo o imóvel doado ao patrimônio do Município de Itabuna, não fazendo a donatária jus a qualquer tipo de indenização pelas benfeitorias porventura existentes no imóvel objeto da doação.\n§2º - O prazo fixado ao donatário para o cumprimento da finalidade exposta no \"caput\" deste artigo, será de 18 (dezoito) meses, prorrogável por igual período.\n§3º - Na hipótese de não ser obedecido o prazo acima assinalado, aplicar-se-á à donatária, as sanções previstas no §1º deste artigo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Fica alterado o art. 1º do Decreto nº 16.562 de 28/08/2025, revogando a declaração de utilidade pública sobre o imóvel objeto da doação, passando a vigorar com a seguinte redação:\n\"Art.1\" - A área de terra ora desafetada, na forma referida no art. 1º desta Lei, será destinada exclusivamente à construção e implantação de um CAMPUS educacional do Instituto Federal de Educação, Ciência e Tecnologia da Bahia-IFBA.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Fica a Procuradoria Geral do Município de Itabuna, devidamente autorizada a tomar as medidas cabíveis para a concretização do negócio jurídico autorizado, inclusive a devida inscrição no Registro Imobiliário da Comarca de Itabuna dos instrumentos contratuais respectivos.\nLEIS QUARTA-FEIRA, 08 DE OUTUBRO DE 2025 ANO XIII | N º 6486 PREFEITURA MUNICIPAL DE ITABUNA Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Todas as eventuais despesas com a concretização do negócio jurídico ora autorizado, principalmente, lavratura do instrumento público de doação e seus registros, correrão por conta exclusiva da donatária.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta lei entra em vigor na data de sua publicação\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 08 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.735, de 8 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02734",
+   "short": "Lei 2734/2025",
+   "title": "Lei nº 2.734, de 24 de setembro de 2025",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/988",
+   "first_law": "lei-2025-02734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-24",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2025/988/lei_2734.pdf",
+     "sha256": "55677e5ac32d7e12f7c0fc8c4bd89bf3ad5f2b6db6194cba5a68fe90a2b56a8f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.734, de 24 de setembro de 2025 EMENTA: Dispõe sobre a denominação de via pública, na forma que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. A via pública conhecida oficiosamente como Rua Beira Rio, que se inicia na confluência com a Rua Bela Vista, na altura do imóvel de n°11, limitando-se com as Ruas Getúlio Vargas, Marculina Oliveira e Francisco Briglia, e com o logradouro público popularmente chamado de Praça Zumbi dos Palmares, no Bairro Banco Raso, nesta Cidade, cujo trecho se estende até a Ponte Francisco Lacerda, passa a denominar-se de RUA PASTOR APOLÔNIO PEREIRA BRITO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. No logradouro referido nos termos do art. 1° desta Lei, deverá ser afixada Placa Nominativa contendo a expressão RUA PASTOR APOLÔNIO PEREIRA BRITO.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. Para cumprimento do disposto no artigo antecedente desta Legislação, o Poder Executivo, pelo órgão competente, por interpretação extensiva da norma disposta no inciso XII do art. 111 e o regramento definido no art. 146, primeira parte, dispositivos estes da Lei Orgânica deste Município, adotará medidas junto ao setor de cadastro imobiliário da Prefeitura Municipal de Itabuna, para fins de registro da denominação oficialmente promovida por esta Legislação, noticiando aos órgãos e entidades prestadoras de serviços públicos nesta Municipalidade, inclusive para as finalidades postais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4°. As despesas oriundas da implantação desta Lei, deverão correr por conta das dotações orçamentárias do Poder Executivo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5°. Esta Lei entrará em vigor na data de sua publicação, que deverá se processar nos termos do art. 107 da Lei Orgânica de Itabuna e por meio eletrônico, através do site oficial da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6°. Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 24 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.734, de 24 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02733",
+   "short": "Lei 2733/2025",
+   "title": "Lei nº 2.733, de 23 de setembro de 2025",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/987",
+   "first_law": "lei-2025-02733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2025/987/lei_2733.pdf",
+     "sha256": "a750051d174322f25c62878636ffe993daf64f45d711e505bf4e5e2c957c4f26",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.733, de 23 de setembro de 2025 EMENTA: Dispõe sobre o reconhecimento como de Utilidade Pública Municipal da entidade que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Fica reconhecida, em consonância com a Lei Municipal n°. 1.476 de 20 de dezembro de 1989, como de Utilidade Pública Municipal a ASSOCIAÇÃO DE FOMENTO SOCIAL, pessoa jurídica de direito privado, sem fins lucrativos, com a respectiva Ata de Fundação e o correspondente Estatuto de Protocolo n°.5022, Livro A-3, registrado sob n°.\n10713, no Livro A-178, no Cartório de Ofício de Registro Civil das Pessoas Jurídicas da Comarca de Itabuna-Bahia, com finalidades definidas no art. 4°, inciso I, do referido Estatuto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entrará em vigor na data de sua publicação, que deverá se processar nos termos do art. 107 da Lei Orgânica de Itabuna e por meio eletrônico, através do site oficial da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 23 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.733, de 23 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02732",
+   "short": "Lei 2732/2025",
+   "title": "Lei nº 2.732, de 23 de setembro de 2025",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/986",
+   "first_law": "lei-2025-02732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2025/986/lei_2732.pdf",
+     "sha256": "e3560c5dc07222e6787380cc8b68e77b8e928ad990e7aae6682874bef3943340",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.732, de 23 de setembro de 2025 EMENTA: Dispõe sobre o reconhecimento de Utilidade Pública Municipal da entidade que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica reconhecida, nos termos da Lei Municipal n°. 1.476, de 20 de dezembro de 1989, como de Utilidade Pública Municipal a ASSOCIAÇÃO BOM SAMARITANO, pessoa jurídica de direito privado, sem fins lucrativos, com a respectiva Ata de Fundação e o correspondente Estatuto de Protocolo n°. 4642, Livro A-3, registrado sob o n°. 10695, no Livro A-167, no Cartório de Ofício de Registro Civil das Pessoas Jurídicas da Comarca de Itabuna-Bahia, com finalidades definidas no art. 2° do referido Estatuto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. Esta Lei entrará em vigor na data de sua publicação, que deverá se processar nos termos do art. 107, da Lei Orgânica do Município de Itabuna e por meio eletrônico, através do site oficial da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 23 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.732, de 23 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02731",
+   "short": "Lei 2731/2025",
+   "title": "Lei nº 2.731, de 10 de setembro de 2025",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/985",
+   "first_law": "lei-2025-02731",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2025/985/lei_2731.pdf",
+     "sha256": "cb6aaa6e9c4755e31a07fb2dab58b5df37aa4a1f6e8ed22dc367b902dc178702",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.731, DE 10 DE SETEMBRO DE 2025 .EMENTA: Dispõe sobre a alteração da Lei Municipal nº.\n2.344, de 30 de dezembro de 2015, na forma que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. As alíneas \"a\", \"b\" e \"c\" do art. 178, da Subseção I, da Seção X do Capítulo V da Lei Municipal nº 2.344, de 30 de dezembro de 2015, passam a vigorar com os termos a seguir dispostos:\n\"(...) Lei Nº. 2.344 de 30 de dezembro de 2015 (...)\n"
+      },
+      "art-0178": {
+       "label": "Art. 178",
+       "kind": "article",
+       "text": "Art. 178. ...........................:\na) com acesso direto por logradouros considerados primários em relação ao tráfego, quando o terreno possuir menos de 20,00 m (vinte metros) de testada;\nb) em um raio de 70,00 m (setenta metros) de escolas, creches, hospitais, asilos, teatros, quartéis e templos religiosos;\nc) em um raio de 350 m (trezentos e cinquenta metros) de outros postos, exceto em caso de vias arteriais ou coletoras, onde será admitido um raio de 300m (trezentos metros) de outros postos localizados em via de tráfego oposto.\n(...)\"\nArt. 2º. Em consequência das alterações promovidas pelo artigo anterior desta Legislação, o Poder Executivo promoverá a publicação da Lei Municipal nº. 2.344, de 30 de dezembro de 2015, consolidando-se os ajustes efetuados por esta espécie normativa.\nArt. 3º. Esta Lei entrará em vigor na data de sua publicação, a qual se processará nos termos do art. 107 da Lei Orgânica do Município de Itabuna, sem prejuízo da publicidade no Diário Oficial Eletrônico.\nArt. 4º. Revogam-se as disposições em contrário, em especial o texto dos dispositivos da Lei Municipal nº 2.344, de 30 de dezembro de 2015 alterados por esta Legislação.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 10 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.731, de 10 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02730",
+   "short": "Lei 2730/2025",
+   "title": "Lei nº 2.730, de 10 de setembro de 2025",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/984",
+   "first_law": "lei-2025-02730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2025/984/lei_2730.pdf",
+     "sha256": "8e3ab763f0b358df37208f8d73e9b4af005111f8e480ab807efb8d3b843211a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.730, DE 10 DE SETEMBRO DE 2025 EMENTA: Dispõe sobre a alteração da Lei Municipal nº. 2.178, de 21 de dezembro de 2010, na forma que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Os arts. 1º e 2º do Título I da Lei Municipal nº 2.178, de 21 de dezembro de 2010, passam a vigorar com os termos a seguir dispostos:\n\" Lei nº. 2.178 de 21 de dezembro de 2010\nArt. 1º. A concessão de Alvará de Licença de Localização e Funcionamento de POSTO REVENDEDOR - PR VAREJISTA DE COMBUSTÍVEL AUTOMOTIVO, INCLUSIVE DE GÁS NATURAL VEICULAR - GNV, POSTO DE ABASTECIMENTO DE VEÍCULOS AUTOMOTORES E POSTO DE SERVIÇOS, fica subordinada à observância das normas constantes desta Lei, da legislação ambiental Federal, Estadual e Municipal, bem assim às disposições normativas vigentes e aplicáveis contidas em atos e regulamentos normativos do Ordenamento Jurídico deste Município, inclusive nas Legislações Municipais relativas ao Plano Diretor Urbano do Município de Itabuna, aos Códigos de Obras do Município de Itabuna, Ambiental e do Equilíbrio Ecológico e ao de Posturas.\n§ 1º. Sem prejuízo do atendimento do disposto no caput deste artigo, a concessão do Alvará de Licença de Localização e Funcionamento submete-se a observância de normas e regulamentos:\nI - da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP;\nII - da Associação Brasileira de Normas Técnicas - ABNT; e\nIII - do Corpo de Bombeiros.\n§ 2º. Será juntado pelo interessado em obter o Alvará de Licença de Localização e Funcionamento, documentação comprobatória de atendimento as normativas definidas nos incisos I, II e III do § 1º deste artigo.\n§ 3º. Os Postos Revendedor Varejista de Combustível Automotivo, e Revendedor e Gás Natural Veicular - GNV, poderão exercer, concomitantemente, atividades de Postos de Serviços.\nLEIS SEGUNDA-FEIRA, 22 DE SETEMBRO DE 2025 ANO XIII | N º 6474 PREFEITURA MUNICIPAL DE ITABUNA Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para os efeitos desta Lei, qualifica-se:\nI - POSTO REVENDEDOR - PR - Comércio onde se exerça a atividade de revenda varejista de combustíveis líquidos derivados de petróleo, álcool combustível e outros combustíveis automotivos, dispondo de equipamentos e sistemas para armazenamento de combustíveis automotivos e equipamentos medidores;\nII - POSTO DE ABASTECIMENTO DE VEÍCULOS AUTOMOTORES:\nque se compõe, apenas, de bombas de gasolina, álcool, gás natural veicular - GNV e óleo combustível, instaladas sob cobertura protetora contra chuva, devendo integrá-lo, também, aparelhos elétricos de sucção de óleo de motor, para efeito de troca, de suprimento de água e calibragem de pneus, além de escritório, sanitários feminino e masculino, loja de comercialização de produtos correlatos e outros;\nIII - POSTO DE SERVIÇO: o complexo que reúne, além dos aparelhos e edificações discriminados na alínea \"a\" deste artigo, mais os que se destinam, com os respectivos comportamentos, à lavagem, lubrificação, polimento, borracharia, mecânica rápida e regulagem, loja para venda de peças e acessórios, e, também, restaurante e pousada, quando localizado nas rodovias estaduais (BA) e federais (BR), dentro do território do Município;\nIV-TRANSPORTADOR REVENDEDOR RETALHISTA - TRR, empresa que adquire em grande quantidade combustível a granel, óleo lubrificante acabado e graxa envasados para depois vender a retalhos, sendo também responsável pelo armazenamento, transporte, controle de qualidade e assistência técnica ao consumidor quando da comercialização de combustíveis, bem assim instalação com sistema de tanques para o armazenamento de óleo diesel, e/ou óleo combustível, e/ou querosene iluminante, destinada ao exercício da atividade de Transportador Revendedor Retalhista.\n(...)\"\nArt. 2º. O art. 3º e seus incisos I e II do Título II da Lei Municipal nº 2.178, de 21 de dezembro de 2010, passam a vigorar com a redação desta Lei abaixo exarada:\nLei nº. 2.178 de 21 de dezembro de 2010 (...)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Os terrenos destinados à instalação dos postos qualificados nos incisos I, II, III e IV do art. 2º desta Lei, devem ter de área mínima de 1.500 m² ( hum mil e quinhentos metros quadrados) e testada para a via pública de 25,00 m (vinte e cinco metros, observando ainda o seguinte :\nI - guardar distância mínima de 70 (setenta) metros de escolas, creches, hospitais, asilos, teatros, quartéis e templos religiosos;\nLEIS SEGUNDA-FEIRA, 22 DE SETEMBRO DE 2025 ANO XIII | N º 6474 PREFEITURA MUNICIPAL DE ITABUNA Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nII - guardar distância mínima de 350 (trezentos e cinquenta) metros de outros postos congêneres, bem como\nIII - não se situar em áreas demarcadas como zona especial de interesse ambiental, histórico cultural, assim definidas no Plano Diretor do Município de Itabuna;\nIV - não se situar em ruas e avenidas com largura inferior a 05 (cinco) metros.\nParágrafo único. Para fins da normativa desta Lei, a distância mínima será àquela medida a partir do ponto do terreno mais próximo dos locais onde se situam os estabelecimentos referidos no inciso I deste artigo.\nArt. 3º. Em consequência das alterações promovidas pelos artigos anteriores desta Legislação, o Poder Executivo promoverá a publicação da Lei Municipal nº. 2.178, de 21 de dezembro de 2010, consolidando-se os ajustes efetuados por esta espécie normativa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta Lei entrará em vigor na data de sua publicação, a qual se processará nos termos do art. 107 da Lei Orgânica do Município de Itabuna, sem prejuízo da publicidade no Diário Oficial Eletrônico.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Revogam-se as disposições em contrário, em especial o texto dos dispositivos da Lei Municipal nº. 2.178, de 21 de dezembro de 2010 alterados por esta Legislação.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 10 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.730, de 10 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02716",
+   "short": "Lei 2716/2025",
+   "title": "Lei nº 2.716, de 9 de junho de 2025",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/972",
+   "first_law": "lei-2025-02716",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-09",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2025/972/lei_2716-2025.pdf",
+     "sha256": "a322ae1728c09d651b4d4a0e0e65507217ddc7985c81f95771894b36318f1a35",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.716, DE 09 DE JUNHO DE 2025 Prorroga o período de vigência do PLANO MUNICIPAL DE EDUCAÇÃO DE ITABUNA - PME e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faz saber que a Câmara de Vereadores aprova e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica prorrogado, até 31 de dezembro de 2025, o período de vigência do Plano Municipal de Educação de Itabuna, aprovado através da Lei Municipal nº 2.320, de 18 de junho de 2015.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 09 de junho de 2025.\nAUGUSTO NARCISO CASTRO Prefeito AUGUSTO NARCISO CASTRO:4093581754 Assinado de forma digital por AUGUSTO NARCISO CASTRO:40935817549 PREFEITURA MUNICIPAL DE ITABUNA Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano L E I Nº 2.716, DE 09 DE JUNHO DE 2025 Prorroga o período de vigência do PLANO MUNICIPAL DE EDUCAÇÃO DE ITABUNA - PME e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faz saber que a Câmara de Vereadores aprova e eu sanciono a seguinte lei:\nArt. 1º. Fica prorrogado, até 31 de dezembro de 2025, o período de vigência do Plano Municipal de Educação de Itabuna, aprovado através da Lei Municipal nº 2.320, de 18 de junho de 2015.\nArt. 2º. Esta lei entrará em vigor na data de sua publicação.\nArt. 3º. Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 09 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.716, de 9 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

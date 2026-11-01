@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-itabuna-city-law",
+ "host": "sapl.itabuna.ba.leg.br",
+ "city": "Itabuna",
+ "uf": "BA",
+ "code": "BR-BA-ITABUNA",
+ "slug": "brazil-itabuna-city",
+ "tz": "America/Bahia",
+ "email_domain": "itabuna.ba.leg.br",
+ "laws": true
+}
