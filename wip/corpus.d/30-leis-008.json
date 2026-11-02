@@ -1,0 +1,962 @@
+{
+ "country": {
+  "code": "BR-BA-ITABUNA",
+  "name": "Itabuna",
+  "slug": "brazil-itabuna-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Itabuna (SAPL)",
+   "email": "sapl@itabuna.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Itabuna, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "9 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2018-02421": {
+   "label": "Lei nº 2.421, de 31 de janeiro de 2018",
+   "title": "Autoriza o Poder Executivo, através da Secretaria Municipal de Saúde, celebrar CONTRATO DE GESTÃO com entidades sem fins lucrativos, qualificadas como Organizações Sociais, na forma e nos termos indicados nesta Lei e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2018-01-31",
+   "published": "2018-01-31",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/109",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-02419": {
+   "label": "Lei nº 2.419, de 28 de dezembro de 2017",
+   "title": "Autoriza o Município de Itabuna a participar do Consórcio Público Interfederativo de Saúde, subscrevendo por conseguinte o Protocolo de Intenções, a ser firmado com o Estado da Bahia, através da Secretaria de Saúde do Estado da Bahia e outros Municípios Baianos e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2017-12-28",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-02413": {
+   "label": "Lei nº 2.413, de 6 de dezembro de 2017",
+   "title": "Autoriza o Chefe do Executivo, pelo Município de Itabuna e representando os órgãos da Administração Municipal Descentralizada - Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas, a firmar Contrato de Parcelamento/Reparcelamento de Dívida, para com o Fundo de Garantia por Tempo de Serviço - FGTS, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2017-12-06",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/222",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-02407": {
+   "label": "Lei nº 2.407, de 31 de agosto de 2017",
+   "title": "Dispõe sobre a proibição de lixo nos logradouros públicos, no Município de Itabuna,Institui o programa denominado '' Itabuna Limpa\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2017-08-31",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/234",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-02400": {
+   "label": "Lei nº 2.400, de 10 de julho de 2017",
+   "title": "Institui Programa de Recuperação Municipal Fiscal-REFIS 2017 no Município de Itabuna e dá outras providências.",
+   "kind": "law",
+   "enacted": "2017-07-10",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/236",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-02399": {
+   "label": "Lei nº 2.399, de 10 de julho de 2017",
+   "title": "cria no âmbito, do município de Itabuna, a Agência de Regulação, Controle e Fiscalização dos Serviços Públicos ARSEPI, inclusive sobre aqueles organizados sob a forma de sistema, os contratos da saúdes celebrados com pessoa jurídica para prestação de serviços hospitalares,médicos, exames e testes laboratoriais, e por imagem, na forma que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2017-07-10",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/235",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-02385": {
+   "label": "Lei nº 2.385, de 2 de março de 2017",
+   "title": "Altera a redação original constante do § 1º, art. 2º da Lei Municipal nº 1.774, de 25 de setembro de 1998, alterada pelas Leis ns.º 2.255 e 2.326, datadas de 20 de novembro de 2013 e 26 de agosto de 2015, respectivamente, na forma que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2017-03-02",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/254",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-02384": {
+   "label": "Lei nº 2.384, de 2 de março de 2017",
+   "title": "Institui o Dia Municipal do Desbravador da Igreja Adventista do Sétimo Dia no âmbito do Município de Itabuna e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2017-03-02",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/253",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-02383": {
+   "label": "Lei nº 2.383, de 2 de março de 2017",
+   "title": "Altera a Lei Municipal nº 2.099, de 05 de setembro de 2008 - Fundo Municipal de Habitação de Interesse Social - FMHIS, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2017-03-02",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/252",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2018-02421",
+   "short": "Lei 2421/2018",
+   "title": "Lei nº 2.421, de 31 de janeiro de 2018",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/109",
+   "first_law": "lei-2018-02421",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-31",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2018/109/lei_n_2.421_-_2018.pdf",
+     "sha256": "7dc52d7d9e20bbb151955fc6a6bc924708a2dd6cb0c190a46cad67ba4cfd87a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.421, de 31 de janeiro de 2018 Autoriza o Poder Executivo, através da Secretaria Municipal de Saúde, celebrar CONTRATO DE GESTÃO com entidades sem fins lucrativos, qualificadas como Organizações Sociais, na forma e nos termos indicados nesta Lei e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo, através da Secretaria Municipal de Saúde, autorizado a celebrar CONTRATO DE GESTÃO com entidades sem fins lucrativos, qualificadas como Organizações Sociais, pessoas jurídicas de direito privado, cujas atividades estejam voltadas para a gestão, operacionalização e execução das ações e serviços de saúde na Unidade de Pronto Atendimento - UPA, localizada na Rua \"O\", s/n, Bairro Monte Cristo, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2",
+       "kind": "article",
+       "text": "Art. 2.º - Do contrato a ser celebrado, em face da autorização concedida nos termos desta Lei, deverá constar prazo de vigência do ajuste, hipótese de distrato, dentre outras estabelecidas em lei e pela Administração Municipal, também aquele advinda da ineficiência na prestação dos serviços em relação ao contratado inicialmente ou em face de aditamento contratual, constatada mediante auditoria da Secretaria Municipal de Saúde, bem como, cláusula estabelecendo a avaliação de desempenho do contratado na prestação do objeto ajustado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3",
+       "kind": "article",
+       "text": "Art. 3.º- No contrato a ser celebrado, deverá observar, no que for aplicável, as regras e condições dispostas nos arts. 5º, 6º e 7º, da Lei Federal nº 9.637, de 15 de maio de 1998, e suas alterações posteriores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Do contrato a ser celebrado nos moldes da autorização contida nesta lei, deverá constar cláusula a ser observada pela contratada que contemple o envio ao Poder Legislativo, trimestralmente, de relatório dos serviços.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: A2QWWHWEKMZHEBLJ7KCUSA Leis\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O contrato deverá conter cláusula que disponha sobre a competência da Secretaria Municipal de Saúde para exercer fiscalização sobre a prestação dos serviços objeto do ajuste autorizado por esta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - As despesas resultantes do contrato a ser celebrado, em face da autorização concedida por esta Lei, deverá ocorrer à conta da seguinte dotação orçamentária:\nDOTAÇÃO ORÇAMENTÁRIA UNIDADE GESTORA FONTE PROJETO/ATIVIDADE ELEMENTO DE DESPESA 2201 2390 33.90.39.00\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entrará em vigor na data de sua publicação, a qual, deverá ocorrer na forma do disposto no art. 107 da Lei Orgânica do Município de Itabuna.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Ficam revogadas as disposições em contrário, em especial, qualquer ajuste celebrado para contemplar o objeto descrito no art. 1º desta Lei.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 31 de janeiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.421, de 31 de janeiro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-02419",
+   "short": "Lei 2419/2017",
+   "title": "Lei nº 2.419, de 28 de dezembro de 2017",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/221",
+   "first_law": "lei-2017-02419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-28",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2017/221/2.419-paginas-excluidas.pdf",
+     "sha256": "d47afc8a7b15a1320d30c228d70c601ff15b44d5f7795bd6f30a50240acf32a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.419, de 28 de dezembro de 2017 Autoriza o Município de Itabuna a participar do Consórcio Público Interfederativo de Saúde, subscrevendo por conseguinte o Protocolo de Intenções, a ser firmado com o Estado da Bahia, através da Secretaria de Saúde do Estado da Bahia e outros Municípios Baianos e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo autorizado a, representando o Município de Itabuna, participar do Consórcio Público Interfederativo de Saúde, subscrevendo por conseguinte o Protocolo de Intenções a ser firmado com o Estado da Bahia, através da Secretaria de Saúde do Estado e outros Municípios Baianos, nos termos contidos na Lei Federal nº 11.107, de 06 de abril de 2005, inclusive, para os fins previstos no seu art. 5º,\n§ 4º, nas normas federais que regem o Sistema Único de Saúde e na Lei Estadual nº 13.374, de 22 de setembro de 2015, que disciplina as regras gerais de participação do Estado da Bahia nos Consórcios Regionais de Saúde.\nParágrafo único. O Protocolo de Intenções mencionado no \"caput\" deste artigo, constitui Consórcio Público de Saúde, sob a forma de associação pública, entidade autárquica e interfederativa, visando implementar iniciativas de promoção às ações de saúde pública assistenciais, prestação de serviços especializados de média e alta complexidade, em especial:\nI - Serviços de Urgência e de Emergência hospitalar e extra-hospitalar;\nII - Ambulatórios Especializados e Policlínicas;\nIII - Centros de Especialidades Odontológicas - CEOs;\nIV- Assistência Farmacêutica, implantação de Policlínica entre outros serviços relacionados à saúde, em conformidade com os princípios e diretrizes do Sistema Único de Saúde, na forma do Anexo Único desta Lei, que contempla os termos do Protocolo de Intenções.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O patrimônio, a estrutura administrativa e as fontes de receita da entidade autárquica e interfederativa prevista nesta Lei serão definidos em seus respectivos Contratos de Consórcio, Programa e/ou Rateio, observado o disposto nos arts. 4º, 8º e 13 da Lei Federal nº 11.107, de 6 de abril de 2005, regulamentados pelo Decreto Federal nº 6.017, de 17 de janeiro de 2007.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. É facultada a cessão de servidores dos entes consorciados, observada a legislação de cada um, com ou sem ônus para a origem e com a manutenção do regime originário, ainda que em estágio probatório e mediante Decreto do Chefe do Poder Executivo, para o Consórcio Público indicado no art. 1º desta Lei, observado o estabelecido nos Contratos de Consórcio, Programa e/ou Rateio a ele referentes.\n§ 1º. Não será incorporada aos vencimentos ou à remuneração de origem do servidor cedido qualquer vantagem pecuniária que vier a ser paga pela associação pública.\n§ 2º. Se o ente consorciado assumir o ônus da cessão do servidor, os pagamentos devidos ao mesmo deverão ser contabilizados como créditos hábeis para operar compensação com obrigações previstas no Contrato de Rateio.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.-Fica autorizada a destinação de bens móveis e imóveis ao Consórcio Público objeto do art. 1º desta Lei, sob a forma de cessão de uso e desde que vinculados aos interesses e atribuições do Consórcio.\nParágrafo único. Os bens destinados ao Consórcio Público pelo Município de Itabuna, na hipótese de retirada deste Município, deverão retornar ao Patrimônio desta Municipalidade, com a devida avaliação para fins de apuração de seu valor à época da cessão e, se for o caso, compensação e não prejuízo ao erário Público Municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O Município de Itabuna, enquanto ente consorciado, isoladamente ou em conjunto com outros consorciados, é parte legítima para exigir o cumprimento das obrigações previstas no contrato de rateio.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Com o objetivo de permitir o atendimento dos dispositivos da Lei Complementar nº. 101/2000 - LRF, o Município de Itabuna deverá fazer constar do Contrato de Rateio, cláusula que atribua responsabilidade ao Consórcio Público a que integrará esta Municipalidade, acerca do fornecimento de informações necessárias para que sejam consolidadas, nas contas deste Município, todas as despesas realizadas com os recursos entregues em virtude do contrato anteriormente citado, de forma que possam ser contabilizadas nas contas da Prefeitura Municipal de Itabuna, na conformidade com os elementos econômicos e das atividades ou projetos atendidos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Fica autorizada, conforme o art. 167, inciso IV, da Constituição Federal, a vinculação da receita própria ou transferida de impostos para atender às necessidades do Consórcio, na forma estabelecida nos Contratos de Programa e/ou Rateio, admitida a retenção das referidas receitas para satisfazer a vinculação ora prevista.\n§ 1º. Fica autorizada a retenção dos valores dos recursos do ICMS, a que faz jus o Município, pelo Estado da Bahia, conforme disciplinado no Contrato de Rateio a ser celebrado entre os consorciados, para o pagamento das obrigações Municipais pactuadas com o Consórcio.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 2º. Os entes consorciados poderão remanejar, entre si, parcelas dos recursos dos Fundos de Saúde derivadas tanto de receitas próprias como de transferências obrigatórias, que serão administradas segundo modalidade gerencial pactuada pelos entes envolvidos.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. O Poder Executivo deverá incluir, nas propostas orçamentárias anuais, dotações suficientes à cobertura das responsabilidades financeiras decorrentes da execução desta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. As despesas decorrentes da execução desta Lei serão atendidas à conta de dotações orçamentárias próprias da Secretaria da Saúde do Município de Itabuna, estando, desde já, autorizadas a abertura de crédito especial e a suplementação orçamentária.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 28 de dezembro de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.419, de 28 de dezembro de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-02413",
+   "short": "Lei 2413/2017",
+   "title": "Lei nº 2.413, de 6 de dezembro de 2017",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/222",
+   "first_law": "lei-2017-02413",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-06",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2017/222/2.413-paginas-excluidas.pdf",
+     "sha256": "8bf9adcc393d12c72f65ed3f3c287c165ef6d3cd38d418631181c261e20fbedb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.413, de 06 de dezembro de 2017 Autoriza o Chefe do Executivo, pelo Município de Itabuna e representando os órgãos da Administração Municipal Descentralizada - Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas, a firmar Contrato de Parcelamento/Reparcelamento de Dívida, para com o Fundo de Garantia por Tempo de Serviço - FGTS, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Prefeito Municipal, em nome do Município de Itabuna, autorizado a firmar Contrato de Parcelamento/Reparcelamento de Débito com a Caixa Econômica Federal - CEF, Agência de Itabuna, relativo à dívida do Município para com o Fundo de Garantia por Tempo de Serviço, administrado pelo Conselho Curador do FGTS, abrangendo aquela originada dos Poderes Executivo e Legislativo Municipal, nos termos em que dispõe o art. 66, inciso XVI, da Lei Orgânica do Município de Itabuna, combinado com a legislação pertinente e que regula a matéria, em até 240 (duzentos e quarenta) meses.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo fará consignar nos orçamentos anuais e nas respectivas Leis de Diretrizes Orçamentárias, durante o prazo de vigência dos Contratos de Parcelamento/Reparcelamento, objeto do Débito levantado nos termos do art. 1º desta Lei, dotações para amortização do principal e acessório resultante do cumprimento do ajuste.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Observada a competência dos meses a que se refere à parcela da dívida quitada para com o Fundo de Garantia por Tempo de Serviço, respeitado o direito dos agentes públicos efetivos que mantinham vínculo com os Poderes Executivo e Legislativo no respectivo período, bem como efetuados os depósitos nas contas daqueles servidores, os saldos financeiros remanescentes de cada parcela quitada deverá ser depositado, preferencialmente e na ordem abaixo, nas contas dos seguintes servidores municipais:\nI - aposentados com deficiência comprovada e ou de doenças graves definidas pela Organização Mundial de Saúde;\nII - aposentados;\nIII - que por sentença judicial transitada em julgado, obtiveram direito de depósito;\nIV - que já completaram mais de 50% (cinquenta por cento) do tempo de serviço para efeito de aposentadoria.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: BOVULBSGWF5WR7SMJZ+7YA Leis\nParágrafo único. Para efeito do disposto no \"caput\" deste artigo, deverá ser observado sempre o ano e o mês de competência mais antigo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Para individualização das contas dos servidores efetivos, fica o Chefe do Executivo autorizado a adotar todas as medidas necessárias visando a efetividade desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Trimestralmente, o Chefe do Poder Executivo enviará para a Câmara Municipal de Itabuna, demonstrativo do pagamento das 03 (três) últimas parcelas e da individualização dos valores a elas correspondentes, nas contas dos servidores públicos efetivos, acompanhados dos documentos de quitação da parcela e da individualização do valor financeiro a ela correspondente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. O levantamento da remuneração dos servidores para efeito do Parcelamento/Reparcelamento a que alude esta Lei e a individualização das Contas, será acompanhado por Comissão Mista designada e nomeada por ato próprio do Prefeito e Presidente da Câmara, no âmbito de suas competências, sem prejuízo de integrar a Comissão membros dos sindicatos das categorias profissionais que representam os servidores e que detenham registro no Ministério do Trabalho e Emprego, desde que nesta hipótese haja manifestação formal dos representantes dessas Instituições, no prazo de até 10 (dez) dias contados da publicação desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Para garantia do principal e acessório dos débitos de que tratam esta Lei, fica o Chefe do Poder Executivo devidamente autorizado, a utilizar parcelas do Fundo de Participação dos Municípios - FPM, durante o prazo de vigência dos Contratos de Parcelamento/Reparcelamento dos débitos.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Ficam revogadas as disposições em contrário, em especial as Leis Municipais nºs. 2.144 de 15.10.2009, 2.229 de 14.05.2013 e 2.409 de 22.09.2017, ficando validados os atos praticados na vigência destas Leis.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 06 de dezembro de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.413, de 6 de dezembro de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-02407",
+   "short": "Lei 2407/2017",
+   "title": "Lei nº 2.407, de 31 de agosto de 2017",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/234",
+   "first_law": "lei-2017-02407",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-08-31",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2017/234/lei__2.407.pdf",
+     "sha256": "415589fddd8c47dfbe40a81fe51cf45f6f54c077311049ac70eb38e5cc88bb9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.407, de 31 de agosto de 2017 Dispõe sobre a proibição de lixo nos logradouros públicos do Município de Itabuna;\ninstitui o programa denominado \"Itabuna Limpa\" e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Ficam os proprietários de estabelecimentos, moradores e/ou visitantes proibidos de jogar lixo nos logradouros públicos do Município de Itabuna.\n§ 1º. O lixo deverá ser depositado em equipamentos destinados para este fim, distribuídos nos logradouros públicos.\n§ 2º. O Poder Executivo regulamentará, através de decreto, a forma de colocação deste equipamento e o local adequado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo fica autorizado a multar o estabelecimento e/ou o cidadão que estiver jogando lixo em local inadequado, adotando as medidas necessárias pertinentes.\nParágrafo único - O valor da multa referida nos termos do \"caput\" deste artigo será calculado em função da quantidade do descarte irregular de lixos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Fica instituído no Município de Itabuna o Projeto \"Itabuna Limpa\" que tem como objetivo precípuo manter limpa a cidade, consistindo em programa de conscientização, orientação, realização de ações integradas entre os poderes públicos e a sociedade civil organizada, sindicatos, órgãos de classe, clubes de serviço e associações, sendo que o Município poderá estabelecer parceria com entidades sociais, empresas privadas ou pessoas físicas interessadas em financiar a instalação e manutenção de lixeiras públicas no Município, com direito a publicidade.\nParágrafo único. As lixeiras deverão ser instaladas ao longo dos logradouros públicos, defronte ao estabelecimento do interessado ou em qualquer outro lugar de sua escolha.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - São objetivos do projeto \"Itabuna Limpa\":\nI- a preservação da limpeza;\nII - a garantia do bom estado de conservação das áreas de lazer e logradouros públicos em geral;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nIII - aumento do número de lixeiras na cidade;\nIV - estimular a reciclagem e melhoria da limpeza pública municipal;\nV - a redução das despesas do Município com a instalação e manutenção das lixeiras públicas;\nVI - estimular a parceria público-privada, para instalações e manutenção de lixeiras públicas, no Município;\nVII - conscientizar a população sobre a importância de ter uma cidade limpa em termos de higiene, saúde;\nVIII - prevenir constantes alagamentos produzidos por bocas de lobo entupidas em razão do lixo lançado nas vias públicas;\nIX - estabelecer multa em face de pessoas jurídicas ou físicas que de qualquer forma lancem lixo nas vias públicas, calçadas ou em locais não autorizados.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O Município poderá realizar campanha para que os interessados (pessoas físicas, entidades sociais ou empresas privadas) assumam os custos da compra e instalação das lixeiras nas ruas da cidade e, em contrapartida, poderão utilizar a parte externa da lixeira para fazer propaganda do seu comércio e/ou negócio, a qual, deverá ser feita de forma adesiva.\n§ 1º - Fica proibida a afixação de placa indicativa mencionando o nome do adotante, no caso de parceria com pessoa física.\n§ 2º - No caso de parcerias com pessoas jurídicas, ficam proibidos incentivos destinados ao consumo de bebidas alcoólicas e cigarros.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - As lixeiras a serem instaladas e mantidas por pessoas físicas, entidades sociais ou empresas privadas do Município seguirão padronização nas cores e formatos tecnicamente especificados pela entidade responsável, contendo a inscrição do Projeto \"Itabuna Limpa\", devendo ser respeitada a distância mínima de 100 m (cem metros) entre uma lixeira e outra.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - O órgão competente do Executivo Municipal receberá o requerimento da pessoa física, entidade ou empresa interessada, instruído com os seguintes documentos:\nI - Contrato Social, Estatuto devidamente registrado, ou carteira de identidade, CPF, comprovante de endereço de pessoa física;\nII - Proposta, contendo a intenção da parceria.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Deverá obrigatoriamente ser celebrado entre o Executivo Municipal e o parceiro privado, termo de compromisso, onde serão estabelecidos os critérios e condições da parceria.\n§ 1º - As partes poderão rescindir o termo de compromisso a qualquer tempo, com comunicação prévia de 30 (trinta) dias.\n§ 2º - Deverá ser anexado ao termo de compromisso laudo contendo a descrição modelo/padrão e as condições de uso da lixeira.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. O recolhimento do lixo depositados nas respectivas lixeiras, serão recolhidos pelo órgão competente do poder público municipal e/ou recicladores devidamente autorizados.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Cabe ao Poder Executivo, através de seus órgãos competentes, divulgar esta Lei com campanha educativa, visando conscientizar a população.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Poder Executivo poderá estabelecer, por meio de decreto regulamentador, regramento específico aos grandes geradores de resíduos sólidos, assim considerados os proprietários, possuidores ou titulares de estabelecimentos públicos, institucionais, de prestação de serviços, comerciais e industriais, entre outros, exceto residenciais, geradores de resíduos sólidos em volume superior a 500 (quinhentos) litros diários, em especial quanto à obrigatoriedade de coleta, transporte, tratamento e destinação final dos resíduos sólidos gerados, ficando os mesmos dispensados do pagamento da Taxa de Limpeza Pública instituída pela Lei nº 2.342, de 28 de dezembro de 2015.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12.- Fica o Poder Executivo autorizado a regulamentar, por meio de Decreto, as posturas e sanções inerentes ao objeto desta Lei.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Fica o Poder Executivo autorizado a desenvolver sistema (software) para dispositivos móveis, gratuito, como aparelhos celulares, smartphones e tabletes visando com que qualquer munícipe fotografe e envie denúncia sobre o descumprimento desta Lei Municipal.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 31 de agosto de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.407, de 31 de agosto de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-02400",
+   "short": "Lei 2400/2017",
+   "title": "Lei nº 2.400, de 10 de julho de 2017",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/236",
+   "first_law": "lei-2017-02400",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-07-10",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2017/236/lei_2.400.pdf",
+     "sha256": "57feea88e16611f9962e35c550a40908451011eca28ab26cc2b0274895586df8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.400, de 10 de julho de 2017 Institui o Programa de Recuperação Fiscal Municipal - REFIS/2017 no Município de Itabuna e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído no Município de Itabuna o Programa de Recuperação Fiscal - REFIS/2017, destinado a promover a regularização de créditos do Município, decorrentes de débitos de contribuintes, relativos aos impostos, taxas e multas e contribuição de melhorias, previstos no Código Tributário do Município de Itabuna, devidos até 31 de dezembro de 2016, inscritos ou não em dívida ativa, ajuizados ou a ajuizar, com exigibilidade suspensa ou não.\n§ 1º - Os contribuintes que tiveram penhora já realizada nos autos da execução fiscal estão impedidos de aderir ao REFIS/2017, instituído nos termos desta Lei.\n§ 2º - O REFIS/2017 será administrado pelo Departamento de Tributos Municipais, ouvida a Procuradoria Geral do Município, sempre que necessário, e observado o disposto em regulamento.\n§ 3º. O REFIS/2017, não abrangerá multas a legislação de trânsito e ambientais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O ingresso no REFIS/2017 dar-se-á por opção do contribuinte, que fará jus ao regime especial de consolidação dos débitos de tributos municipais incluídos no Programa, sejam os decorrentes de obrigação própria, sejam os resultantes de responsabilidade tributária, tendo por base a data da opção.\n§ 1º. A opção poderá ser formalizada até 90 (noventa) dias, contados da publicação desta lei.\n§ 2º. O prazo tratado no parágrafo anterior poderá ser prorrogado uma única vez e por idêntico período, através de decreto do Poder Executivo Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A consolidação dos débitos obedecerá aos seguintes critérios:\nI - para pagamento integral serão excluídos 100% (cem por cento) dos juros de mora, multa de mora e multa de infração;\nII - para pagamento em até 06 (seis) parcelas mensais, iguais e sucessivas, serão excluídos 80% (oitenta por cento) da multa de mora, juros de mora e multa de infração;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nIII - para pagamento em até 12 (doze) parcelas mensais, iguais e sucessivas, serão excluídos 60% (sessenta por cento) da multa de mora, juros de mora e multa de infração;\nIV - para pagamento em até 24 (vinte e quatro) parcelas mensais, iguais e sucessivas, serão excluídos 40% (quarenta por cento) da multa de mora, juros de mora e multa de infração;\nV - para pagamento em até 36 (trinta e seis) parcelas mensais, iguais e sucessivas, serão excluídos 30% (trinta por cento) da multa de mora, juros de mora e multa de infração;\nVI - para pagamento em até 48 (quarenta e oito) parcelas mensais e sucessivas, serão excluídos 20% (vinte por cento) da multa de mora, juros de mora e multa de infração;\nVII - para pagamento em até 60 (sessenta) parcelas mensais e sucessivas, serão excluídos 10% (dez por cento) da multa de mora, juros de mora e multa de infração;\n§ 1º. A atualização monetária far-se-á até a data da opção, nos termos da lei aplicável.\n§ 2º - A opção pelas condições previstas nos incisos VI e VII deste artigo estarão condicionadas ao pagamento de uma parcela inicial equivalente a 10% (dez por cento) do valor total da dívida, bem como aos juros de financiamento do parcelamento no importe de 0,5 % (meio por cento) ao mês.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O benefício previsto no art. 3º desta Lei não se aplica aos débitos fiscais decorrentes, exclusivamente, de penalidades pecuniárias por descumprimento de obrigações acessórias, que poderá ser quitado com redução nos percentuais, condições e prazos a seguir estabelecidos:\nI - 80% (oitenta por cento), se recolhido integralmente até 90 (noventa) dias, contados da publicação desta lei.\nII - 60% (sessenta por cento), se recolhido em até 06 (seis) parcelas mensais, iguais e sucessivas, sendo a 1ª parcela com vencimento até 90 (noventa) dias, contados da publicação desta lei e as demais no dia 30 de cada mês subsequente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O requerimento do contribuinte deverá definir sua forma de adesão ao REFIS/2017, que terá o máximo de 60 (sessenta) parcelas.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 1º. Em caso de exclusão do contribuinte beneficiado pelo REFIS/2017, nos termos do art. 11 e seus incisos, a apuração do saldo devedor será efetuada da seguinte forma:\nI - restabelecimento do montante da dívida na data da adesão ao REFIS/2017;\nII - abatimento do valor das parcelas pagas.\n§ 2º. A concessão do benefício de que trata esta Lei reger-se-á pelo artigo 155-A da Lei Federal nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional) e não implica, em hipótese alguma, em renovação da dívida, conforme disciplinada nos arts.\n360 a 367 da Lei Federal nº 10.406, de 10 de janeiro de 2002 (Código Civil).\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. O REFIS/2017 somente será concedido aos contribuintes que estiverem regularmente inscritos no município e não tiverem pendência de documentação ou de outra espécie, referente ao poder de polícia administrativa.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Os contribuintes que estiverem com parcelamento em curso, independentemente de estarem adimplentes, e tiverem outros débitos não parcelados, poderão repactuar os pagamentos, consolidando-os nos moldes definidos nesta Lei, sem ultrapassar o número de parcelas definidas no art. 3º desta Lei.\nParágrafo único - O deferimento da adesão ao REFIS/2017 em relação aos contribuintes com parcelamentos em atraso, ficará condicionado ao pagamento de uma parcela inicial equivalente a 20% (vinte por cento) do valor total da dívida.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Quando se tratar de pagamento parcelado, a forma de pagamento e a condição do requerente em relação ao crédito, obedecerá aos instrumentos especificados nos ANEXOS I e II integrantes desta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. A opção pelo REFIS/2017 sujeita o contribuinte à aceitação plena e irretratável de todas as condições estabelecidas nesta Lei e constitui confissão irrevogável e irretratável da dívida relativa aos débitos tributários nele incluídos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A opção dar-se-á mediante requerimento do contribuinte, em formulário próprio, instituído e fornecido pelo Departamento de Tributos Municipais.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O contribuinte será excluído do REFIS/2017 diante da ocorrência de uma das seguintes hipóteses:\nI - inobservância de qualquer das exigências estabelecidas nesta Lei;\nII - inadimplência, por 03 (três) meses consecutivos ou alternados, relativamente às parcelas instituídas em face do REFIS/2017.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nParágrafo único. A exclusão do contribuinte do REFIS/2017 de que trata esta Lei, acarretará a imediata exigibilidade da totalidade do débito tributário confessado e não pago, aplicando-se sobre o montante devido os acréscimos legais previstos na legislação municipal, à época da ocorrência dos respectivos fatos geradores, executando-se, automaticamente, as garantias eventualmente prestadas e respeitada a disciplina referida nos termos do § 2º, art. 5º desta Lei.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Esta lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 10 de julho de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.400, de 10 de julho de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-02399",
+   "short": "Lei 2399/2017",
+   "title": "Lei nº 2.399, de 10 de julho de 2017",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/235",
+   "first_law": "lei-2017-02399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-07-10",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2017/235/lei_2.399.pdf",
+     "sha256": "0e3756ac00fc886627dab4c14a2880869cd83a822d2a8aa93249919fbf79c056",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.399, de 10 de julho de 2017 Cria, no âmbito do Município de Itabuna, a Agência de Regulação, Controle e Fiscalização dos Serviços Públicos-ARSEPI, inclusive aqueles organizados sob a forma de sistema, os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, na forma que indica, e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DA AUTARQUIA\nArt. 1º - Fica criada a Agência de Regulação, Controle e Fiscalização do s Serviços Públicos do Município de Itabuna - ARSEPI, com personalidade jurídica de direito público, sede e foro nesta cidade, autarquia sob regime especial, com a finalidade de regular, controlar e fiscalizar a prestação dos serviços públicos delegados, autorizados, concedidos ou permitidos, inclusive aqueles organizados sob a forma de sistema, os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem.\n§ 1º. O Regime Jurídico da ARSEPI, instituída no caput deste artigo, é caracterizado pela independência decisória, autonomia administrativa, orçamentária e financeira, e demais condições necessárias a garantir a sua autonomia.\n§ 2º. Observando as determinações da Lei Municipal nº. 1.805, de 03 de março de 2000, as normas das Leis Federais aplicáveis, a prestação, regulação, fiscalização e controle dos serviços de abastecimento de água potável, manejo de água pluvial, coleta e tratamento de esgoto sanitário, serão fiscalizados Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna, - ARSEPI.\n§ 3º. Na hipótese dos serviços de água e esgotamento sanitário passarem a ser prestados por meio de Concessão ou Contrato de Parceria Público Privado, deverá ser criada uma Agência Específica de Regulação, Controle e Fiscalização desses Serviços Públicos.\n§ 4º. A autarquia instituída por esta Lei exercerá as suas atribuições conforme as políticas e diretrizes estabelecidas para vários setores do Município.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A ARSEPI atuará, em nome do poder concedente, exercendo funções administrativas de caráter normativo editando seus regulamentos e instruções, poder de polícia com a imposição de limites administrativos previstos em Leis inclusive a aplicação da Legislação Municipal pertinente, fiscalização, repressão de condutas violadoras de normas legais, controle e regulação dos serviços públicos exercidos pelo particular ou outra instituição pública, inclusive aqueles organizados sob a forma de sistema e os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. À medida que forem sendo disciplinados, por Lei, outros serviços públicos, inclusive aqueles organizados sob a forma de sistema e os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, o poder concedente, através de Decreto, atribuirá à ARSEPI a regulação e o controle dos mesmos, dispondo sobre as estruturas administrativas e técnicas específicas necessárias para sua atuação.\nParágrafo único. A ARSEPI poderá propor e celebrar convênios para realizar intercâmbio de dados e informações, bem como para cooperar com entidades ou órgãos responsáveis de outras áreas, relacionadas com o setor específico, especialmente as de meio ambiente, de saúde pública, de recursos hídricos, dentre outros, no que tange a intercâmbio de dados e informações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Para os fins desta Lei, considera-se entidade regulada toda e qualquer instituição, pública ou privada, empresa estatal, sociedade de economia mista, empresa privada ou consórcio de empresas à qual foi outorgada a prestação dos serviços públicos, inclusive aqueles organizados sob a forma de sistema e os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, mediante concessão, permissão, convênio ou delegação legal, submetida à competência regulatória da ARSEPI, nos termos desta Lei, da Lei Municipal de Regulação, Controle e Fiscalização de Serviços Públicos e do convênio ou contrato correspondente.\n§ 1°. A competência regulatória da ARSEPI compreende a aplicação de todo o disposto na Lei Municipal de Regulação, Controle e Fiscalização de Serviços Públicos, em especial, a normatização, o controle e a fiscalização dos serviços públicos concedidos, permitidos ou delegados por lei ou convênio, inclusive aqueles organizados sob a forma de sistema e os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, bem como a aplicação de sanções cabíveis, nos termos desta lei, contrato ou convênio e demais legislação pertinente.\n§ 2°. A normatização de que trata o parágrafo anterior compreende a função de estudar e propor normas e padrões de serviços públicos, inclusive aqueles organizados sob a forma de sistema e os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna imagem, objetivando o controle e a fiscalização da quantidade, qualidade e a economicidade dos serviços regulados, para homologa o pelo respectivo poder concedente titular dos serviços.\n§ 3°. O controle mencionado no § 1° consistirá na implementação concreta, para os casos singulares, das diretrizes, normas e padrões estabelecidos nos termos desta lei e na realização de medidas e ações visando a aprovação de providências, a orientação e a adequação dos serviços aos objetivos de sua regulação pela ARSEPI.\n§ 4°. A fiscalização mencionada no § 1° consistirá na verificação concreta, para cada caso, dos serviços regulados, inclusive aqueles organizados sob a forma de sistema e os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, objetivando apurar se estão sendo efetivamente prestados de acordo com as políticas, diretrizes, padrões, normas técnicas, contratuais ou conveniais estabelecidas, assegurada a participação dos usuários desses serviços.\n§ 5°. Ao agente infrator, caberá a responsabilização e aplicação das sanções constantes desta Lei, da Lei e da Lei Municipal de Regulação, Controle e Fiscalização dos Serviços Públicos, regulamentos, contratos, convênios e demais Legislações concernentes aos serviços regulados, inclusive aqueles organizados sob a forma de sistema e os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, assegurado a ampla defesa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5°. A ARSEPI obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência, exercendo suas atividades de modo a assegurar que os entes regulados respeitem os direitos dos usuários dos serviços públicos, inclusive daqueles organizados sob a forma de sistema e os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, prestem com justiça e equidade serviços adequados, satisfazendo as condições de regularidade, continuidade, segurança, atualidade, generalidade, cortesia na sua prestação e modicidade de tarifas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA COMPETÊNCIA DA ARSEPI\nArt. 6°. À Agência de Regulação, Controle e Fiscalização dos Serviços Públicos -ARSEPI, sem prejuízo de outras competências resultantes dos serviços regulados por Lei, caberá:\nI - exercer o poder de polícia em relação à prestação dos serviços públicos, inclusive sobre aqueles organizados sob a forma de sistema e sobre os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem segundo a legislação, normas e Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna regulamentos pertinentes, fazendo cumprir as disposições regulamentares e as cláusulas contratuais e conveniais correspondentes;\nII - acompanhar e fiscalizar a prestação dos serviços, avaliando o cumprimento das metas e padrões estabelecidos, impondo medidas corretivas e sanções quando for o caso;\nIII - fixar normas e instruções para a melhoria da prestação dos serviços, redução dos seus custos, segurança de suas instalações e atendimento aos usuários, observados os limites estabelecidos na legislação e nos instrumentos de delegação;\nIV - analisar e emitir parecer sobre propostas dos prestadores de serviço quanto a ajustes e modificações nos termos de suas obrigações quanto à prestação dos serviços, aprovando ou rejeitando o que estiver no limite de sua competência;\nV - acompanhar o desempenho econômico-financeiro da execução dos serviços, procedendo à análise e aprovação das revisões e dos reajustes tarifários, ou conforme o caso da retribuição financeira referente aos serviços organizados sob a forma de sistema, das contraprestações e demais preços públicos, para a manutenção do equilíbrio da prestação dos serviços, alterando-os para mais ou para menos, considerando as alterações na estrutura de custos e de mercado, os níveis dos valores financeiros, observados em empresas similares, no contexto do Estado, Nacional e Internacional, os estímulos a eficiência e a modicidade tarifária ou daquela retribuição;\nVI - atender as reclamações dos usuários, citando e solicitando informações e providências do prestador dos serviços bem como acompanhando e comunicando as soluções adotadas;\nVII - mediar os conflitos de interesse entre o concessionário e o poder concedente e entre os usuários e o prestador dos serviços, adotando, no seu âmbito de competência, as decisões que julgar adequadas para a resolução desses conflitos;\nVIII - acompanhar e auditar a manutenção das instalações e recursos operacionais dos sistemas de água e esgotos, assim como a incorporação de novos bens, para garantia das condições de reversão dos ativos ao poder público no termo dos instrumentos de delegação;\nIX - acompanhar e opinar nas decisões do titular relacionadas com alterações dos termos dos instrumentos de delegação, com a sua rescisão antecipada, com as rescisões por término do prazo de delegação ou com as prorrogações dos instrumentos de delegação;\nX - realizar e/ou recomendar ao poder concedente a intervenção na concessão do serviço ou a sua extinção, nos casos previstos na Lei e na forma prevista no contrato ou convênio;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nXI - apoiar o Governo Municipal na formulação da Política Pública e de Ações, bem como em outras atividades que afetem os serviços públicos operados sob concessão ou permissão, inclusive aqueles organizados sob a forma de sistema e em relação aos contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem;\nXII - manter atualizado sistemas de informação sobre os serviços regulados, visando apoiar e subsidiar estudos e decisões sobre o setor;\nXIII - analisar e emitir pareceres sobre propostas de legislação e normas que digam respeito à regulação e controle dos serviços públicos sob sua responsabilidade, daqueles organizados sob a forma de sistema;\nXIV - orientar o Governo Municipal na preparação, montagem e execução de processos para delegação da prestação dos serviços através de concessão, permissão, ainda que organizados sob a forma de sistema, visando garantir a organicidade e compatibilidade daqueles processos com as normas e práticas adequadas de regulação e controle dos serviços;\nXV - prestar assistência técnica a entidades públicas ou privadas em matéria de regulação, controle e fiscalização de serviços públicos;\nXVI - elaborar proposta orçamentária, contratar pessoal para o desempenho de suas funções e aperfeiçoar seus quadros de pessoal administrativo e técnico;\nXVII - elaborar regulamento interno para a realização de audiências e consultas públicas estabelecendo procedimentos para encaminhamento de reclamações, elaboração e aplicação de regras éticas, expedição de resoluções e instruções, emissão de decisões administrativas e respectivos procedimentos recursais.\nXVIII - elaborar a planilha de custo de m3 (metro cúbico) de água que servirá de base para as revisões tarifárias, alterando-os para mais ou para menos, considerando as alterações na estrutura de custos e de mercado, os níveis de tarifas observadas em empresas similares, no contexto do Estado, Nacional e Internacional, os estímulos a eficiência e a modicidade tarifária;\nXIX - orientar o Governo Municipal e aplicar medidas para proteger os usuários do abuso de poder econômico que vise à dominação dos mercados, à eliminação da concorrência e o aumento arbitrário dos lucros;\nXX - zelar pela eficiência econômica e técnica dos serviços submetidos à sua competência regulatória e afetos à sua atuação institucional, com vista as condições de regularidade, continuidade, segurança, atualidade e universalidade;\nXXI - coibir o exercício ilegal dos serviços concedidos ou permitidos, inclusive daqueles organizados sob a forma de sistema e sobre os contratos da saúde celebrados Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem;\nXXII - aplicar as sanções legais e regulamentares em face de descumprimento das normas legais, das normas de regulação e das normas previstas nos instrumentos de delegação, aos prestadores dos serviços públicos, aos que exploram serviços organizados sob a forma de sistema;\nXXIII - elaborar estudos técnicos para a fixação das tarifas, ou conforme o caso da retribuição financeira referente aos serviços organizados sob a forma de sistema, das contraprestações e demais preços públicos;\nXXIV - opinar sobre a extinção da delegação da prestação dos serviços e a reversão dos bens reversíveis, inclusive a sua imediata retomada, na forma da legislação aplicável e dos instrumentos de delegação e contratação dos serviços;\nXXV - requerer dos prestadores de serviços públicos, inclusive dos responsáveis pelos serviços organizados sob a forma de sistema e em relação aos contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, a prestação de todos os dados e informações necessários para o desempenho de suas atividades;\nXXVI - processar e julgar, na esfera administrativa, os pleitos que lhe sejam submetidos em relação aos serviços sujeitos à sua regulação e fiscalização;\nXXVII - administrar os seus recursos financeiros, patrimoniais e de pessoal, bem como atuar na realização de concursos públicos para composição do seu quadro permanentes de servidores, licitações e demais atos de gestão de sua responsabilidade;\nXXVIII - elaborar o seu Regulamento Interno da ARSEPI, que deverá ser publicado no prazo de 60 (sessenta) dias, contados da data da posse De seus Membros, bem como revisá-lo a qualquer tempo, sempre submetendo-o à prévia aprovação do Executivo.\n§ 1º. No exercício de sua competência de regulação, a ARSEPI, quando eventualmente tiver que interferir sobre a prestação do serviço regulado e que importe em repercussões patrimoniais sobre a empresa prestadora ou em alteração significativa na quantidade e qualidade da prestação dos serviços aos usuários, deverá fazê-lo sempre com o prévio conhecimento e consentimento do poder concedente.\n§ 2º. Das decisões finais do Conselho da ARSEPI caberá recurso ao Prefeito.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPITULO III DA ORGANIZAÇÃO DA ARSEPI\nArt. 7º. A ARSEPI terá a seguinte estrutura organizacional:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nI - Conselho de Regulação, Controle e Fiscalização dos Serviços Públicos, inclusive os serviços organizados sob a forma de sistema e aqueles objeto de contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem;\nII - Gabinete do Superintendente;\nIII - Ouvidoria Geral de Serviços Públicos, inclusive os serviços organizados sob a forma de sistema e aqueles objeto de contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem;\nIV - Diretoria de Regulação de Qualidade;\nV - Diretoria de Regulação Econômica e Administrativa;\nVI - Procuradoria Jurídica.\nParágrafo único. Constituir-se-ão tantos Conselhos quantos forem os Serviços Públicos delegados e cuja prestação se sujeite a competência da ARSEPI, inclusive os serviços organizados sob a forma de sistema e aqueles objeto de contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8°. Os Conselheiros, o Superintendente, o Ouvidor Público, os Diretores da ARSEPI e o Procurador Jurídico integrantes da direção superior da Agência, deverão satisfazer, os seguintes e condições:\nI - ser brasileiro;\nII - possuir reputação ilibada e insuspeita idoneidade moral;\nIII - ter notável saber em urna das seguintes áreas atinentes ao exercício do poder regulatório: jurídica, econômica, administrativa ou de engenharia;\nIV - formação gerencial especifica, quando for o caso;\nV- não ser acionista, quotista ou empregado de qualquer entidade regulada;\ne\nVI - não ser cônjuge, companheiro, ou ter qualquer parentesco por consanguinidade ou afinidade, em linha direta ou colateral até o segundo grau, com dirigente ou conselheiro de qualquer entidade regulada ou com pessoa que detenha mais de 1% (um por cento) do capital social das entidades sobre as quais incidira o exercício das funções e competências da ARSEPI.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9°. É vedado aos Conselheiros e dirigentes da ARSEPI, pelo prazo de 02 (dois) anos, a contar da extinção do respectivo mandato, exercerem direta ou indiretamente, qualquer cargo ou função de controlador, diretor, administrador, gerente, preposto, mandatário ou consultor de empresas concessionárias ou permissionárias de serviços públicos, controlados ou regulados pela ARSEPI.\n§ 1°. A infringência ao disposto neste artigo implicará em multa de 100 (cem) Unidade Fiscal Municipal - UFM, cobrável pela ARSEPI, por via executiva sem prejuízo de outras sanções cíveis, administrativas ou criminais cabíveis.\n§ 2°. A posse dos Conselheiros e dirigentes da ARSEPI implica em prévia assinatura de termo de compromisso, cujo conteúdo expressará o disposto neste artigo e no artigo anterior.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI terá em sua estrutura um quadro de cargos isolados de provimento em comissão, funções gratificadas e um quadro de empregos públicos permanentes com as especificações e respectivas remunerações explicitadas nesta Lei.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Aplicar-se-á para fins de atribuição de símbolo, nível e valor de vencimento dos cargos isolados de provimento em comissão da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI, o disposto na Lei Municipal nº. 2.378 de 27 de janeiro de 2017.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Ficam criados, na Estrutura Organizacional da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna, os seguintes cargos isolados de provimento em comissão:\nI - Superintendente;\nII - Ouvidor Geral;\nIII - Diretor de Regulação de Qualidade;\nIV - Diretor de Regulação Econômica e Administrativo;\nV - Procurador Jurídico.\nParágrafo único. A quantidade de vagas a atribuição dos símbolos e os níveis dos cargos isolados de provimento em comissão da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI, constam do Anexo I que integra esta Lei.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Ficam criados, na Estrutura Organizacional da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna, os seguintes empregos públicos, integrantes do quadro permanente:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nI - analista técnico em regulação, controle e fiscalização dos serviços delegados - Administrador, Contador, Advogado, Economista, Engenheiro, Estatístico, Ciência da Computação nas áreas de abrangência e competência da ARSEPI;\nII - agente de fiscalização e regulação;\nIII - auxiliar técnico;\nIV - secretário executivo;\nV - assistente administrativo\nVI - assistente contábil;\nVII - motorista;\nVIII - agente de portaria e comunicação;\nIX - auxiliar de serviços gerais\n§ 1º. A quantidade de vagas, os valores dos salários, os pré-requisitos para investidura e a descrição sintética das atribuições dos empregos públicos, integrantes do quadro permanente da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI, constam dos Anexos II e III que integram esta Lei.\n§ 2º. O regime jurídico dos empregados públicos da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna é o celetista, consoante estabelecido na Lei Municipal nº 2.042, de 18 de junho/2007.\n§ 3º. Em caso de extinção da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI , os ocupantes dos Empregos Públicos criados nos incisos deste artigo, serão remanejados para órgãos da Administração Direta e Indireta deste Município observando suas qualificações e aptidões\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO CONSELHO DE REGULACAO E CONTROLE DOS SERVICOS\nArt. 14. Os Conselhos de Regulação e Controle dos Serviços Públicos, inclusive daqueles organizados sob a forma de sistema, constituem-se como unidade colegiada deliberativa e recursiva das atividades da ARSEPI, cabendo-lhe como principais atribuições:\nI - apreciar e deliberar sobre as normas de funcionamento da ARSEPI;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nII - apreciar os planos de trabalho e as propostas orçamentárias da Agência;\nIII - analisar e encaminhar ao Executivo propostas de normas e regulamentos gerais e específicos para a regulação e controle da prestação de serviços públicos, dependentes de legislação;\nIV - acompanhar a evolução dos padrões de serviços e custos, determinando análises e esclarecimentos nas situações de anormalidade;\nV - analisar e decidir sobre os recursos interpostos das decisões do Superintendente da ARSEPI pelos prestadores dos serviços e usuários;\nVI - analisar e opinar sobre as políticas públicas relativas aos serviços públicos;\nVII - analisar e opinar os reajustes tarifários dos serviços públicos, inclusive sobre aqueles organizados sob a forma de sistema, alterando-os para mais ou para menos, considerando as alterações na estrutura de custos e de mercados, os níveis de tarifas, ou conforme o caso da retribuição financeira, das contraprestações e demais preços públicos, observados em empresas similares, no contexto do Estado, Nacional e Internacional, os estímulos a eficiência e a modicidade.\nVIII - deliberar sobre todas e quaisquer questões afetas às atividades de regulação e controle dos serviços públicos regulados, apresentadas pelo Superintendente de Regulação, Controle e Fiscalização;\nIX - fixar procedimentos administrativos relacionados ao exercício das competências da ARSEPI;\nX - elaborar, aprovar e fazer cumprir o código de ética que regerá a atuação dos conselheiros, dos dirigentes e dos funcionários da ARSEPI.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Cada Conselho de Regulação e Controle dos Serviços Públicos, inclusive daqueles organizados sob a forma de sistema, será integrado:\nI - por 01 (um) representante do Poder Executivo, vinculado à área específica;\nII - por 03 (três) representantes dos usuários dos serviços;\nIII - por 01 (um) representante dos operadores da prestação de serviços;\n§ 1°. Para fins do disposto no inciso II do caput deste artigo, integrará o Conselho que atuará em relação aos serviços de agua e esgotamento sanitário, 03 (três) membros representando os usuários das seguintes categorias: 01 (um) dos domicílios residenciais, indicado pelas associações de moradores e escolhido em assembleia convocada pela Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna ARSEPI em Edital de Chamamento Publico; 01 (um) das industrias indicado pela entidade representativa e 01 (um) indicado pela Associação Comercial de Itabuna.\n§ 2º. Os membros do Conselho referidos no inciso II, inclusive os representantes das categorias referidas no parágrafo anterior, serão indicados ao Executivo para fins de nomeação por Decreto, com seu representante titular e suplente, após chamamento público divulgado em jornal de circulação no Município, bem como no site da Prefeitura, pelas entidades legalmente constituídas e já indicadas nos incisos I, II e III do caput deste artigo e em seu § 1º.\n§ 3°. Os conselheiros serão nomeados pelo Poder Executivo e terão os seus mandatos assegurados, não podendo ser afastados salvo se praticar ato lesivo ao interesse ou ao patrimônio público ou que comprometa a independência e integridade da ARSEPI, apurado na forma da Lei e com amplo direito de defesa.\n§ 4°. As deliberações do Conselho de Regulação e Controle dos Serviços serão adotadas pela maioria absoluta de votos dos seus representantes ou dos suplentes, quando ausentes o titular as reuniões.\n§ 5°. O Conselho será secretariado por um dos seus Conselheiros.\n§ 6°. Os conselheiros serão designados para mandatos de 2 (dois) anos, renováveis por mais 1 (um) período, sendo exigido a partir de então um interregno de 2 (dois) anos para que possam habilitar-se à seleção para novo mandato.\n§ 7°. Os conselheiros terão direito a uma remuneração de R$ 50,00 (cinquenta) reais por reuniões que participem no mês, corrigidos anualmente.\n§ 8°. A remuneração de R$50,00 (cinquenta reais), prevista no parágrafo anterior, não se aplica aos contratados e concursados da ARSEPI, bem como ao representante do Poder Executivo de que trata o inciso I do caput deste artigo.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## CAPÍTULO V DO SUPERINTENDENTE DE REGULACAO E CONTROLE DOS SERVICOS\nArt. 16. O Superintendente de Regulação, Controle e Fiscalização constitui, em caráter individual, a autoridade pública revestida dos poderes legais para exercer a regulação e controle da prestação dos serviços públicos, inclusive daqueles organizados sob a forma de sistema e sobre os contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, de competência municipal dirigindo, para esse fim, a sua estrutura executiva.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. O cargo de Superintendente será exercido em regime de mandato, por até 04 (quatro) anos.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nParágrafo Único. O mandato do Superintendente poderá ser renovado por mais um período, sendo exigido a partir de então, interregno de 4 (quatro) anos para que possa habilitar-se a novo mandato.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A nomeação do Superintendente de Regulação, Controle e Fiscalização, bem como dos demais cargos de direção integrantes do órgão, será de livre escolha do Poder Executivo Municipal, respeitados os requisitos estabelecidos em Lei.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Compete ao Superintendente:\nI - dirigir as atividades da ARSEPI, praticando todos os atos de gestão necessários;\nII - encaminhar ao Conselho de Regulação e Controle dos Serviços Públicos respectivos todas as matérias de análise e decisão daquele Conselho e toda e qualquer matéria sobre a qual deseje o parecer daquele colegiado, em caráter consultivo;\nIII - representar o poder público de regulação e controle perante os prestadores e os usuários dos serviços públicos, determinando procedimentos, orientações e a aplicação de penalidades decorrentes da inobservância ou transgressão de qualquer dispositivo legal ou contratual;\nIV - analisar e decidir sobre os conflitos de interesse e disputas entre o titular dos serviços e os prestadores desses serviços, podendo, para tanto, credenciar delegados técnicos, dentre pessoas de reconhecida competência em suas áreas que, sem vínculo em empregatício com a ARSEPI, agirão por indicação do Superintendente;\nV - cumprir e fazer cumprir as deliberações do Conselho de Regulação, Controle e Fiscalização dos Serviços Públicos, em matéria onde o Conselho seja competente;\nVI - representar junto ao Poder Judiciário, quando requerido, em todas as circunstâncias que possam comprometer a prestação dos serviços, a qualidade do atendimento, o equilíbrio econômico-financeiro da prestação, o patrimônio e a continuidade dos sistemas;\nVII - apresentar anualmente aos Conselhos de Regulação e Controle dos Serviços Públicos, reunidos, seu Plano de Trabalho e Previsão Orçamentária, cem demonstração da farina de equilíbrio financeiro esperada para as atividades da Agência.\nParágrafo Único. A elaboração da proposta orçamentária seguirá as normas fixadas pelo Regime Orçamentário e Financeiro do Município.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO OUVIDOR GERAL DOS SERVICOS Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt. 20. O Ouvidor Geral dos Serviços Públicos, daqueles organizados sob a forma de sistema e dos contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, nomeado por livre escolha do Poder Executivo, terá mandato de 2 (dois) anos.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Compete ao Ouvidor Geral dos Serviços Públicos, daqueles organizados sob a forma de sistema e dos contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, atender às solicitações de informação e esclarecimento feitas pelos usuários sobre a prestação dos serviços e sobre os processos de sua regulação e controle, detendo para esse fim o poder de fazer ou mandar fazer as averiguações necessárias, tanto em relação aos prestadores dos serviços, como em relação à ARSEPI.\n§ 1°. Para o exercício de suas funções, o Ouvidor Geral contará com recursos e com o apoio da estrutura da ARSEPI.\n§ 2°. O atendimento dos pedidos de informações e de esclarecimentos feitos ao Ouvidor Geral, será obrigatório para os responsáveis pelas empresas prestadoras de serviço e pela ARSEPI, sob pena de aplicação das sanções cabíveis.\n§ 3°. Os contratos de concessão ou permissão deverão, obrigatoriamente, dispor sobre as sanções a serem aplicadas aos responsáveis pelas concessionárias quando caracterizada a recusa em atender solicitações encaminhadas pelo Ouvidor Geral.\n§ 4°. A Ouvidoria Geral manterá em caráter permanente um serviço denominado \"0800\" para atendimento aos usuários, om geração de número de protocolo de atendimento.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DA DIRETORIA DE REGULACAO DA QUALIDADE DOS SERVICOS\nArt. 22. A Diretoria de Regulação da Qualidade é responsável por estabelecer as normas e padrões relativos a qualidade da prestação dos serviços, da qualidade do produto, do atendimento aos usuários, da preservação dos sistemas e garantia do atendimento futuro, verificando de modo sistemático o grau de atendimento ou desvio apresentado em cada caso.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. No exercício de suas atribuições compete à Diretoria de Regulação da Qualidade:\nI - realizar estudos e pesquisas que sejam necessários ao suporte das atividades da ARSEPI e, em especial, fornecer elementos técnicos para a definição e/ou modificação dos padrões de operação e de prestação dos serviços;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nII - elaborar as propostas de normas, regulamentos e instruções técnicas para a definição dos padrões de serviço e da fiscalização e acompanhamento da prestação dos serviços;\nIII - executar programas regulares de acompanhamento das informações sobre a prestação dos serviços, visando identificar a regularidade ou desvios no atendimento aos padrões contratados;\nIV - promover, de modo sistemático ou em regime especial, a fiscalização e verificação, em campo, do funcionamento dos sistemas e dos padrões efetivos dos serviços ofertados, identificando e tratando os desvios constatados, inclusive mediante autuações e sanções cabíveis;\nV - realizar, diretamente ou através de terceiros, auditorias e processos de certificação técnica nos sistemas, elaborando e apresentando seus resultados e propostas de medidas decorrentes;\nVI - definir e estruturar os sistemas de coleta, tratamento, guarda, recuperação e disseminação das informações sobre as atividades de interesse para o planejamento e monitoração dos serviços públicos regulados;\nVII - definir os dados a serem requeridos dos prestadores dos serviços e a periodicidade de seu fornecimento para fins de alimentação das bases de dados do sistema de informações e o acompanhamento da evolução da prestação dos serviços;\nVIII - montar e administrar as bases de dados sobre os serviços regulados, mantendo-as atualizadas e disponíveis para utilização;\nIX - interconectar o sistema de informações de serviços públicos com outros sistemas de informações e bases de dados, provendo e acessando informações para o atendimento das necessidades de planejamento e monitoração das atividades;\nX - elaborar relatórios regulares de sistematização e divulgação das informações e dados que permitam à sociedade e aos interessados em geral acompanhar o desempenho e evolução dos serviços, publicando-os semestralmente, nos meses de junho e dezembro, disponibilizando esses dados no site oficial da Prefeitura Municipal e em seu Diário Oficial Eletrônico, com o envio de copias para os Poderes Executivo e Legislativo deste Município.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DA DIRETORIA DE REGULACAO ECONÔMICA E ADMINISTRATIVA\nArt. 24. A Diretoria de Regulação Econômica e Administrativa é responsável pela regulação e controle dos aspectos econômicos e financeiros da prestação dos serviços, cabendo-lhe administrar as tarifas, ou conforme o caso a retribuição financeira referente aos serviços organizados sob a forma de sistema, as contraprestações e demais preços públicos, visando garanti o equilíbrio econômico e financeiro dos sistemas, e Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna acompanhar o desempenho e qualidade da gestão econômica e financeira dos operadores, como forma de garantir a continuidade da prestação dos serviços e sua economicidade em regime de exploração econômica eficiente bem como pelo apoio logístico necessário para o pleno exercício das atividades da ARSEPI.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. No exercício de suas atribuições, compete à Diretoria de Regulação Econômica e Administrativa:\nI - propor, mediante estudos, os processos de regulação econômica, regimes e fórmulas tarifárias, ou conforme o caso de retribuição financeira referente aos serviços organizados sob a forma de sistema, de contraprestações e de preços públicos, para os serviços regulados;\nII - realizar, direta ou indiretamente, estudos e análises das propostas de revisão de tarifas, ou conforme o caso de retribuição financeira referente aos serviços organizados sob a forma de sistema, de contraprestações e de preços públicos, com base nos regimes e condições estabelecidas nos contratos de concessão e permissão para prestação dos serviços, fornecendo os elementos para análise e decisão pelo poder concedente;\nIII - acompanhar, sistematicamente, a evolução dos custos da prestação dos serviços públicos, inclusive daqueles organizados sob a forma de sistema e dos contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, inclusive os referentes aos investimentos, visando comparar os níveis de eficiência em vários sistemas e prestadores de serviço;\nIV - definir procedimentos e realizar, direta ou indiretamente, auditorias econômico-financeiras nos prestadores dos serviços visando acompanhar o seu empenho e a sua capacidade econômica e financeira para manter a prestação futura dos serviços;\nV - promover a simulação de mercado competitivo para as atividades reguladas de prestação dos serviços públicos, inclusive daqueles organizados sob a forma de sistema e dos contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, mediante procedimentos de comparação por parâmetros de desempenho;\nVI - elaborar e operar sistemas de informações e bases de dados que sejam necessários para apoio aos estudos e às atividades realizadas pela Diretoria;\nVII - fornecer o apoio necessário ao exercício das atividades da ARSEPI em que se refere a gestão de seus recursos humanos, financeiros e patrimoniais.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DA PROCURADORIA JURÍDICA Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt. 26. A Procuradoria Jurídica é responsável pelos contratos e todos os atos jurídicos que disciplinem a relação entre ARSEPI, os prestadores e os usuários dos serviços, cabendo-lhe ainda promover a defesa dos interesses do sistema de regulação dos serviços e o equacionamento das questões jurídico-legais requeridas pelo funcionamento das funções de regulação e controle dos serviços.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. No exercício de suas atribuições, compete à Procuradoria Jurídica:\nI - redigir e/ou orientar a elaboração de todas as propostas de legislação, normas, regulamentos e quaisquer instrumentos de natureza legal, visando garantir a legalidade e propriedade desses instrumentos;\nII - analisar e emitir parecer sobre os contratos de concessão e permissão dos serviços, inclusive sobre aqueles organizados sob a forma de sistema, e das condições especiais que assegurem nos mesmos, os requisitos para o exercício das atividades de regulação e controle de sua prestação;\nIII - apoiar, nos aspectos jurídico-legais, as atividades da ARSEPI, em suas várias unidades organizacionais;\nIV - promover as ações competentes para a defesa dos interesses da ARSEPI, em juízo ou fora dele;\nV - assistir o relacionamento da ARSEPI com os titulares do poder concedente dos serviços, com os prestadores de serviços e com os usuários dos serviços, ou quaisquer outros atores;\nVI - promover ações regulares de caráter preventivo no âmbito da ARSEPI e de suas relações externas, visando prevenir a legalidade das ações e evitar o surgimento de demandas legais ou administrativas desnecessárias.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## CAPÍTULO X DO FUNCIONAMENTO DAS ATIVIDADES DE REGULACAO E CONTROLE\nArt. 28 . As atividades de regulação e controle da prestação dos serviços públicos, inclusive daqueles organizados sob a forma de sistema, serão realizadas de acordo com as disposições legais sobre a sua prestação, sobre a garantia do direito dos consumidores, da ordem econômica e da defesa da economia popular, sobre a preservação do meio-ambiente, a defesa da vida e a saúde pública, assim como o que dispuserem, de modo específico, as leis, regulamentos, normas, instruções e os contratos de concessão, de permissão e outros instrumentos para a prestação dos serviços e, em especial, a Lei Municipal de Prestação de Serviços Públicos.\nParágrafo Único. A ARSEPI se articulará com outros órgãos e entidades, dos vários níveis de governo responsáveis pela regulação e controle nas áreas de interface e de interesse comum para os serviços públicos, inclusive para aqueles organizados sob a forma de sistema e em relação aos contratos da saúde celebrados com pessoa jurídica Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem, como as de meio ambiente, saúde e gestão dos recursos hídricos, visando garantir uma ação integrada e econômica, concentrando suas ações diretamente naqueles aspectos que digam respeito especificamente à prestação dos serviços.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. No exercício da regulação e controle dos serviços, a ARSEPI poderá atuar através do regime normal, do regime de acompanhamento especial e do regime de administração especial.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Define-se como regime normal, a atuação da ARSEPI através da fixação de normas e padrões para a prestação regular dos serviços e a execução sistemática de atividades de acompanhamento de informações regulares dos seus prestadores e as de fiscalização corrente dos serviços prestados.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. O regime de acompanhamento especial será adotado pela ARSEPI, naquelas condições em que as atividades do regime normal tenham reconhecido a existência de fatos anômalos ou dificuldades especiais do serviço e/ou de seu prestador, e para cuja verificação e correção se exija uma maior presença do órgão regulador e de controle junto ao prestador do serviço e ao sistema.\nParágrafo Único - Dentre as formas para o exercício da regulação e acompanhamento especial, a ARSEPI poderá exigir do prestador do serviço o afastamento temporário de algum dos seus dirigentes, indicando, ou solicitando do poder concedente, alguém para ocupar essa posição enquanto durar esse regime.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. O regime de administração especial só será adotado pela ARSEPI naquelas condições em que se configurar grave ameaça para a prestação dos serviços ou sua manutenção e preservação futura e terá por finalidade avaliar a exata extensão dos problemas e a proposição de remédio adequado, inclusive a retomada pelo poder titular dos serviços, da concessão ou permissão, inclusive daqueles organizados sob a forma de sistema.\nParágrafo Único. Na ocorrência dessa situação, sempre que possível, este regime será diretamente exercido por intermédio de ARSEPI, neste caso, apoiando diretamente autoridade designada pelo Poder Concedente, cabendo a essa autoridade o exercício dessas atribuições.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33 . O Superintendente expedirá os atos próprios para execução dos regimes de acompanhamento especial ou de administração especial, dando ciência ao titular dos serviços, inclusive ao titular daqueles organizados sob a forma de sistema e ao Conselho de Regulação e Controle dos Serviços Públicos respectivo, das razões e das medidas adotadas.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. As entidades e órgãos públicos ou privados, prestadores de serviços regulados e controlados pela ARSEPI, que venham a incorrer em alguma infração às Leis, Regulamentos, Contratos e outras normas pertinentes, ou ainda que não cumpram adequadamente as ordens, instruções e resoluções da ARSEPI, serão passíveis das Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna sanções previstas na Lei Federal n.º 8.987, de 13 de fevereiro de 1995 e na legislação municipal específica relativa aos serviços e outras aplicáveis.\nParágrafo Único. As sanções serão aplicadas diretamente pelo Superintendente, atendidas as formalidades que as originaram e indicadas as suas razões, no auto de infração.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35.- Dos atos do Superintendente caberá recurso ao Conselho de Regulação e Controle dos Serviços Públicos respectivos.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "## CAPÍTULO XI DA RECEITA PARA FINANCIAMENTO DAS ATIVIDADES DA ARSEPI\nArt. 36. As atividades da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI serão custeadas pelas receitas previstas nesta Lei, as quais constituirão anualmente sua proposta orçamentária e integrará a Lei Orçamentária do Município.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. Constituem receitas da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI, dentre outras fontes de recursos, as seguintes:\nI - da taxa de Regulação, Controle e Fiscalização dos Serviços Delegados - TRCF, instituída por Lei;\nII - de dotações orçamentárias atribuídas pelo Município em seus orçamentos, bem como em créditos adicionais;\nIII - do produto da venda de publicações, de material técnico, de dados e de informações sobre o serviço;\nIV - de doações, legados, subvenções e contribuições de qualquer natureza realizadas por entidades não reguladas;\nV - provenientes de convênios, acordos ou contratos celebrados com órgãos de direito público ou entidades privadas, nacionais ou estrangeiras;\nVI - dos rendimentos de operações financeiras que realizar com recursos próprios;\nVII - de emolumentos e preços cobrados em decorrência do exercício de regulação bem como quantias recebidas pela aprovação de laudos e prestação de serviços técnicos pela ARSEPI;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nVIII - das multas e de indenizações atribuídas à ARSEPI nos contratos de delegação dos serviços, aquelas decorrentes de decisões judiciais, de legislação ou de normas regulamentares aplicáveis;\nIX - rendas de bens patrimoniais ou produto de sua alienação, na forma da legislação pertinente;\nX - outras receitas.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. Os recursos financeiros da ARSEPI serão aplicados, exclusivamente, nas atividades do órgão, na forma prevista no seu orçamento.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "## CAPÍTULO XII DO PATRIMÔNIO\nArt. 39. O Patrimônio da ARSEPI é constituído:\nI - pelos bens móveis, imóveis, veículos, equipamentos e instalações que vierem a ser incorporados ou transferidos;\nII- pelos bens e direitos, que a qualquer título lhe venham a ser adjudicados e transferidos;\nIII - pelas incorporações provenientes de rendas patrimoniais;\nIV - pelos bens móveis doados pelo Município e pelo Estado da Bahia, bem como outras doações e contribuições de pessoas físicas ou jurídicas, públicas ou privadas, nacionais ou estrangeiras;\nV - pelas ações e por outros valores que lhe forem conferidos, excetuando os de empresas prestadoras de serviços regulados;\nVI - O que vier ser constituído na forma legal.\n§ 1º. Integra, também, o patrimônio da ARSEPI o acervo de órgão municipal extinto em decorrência de delegação de serviços públicos, inclusive aqueles organizados sob a forma de sistema.\n§ 2º. Em caso de extinção da ARSEPI, seus bens reverterão ao patrimônio do Município.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "## CAPÍTULO XIII DA ADMINISTRAÇÃO DA ARSEPI\nArt. 40. O Plano de Trabalho a Previsão Orçamentária, uma vez apreciado, servirá de base para a negociação entre a administração da ARSEPI e o Gabinete do Prefeito, para a celebração de um contrato de gestão com a administração pública municipal.\n§ 1° - O contrato de gestão s+-á o instrumento de controle da atuação administrativa da ARSEPI e da avaliação do seu desempenho, constituindo elemento integrante da prestação de contas do Gabinete do Prefeito.\n§ 2° - O contrato de gestão será avaliado periodicamente e, se necessário, revisado, com a assistência dos Conselhos de Regulação e Controle dos Serviços Públicos respectivos, sem prejuízo das responsabilidades da direção superior da ARSEPI para cumpri-lo.\n§ 3° - O contrato de gestão, além de estabelecer parâmetros para a administração interna da ARSEPI, deve estabelecer nos programas anuais de trabalho, indicadores que permitam quantificar e qualificar, de forma objetiva, a avaliação do seu desempenho.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. Observadas às normas legais do regime financeiro das autarquias, os recursos serão administrados diretamente pela Superintendência, através de contas bancárias movimentadas pela assinatura conjunta do Superintendente e do Diretor de Regulação Econômica e Administrativo do órgão.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. O Plano de Trabalho e Previsão Orçamentária, uma vez apreciado, servirá de base para a negociação entre a administração da ARSEPI e o Gabinete do Prefeito, para a celebração de um contrato de gestão com a administração pública municipal.\n§ 1° - O contrato de gestão será o instrumento de controle da atuação administrativa da ARSEPI e da avaliação do seu desempenho, constituindo elemento integrante da prestação de contas do Gabinete do Prefeito.\n§ 2° - O contrato de gestão será avaliado periodicamente e, se necessário, revisado, com a assistência dos Conselhos de Regulação e Controle dos Serviços Públicos respectivos, sem prejuízo das responsabilidades da direção superior da ARSEPI para cumpri-lo.\n§ 3° - O contrato de gestão, além de estabelecer parâmetros para a administração interna da ARSEPI, deve estabelecer nos programas anuais de trabalho, indicadores que permitam quantificar e qualificar, de forma objetiva, a avaliação do seu desempenho.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. Observadas às normas legais do regime financeiro das autarquias, os recursos serão administrados diretamente pela Superintendência, através de contas bancárias movimentadas pela assinatura conjunta do Superintendente e do Diretor de Regulação Econômica e Administrativo do órgão.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "## CAPÍTULO XIV DAS SANÇÕES ADMINISTRATIVAS\nArt. 44. A inobservância dos atos normativos expedidos pela ARSEPI, das normas reguladoras dos serviços, inclusive daqueles organizados sob a forma de sistema, bem como dos deveres decorrentes dos contratos de delegação, sem prejuízo de outras penalidades de natureza civil, penal e administrativa, observando-se sempre o contraditório e a ampla defesa, sujeitará os infratores às seguintes sanções aplicáveis pela Agência:\nI - Advertência;\nII - multa, na forma prevista no instrumento convocatório ou no contrato;\nIII - multa progressiva na hipótese de reincidência, quando autorizada pelo poder concedente, devendo o produto da mesma ser aplicado na melhoria do respectivo serviço;\nIV - termo de ajuste de conduta;\nV - suspensão temporária de participação em licitação e impedimento de contratar com a Administração Pública Municipal, por prazo não superior a 4 (quatro) anos, com a emissão de declaração de inidoneidade.\n§ 1º. O valor da multa deverá ser fixado levando em consideração a condição econômica do infrator e a proporcionalidade entre a gravidade da infração e a intensidade da sanção, em observância aos princípios da razoabilidade e proporcionalidade, sempre motivada pela ARSEPI.\n§ 2º. Quando da verificação das hipóteses cabíveis no contrato de delegação, no regulamento do serviço, inclusive daqueles organizados sob a forma de sistema, e somente após a observância de todos os procedimentos cabíveis e motivação aplicável, a ARSEPI, poderá opinar ao poder concedente sobre a encampação do serviço.\n§ 3º. As sanções previstas no caput deste artigo poderão ser aplicadas cumulativamente.\n§ 4º A existência de sanção anterior, será considerada como agravante na aplicação de outra sanção.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. O Regimento Interno da ARSEPI indicará as autoridades responsáveis para lavrar auto de infração e instaurar o processo administrativo.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46. As infrações serão apuradas em processo administrativo, que deverá conter os elementos suficientes para determinar a natureza da infração, a individualização e a gradação da penalidade, assegurado o direito do contraditório e a ampla defesa.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "Art. 47. Nas infrações praticadas por pessoa jurídica, também serão punidos com a sanção de multa seus administradores ou controladores, quando tiverem agido de má-fé, sem prejuízo das sanções cíveis e penais.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48. Toda acusação será circunstanciada, permanecendo em sigilo até sua completa apuração.\n§ 1º Será mantido o sigilo da identidade do denunciante, vedada a apuração de denúncias anônimas.\n§ 2º Somente medidas cautelares urgentes poderão ser tomadas antes da defesa.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "Art. 49. As disposições específicas e as circunstâncias a respeito das sanções administrativas serão estabelecidas em regulamento.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "## CAPÍTULO XV DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\nArt. 50. A ARSEPI executará suas atividades diretamente, por seus servidores próprios ou requisitados, ou indiretamente, por intermédio da contratação de prestadores de serviço.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51. A ARSEPI poderá requisitar, com ônus, servidores de órgãos e entidades integrantes da administração pública municipal direta, indireta ou fundacional, quaisquer que sejam as funções a serem exercidas.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. Fica autorizado o Poder Executivo a abrir, para o exercício de 2017, crédito especial até o limite de R$ 1.500.000,00 (hum milhão e quinhentos mil reais), tendo como origem as fontes previstas no parágrafo 1°, incisos I e II, do artigo 43 da Lei Federal n° 4.320, de 27 março de 1964.\nArt. 45 - Durante o período no qual as receitas de que trata o artigo 38 ainda não tiverem sido disponibilizadas para o custeio das operações da ARSEPI, o Poder Executivo deverá submeter à Câmara de Vereadores requerimento para alocação de recursos necessários ao financiamento de tais operações.\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "Art. 53. A primeira indicação dos conselheiros para a instalação do Conselho de Regulação e Controle dos Serviços Públicos observará prazos diferenciados de mandato da seguinte forma: 18 (dezoito) meses: para o representante dos operadores de serviços;\n24 (vinte e quatro) meses para o representante dás governo municipal; e 24 (vinte e quatro) meses para o(s) representante(s) dos usuários.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. O provimento dos empregos públicos do quadro permanente da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI, dar-se-á por concurso público cujo edital deverá, obrigatoriamente, quantificar o número de vagas por categoria profissional, observando inclusive por função.\nParágrafo único. Para o desempenho de suas atividades, até que seja realizado o concurso publico para provimento dos empregos, a ARSEPI poderá promover a contratação temporária nos termos da Lei Municipal nº. 2.391 de 19 de maio de 2017 e requisitar ou receber servidores do Município Itabuna ou de outras esferas de governo, mediante cessão de servidores, com ou sem ônus para origem.\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "Art. 55. O Regimento Interno, que será objeto de resolução, contemplará os mecanismos que garantirão o pleno funcionamento do Conselho de Regulação e Controle dos serviços públicos, inclusive daqueles organizados sob a forma de sistema e dos contratos da saúde celebrados com pessoa jurídica para prestação de serviços hospitalares, médicos, exames e testes laboratoriais e por imagem.\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56. - Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "Art. 57 - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 10 de julho de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.399, de 10 de julho de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-02385",
+   "short": "Lei 2385/2017",
+   "title": "Lei nº 2.385, de 2 de março de 2017",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/254",
+   "first_law": "lei-2017-02385",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-03-02",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2017/254/2.385.pdf",
+     "sha256": "7c7e3d1ef8bd85a9bee28f0ffd819d4db56a0f9baa752464db28ae49338bfcac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.385, de 02 de março de 2017 Altera a redação original constante do § 1º, art. 2º da Lei Municipal nº 1.774, de 25 de setembro de 1998, alterada pelas Leis ns.º 2.255 e 2.326, datadas de 20 de novembro de 2013 e 26 de agosto de 2015, respectivamente, na forma que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica alterada a redação original constante do § 1º, art. 2º da Lei Municipal nº 1.774, de 25 de setembro de 1998, passando a vigorar da seguinte forma:\n\"Art.\n2º - ..................................................................................................................................\n§ 1º - As áreas de terra objeto da doação de que trata o \"caput\" deste artigo, serão reincorporadas ao Patrimônio Público Municipal se, no prazo de 03 (três) anos, contados da data da Escritura Pública de Doação, as Indústrias, Empresas de Distribuição, Logísticas e \"Call Center's\", não estiverem instaladas nas respectivas áreas.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Ficam revogadas as disposições em contrário, em especial, a redação original constante do § 1º, art. 2º da Lei Municipal nº 1.774, de 25 de setembro de 1998\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.385, de 2 de março de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-02384",
+   "short": "Lei 2384/2017",
+   "title": "Lei nº 2.384, de 2 de março de 2017",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/253",
+   "first_law": "lei-2017-02384",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-03-02",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2017/253/2.384.pdf",
+     "sha256": "e0dba5056028797acddddb9b8589593f5d701443b0115c9b623f570a7d5af019",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.384, de 02 de março de 2017 Institui o Dia Municipal do Desbravador da Igreja Adventista do Sétimo Dia no âmbito do Município de Itabuna e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído no âmbito do Município de Itabuna o \"Dia do Desbravador da Igreja Adventista do Sétimo Dia\", a ser comemorado anualmente no dia 25 de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O dia instituído na forma do artigo anterior será comemorado anualmente com sessão especial na Câmara Municipal, tendo ampla divulgação, oportunidade esta em que serão ouvidos lideranças e diretores de clubes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. As despesas decorrentes da execução desta Lei ocorrerão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta Lei entrará em vigor na data de sua publicação, a qual se deverá se processar nos termos do art. 107, da Lei Orgânica Municipal e através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 02 de março de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.384, de 2 de março de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-02383",
+   "short": "Lei 2383/2017",
+   "title": "Lei nº 2.383, de 2 de março de 2017",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/252",
+   "first_law": "lei-2017-02383",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-03-02",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2017/252/2.383.pdf",
+     "sha256": "a21beb70da6f925818ca77d9820395215431a2ab9e28374f1b0da7a35033a8d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.383, de 02 de março de 2017 Altera a Lei Municipal nº 2.099, de 05 de setembro de 2008 - Fundo Municipal de Habitação de Interesse Social - FMHIS, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. O art. 3º, \"caput\", inciso I, §§ 1º e 8º, da Lei Municipal nº 2.099, de 05 de setembro de 2008, passam a vigorar com a seguinte redação:\n\"Art. 3º - O Conselho Gestor é órgão de caráter deliberativo e será composto por representantes de entidades públicas e privadas, bem como de segmentos da sociedade ligados à área de habitação, tendo como garantia o princípio democrático de escolha de seus representantes e a proporção de ¼ (um quarto) das vagas aos representantes de movimentos populares.\nI - ÓRGÃOS PÚBLICOS\na)01 (um) representante da Secretaria Municipal de Planejamento e Tecnologia;\nb)01 (um) representante da Secretaria Municipal de Assistência Social;\nc)01 (um) representante da Secretaria Municipal de Desenvolvimento Urbano;\nd)01 (um) representante da Secretaria Municipal de Governo.\n§ 1º - A Presidência do Conselho - Gestor do Fundo Municipal de Habitação de Interesse Social será exercida pelo Secretário Municipal de Desenvolvimento Urbano.\n§ 8º - A Secretaria Municipal de Planejamento e Tecnologia viabilizará, juntamente com a Secretaria Municipal de Desenvolvimento Urbano, a captação de recursos econômicos e financeiros necessários ao funcionamento do Conselho-Gestor do Fundo Municipal de Habitação de Interesse Social.\"\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna 9 - Ano V - Nº 1953\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entrará em vigor na data de sua publicação, devendo a Lei Municipal nº.\n2.099, de 05 de setembro de 2008 ser republicada com a indexação das alterações promovidas por esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Revogam-se as disposições em contrário, em especial o texto da Lei Municipal nº.\n2.099, de 05 de setembro de 2008, alterado na forma do disposto nesta Lei.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 02 de março de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.383, de 2 de março de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

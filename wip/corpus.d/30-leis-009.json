@@ -1,0 +1,1446 @@
+{
+ "country": {
+  "code": "BR-BA-ITABUNA",
+  "name": "Itabuna",
+  "slug": "brazil-itabuna-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Itabuna (SAPL)",
+   "email": "sapl@itabuna.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Itabuna, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "15 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2017-02377": {
+   "label": "Lei nº 2.377, de 19 de janeiro de 2017",
+   "title": "Cria o emprego público de Condutor Socorrista vinculado à Secretaria Municipal de Saúde e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2017-01-19",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/246",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2016-02367": {
+   "label": "Lei nº 2.367, de 4 de novembro de 2016",
+   "title": "Dispõe sobre a instituição de diretrizes para o PARCELAMENTO DO SOLO URBANO DO MUNICÍPIO DE ITABUNA e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2016-11-04",
+   "published": "2017-06-09",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/64",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2016-02359": {
+   "label": "Lei nº 2.359, de 25 de abril de 2016",
+   "title": "Cria a Ouvidoria da Câmara Municipal de Itabuna, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2016-04-25",
+   "published": "2016-04-27",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/56",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2016-02357": {
+   "label": "Lei nº 2.357, de 20 de abril de 2016",
+   "title": "Assegura aos servidores públicos da Administração Centralizada, Descentralizada e Fundacional do Município de Itabuna o benefício \"Ticket Alimentação\", nos termos e na forma que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2016-04-20",
+   "published": "2016-04-25",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/54",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2016-02356": {
+   "label": "Lei nº 2.356, de 9 de março de 2016",
+   "title": "Altera a Lei Municipal nº 2.042, de 18 de junho de 2007 - Quadro Geral de Pessoal, define o regime jurídico dos servidores públicos da Administração Direta e Indireta do Município de Itabuna, na parte e forma que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2016-03-09",
+   "published": "2016-03-12",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/53",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2016-02355": {
+   "label": "Lei nº 2.355, de 9 de março de 2016",
+   "title": "Institui o Quadro de Pessoal e o Plano de Carreira dos Servidores Públicos da Fundação de Atenção à Saúde de Itabuna - FASI e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2016-03-09",
+   "published": "2016-03-14",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/52",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2016-02354": {
+   "label": "Lei nº 2.354, de 9 de março de 2016",
+   "title": "Autoriza a colocação de brinquedos e equipamentos para crianças e pessoas portadoras de necessidades especiais em parque, praças e outros locais públicos destinados à prática de esportes e lazer e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2016-03-09",
+   "published": "2016-03-18",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/51",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2016-02353": {
+   "label": "Lei nº 2.353, de 9 de março de 2016",
+   "title": "Dispõe sobre a obrigatoriedade de contratação de Bombeiros Civis no âmbito no Município de Itabuna e seus distritos, por estabelecimentos onde haja grande circulação de pessoas e, dá outras providencias.",
+   "kind": "law",
+   "enacted": "2016-03-09",
+   "published": "2016-03-18",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/50",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-02341": {
+   "label": "Lei nº 2.341, de 8 de dezembro de 2015",
+   "title": "Institui mecanismo de retenção de provisões de encargos trabalhistas e previdenciários nos contratos de serviços no âmbito do Município de Itabuna e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2015-12-08",
+   "published": "2016-02-11",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/102",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-02340": {
+   "label": "Lei nº 2.340, de 27 de novembro de 2015",
+   "title": "Altera a redação original do art. 2º da Lei Municipal nº 2.260, de 19 de dezembro de 2013 e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2015-11-27",
+   "published": "2015-12-01",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-02337": {
+   "label": "Lei nº 2.337, de 24 de novembro de 2015",
+   "title": "Dispõe sobre o reconhecimento de Utilidade Pública Municipal da entidade que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2015-11-24",
+   "published": "2015-12-01",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/99",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-02334": {
+   "label": "Lei nº 2.334, de 6 de novembro de 2015",
+   "title": "Dispõe sobre o Reconhecimento de Utilidade Pública Municipal da entidade que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2015-11-06",
+   "published": "2015-12-30",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/104",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-02324": {
+   "label": "Lei nº 2.324, de 30 de junho de 2015",
+   "title": "Reconhece de Utilidade Pública Municipal, a entidade filantrópica que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2015-06-30",
+   "published": "2015-07-07",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/87",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-02323": {
+   "label": "Lei nº 2.323, de 30 de junho de 2015",
+   "title": "Reconhece de Utilidade Pública Municipal, a entidade filantrópica que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2015-06-30",
+   "published": "2015-07-07",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/86",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-02322": {
+   "label": "Lei nº 2.322, de 30 de junho de 2015",
+   "title": "Dispõe sobre a garantia de matrícula para ALUNOS COM DEFICIÊNCIA LOCOMOTORA nas escadas municipais próximas de suas residências, e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2015-06-30",
+   "published": "2015-07-07",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/85",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2017-02377",
+   "short": "Lei 2377/2017",
+   "title": "Lei nº 2.377, de 19 de janeiro de 2017",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/246",
+   "first_law": "lei-2017-02377",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-01-19",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2017/246/2.377.pdf",
+     "sha256": "723615dbf2243ec4878b8c633aba08c5356613ca0aa838339e7c284513aefb71",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.377, de 19 de janeiro de 2017 EMENTA: Cria o emprego público de CONDUTOR SOCORRISTA vinculado à Secretaria Municipal de Saúde e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica criado o emprego público de CONDUTOR SOCORRISTA, vinculado à Secretaria Municipal de Saúde, cujas atribuições, quantidade e vencimentos constam dos ANEXOS I e II, integrantes desta Lei.\nParágrafo único - Em decorrência do emprego público criado no \"caput\" deste artigo, a quantidade de vagas no emprego público de Motorista constantes do Anexo I, da Lei Municipal nº 2.042, de 18 de junho de 2007, alterado pela Lei Municipal nº 2.356, de 09 de março de 2016, passa a ser 19 (dezenove) vagas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O ingresso no emprego público de Condutor Socorrista far-se-á mediante concurso público de provas ou de provas e títulos obedecidos os seguintes requisitos:\nI - certificado de conclusão do ensino médio;\nII - ser maior de 21 (vinte e um) anos;\nIII - possuir Carteira Nacional de Habilitação - CNH, categoria \"D\" ou \"E\" há mais de 02 (dois) anos;\nIV - certificado de aprovação em Curso Especializado para Condutores de Veículos de Emergência reconhecido pelo DETRAN - BA, de que trata a Resolução CONTRAN nº 285, de 29 de julho de 2008; e\nV - certificação de capacitação em Curso de Atendimento Pré-Hospitalar, com carga horária mínima de 40 (quarenta) horas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. As atribuições básicas dos servidores ocupantes do emprego público de Condutor Socorrista, criado por esta Lei, são as fixadas no Anexo II que integra este Decreto.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A jornada de trabalho do Condutor Socorrista será de 44 (quarenta e quatro) horas semanais, que poderá ser cumprida, a critério da Secretaria Municipal de Saúde, como diarista ou em regime de plantão, com a prestação diária de 12 (doze) horas contínuas de trabalho respeitado o intervalo mínimo de 01 (uma) hora para descanso e alimentação e 36 (trinta e seis) horas contínuas de descanso.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Os atuais 19 (dezenove) motoristas que exercem suas funções no Serviço de Atendimento Móvel de Urgência - SAMU 192 deverão ser enquadrados no emprego público de Condutor Socorrista ora criado, desde que seus titulares comprovem o preenchimento dos requisitos exigidos para o provimento desses cargos.\n§ 1º. O enquadramento funcional descrito no \"caput\" deste artigo dar-se-á mediante opção formalizada pelo servidor no Departamento de Recursos Humanos da Secretaria Municipal de Administração, através do preenchimento de formulário próprio, no prazo de 10 (dez) dias, contados da data da publicação desta Lei.\n§ 2º. No ato da formalização da opção o servidor deverá apresentar cópias reprográficas acompanhadas dos originais, que serão devolvidos após conferência, dos documentos que comprovem o preenchimento dos requisitos exigidos no art. 2º, incisos I a V desta Lei, para o provimento do emprego público.\n§ 3º. Os atuais titulares dos cargos de Motorista do SAMU 192 que não realizarem a opção na forma e no prazo previsto neste artigo permanecerão exercendo as atribuições inerentes aos cargos que ocupam.\n§ 4º. Conforme forem se operando os enquadramentos autorizados por esta Lei, os servidores que optarem pelo emprego público de Condutor Socorrista, deverão ser lotados no quadro de servidores da Secretaria Municipal de Saúde.\n§ 5º. O processo de enquadramento dos motoristas municipais no emprego público criado por esta Lei, deverá ser regulamentado por ato infra legal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Aplica-se ao emprego público criado por esta Lei as normas da Consolidação das Leis do Trabalho - CLT e demais acordos coletivos celebrados pelo Município de Itabuna, inerente ao exercício desta atividade.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nParágrafo único - Fica assegurado aos Condutores Socorristas a percepção de adicional de insalubridade, bem como de adicional noturno, sendo este último devido quando o efetivo exercício do labor ou do estado de prontidão no período das 22:00 às 05:00 hs. (vinte e duas horas às cinco horas).\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. As despesas decorrentes da execução desta Lei Complementar correrão por conta de dotações próprias, consignadas no orçamento municipal vigente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 19 de janeiro de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.377, de 19 de janeiro de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2016-02367",
+   "short": "Lei 2367/2016",
+   "title": "Lei nº 2.367, de 4 de novembro de 2016",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/64",
+   "first_law": "lei-2016-02367",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-06-09",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2016/64/lei_n_2.367_-_2016.pdf",
+     "sha256": "797e23eeb68a010a2183964ddc5657489ccbd5e484e8db5e628c5cb9f3f53c17",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.367, de 04 de novembro de 2016 EMENTA: Dispõe sobre a instituição de diretrizes para o PARCELAMENTO DO SOLO URBANO DO MUNICÍPIO DE ITABUNA e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DO PARCELAMENTO DO SOLO\n## SEÇÃO I DISPOSIÇÕES GERAIS\nArt. 1º. Ficam instituídas as diretrizes para o Parcelamento do Solo Urbano do Município de Itabuna, em complemento às disposições contidas no Código de Obras e no Código Municipal do Meio Ambiente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O parcelamento do solo urbano far-se-á por meio de loteamento, desmembramento, desdobro, remembramento ou condomínio horizontal e demais conceitos explicitados neste caput.\nParágrafo único. Entende-se por Loteamento, Desmembramento, Desdobro, Remembramento e Condomínio Horizontal, além dos conceitos de Área Verde, Área Institucional e Vias de Circulação, o seguinte:\na) Loteamento - qualquer divisão do solo, de que resultem novas unidades imobiliárias, implicando abertura de logradouros públicos ou ampliação dos existentes, doação de áreas públicas e realização de obras de urbanização.\nb) Desmembramento - qualquer divisão de gleba voltada para logradouro público, de que resultem novas unidades imobiliárias, desde que não implique na criação de novas vias e logradouros públicos, nem prolongamento, modificação ou ampliação dos existentes.\nc) Desdobro - a divisão de um lote integrante de loteamento ou de desmembramento, para formação de novo ou novos lotes.\nd) Remembramento - a unificação de dois ou mais lotes.\ne) Condomínio Horizontal - a divisão interna de uma gleba, para uso e ocupação por diferentes proprietários, mediante a instituição de um regulamento interno, com reserva de áreas e vias de propriedade do próprio condomínio.\nf) Área Verde - espaço de domínio público que desempenhe função ecológica, paisagística e recreativa, propiciando a melhoria da qualidade estética, funcional e ambiental da cidade, sendo dotado de vegetação e espaços livres de permeabilização, como praças e jardins.\ng) Área Institucional - área pública destinada à instalação de equipamentos urbanos e comunitários, tais como escolas, creches, postos de saúde, ginásios de esportes, delegacias de polícia, caixas d´água e outros similares, mantidos pelo poder público ou por entidades civis sem fins lucrativos, comprovadamente aptas ao cumprimento de atividades institucionais.\nLeis Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nh) Vias de Circulação - é o espaço destinado a circulação de veículos e ou pedestres, podendo compreender a pista, o canteiro central e a calçada, sendo que:\na) via pública oficial de circulação de veículos e/ou pedestres: é aquela denominada ou não, integrante do patrimônio do município por meio da transferência do domínio particular para o público, por destinação e uso ou por registro em Cartório;\nb) via particular de circulação de veículos e/ou pedestres: é aquela integrante de propriedade privada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Não será permitido o parcelamento do solo:\nI - sem licença prévia da Prefeitura Municipal de Itabuna;\nII - em terrenos alagadiços e sujeitos a inundações antes de tomadas as providencias para assegurar o escoamento das águas, sem prejuízo para o entorno (inundações);\nIII - em terrenos que tenham sido aterrados com material nocivo à saúde pública, sem que sejam previamente saneados;\nIV - em terrenos com declividade igual ou superior a 30% (trinta por cento), salvo atendidas as exigências especificas das autoridades competentes;\nV - em terrenos onde as condições geológicas não aconselham a edificação;\nVI - em áreas de preservação permanente ou naquelas onde a poluição impeça condições sanitárias suportáveis até a sua correção;\nVII - em áreas que pelas condições de localização, seja inacessível á rede publica de abastecimento e saneamento, a menos que o interessado firme compromisso com a prefeitura de implantar as suas expensas estes serviços.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Os loteamentos, desmembramentos, remembramentos e modificações de parcelamento não poderão resultar em áreas que não possam se constituir em lotes de acordo com os parâmetros estabelecidos no Plano Diretor do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5°. A aprovação de parcelamentos por loteamento e desmembramento está condicionada à obediência às disposições da Lei Federal nº 6.766/79 e suas modificações, bem como às disposições dos arts. 15 a 32, da Lei do Plano Diretor Urbano, no que se refere ao zoneamento urbano e nesta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. A aprovação de condomínios horizontais está condicionada à obediência às disposições desta Lei e no art 8º da Lei Federal 4.591/64.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7°. A aprovação de condomínios verticais dar-se-á de acordo com as disposições da legislação municipal, estadual e federal específicas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8°. Deverão obrigatoriamente ser encaminhados ao Conselho Municipal de Desenvolvimento Urbano Sustentável, para Parecer Técnico, os requerimentos de parcelamento na forma de loteamentos.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9°. As quadras resultantes do parcelamento não poderão ultrapassar 250,00m (duzentos e cinqüenta metros) de extensão, seja de largura ou de comprimento.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Os lotes resultantes de parcelamento só poderão ser objeto de subdivisão mediante projeto aprovado pela Secretaria Municipal de Desenvolvimento Urbano e, de acordo com as disposições desta Lei, atendendo as exigências de dimensões mínimas por zona de acordo com a classificação constante do Plano Diretor Urbano do Município.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Aplicar-se-ão as disposições contidas nesta Lei às atividades industriais, residenciais, comerciais e de serviço, mesmo quando localizados em área rural.\nParágrafo único. Nos casos definidos neste artigo, os parcelamentos e edificações seguirão parâmetros definidos na Lei do Plano Diretor Urbano para a zona mais próxima.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## SEÇÃO II LOTEAMENTO\nArt. 12. Nos loteamentos, o projeto destinará para as áreas comuns, áreas verdes e de circulação, a proporção mínima de 35% (trinta e cinco por cento) da área total da gleba, que serão destinados para doação ao município, observados os seguintes parâmetros mínimos:\nI - 10% (dez por cento) para áreas verdes;\nII - 5% (cinco por cento) para área institucional; e\nIII - 20% (vinte por cento) para vias de circulação.\n§ 1º. Quando a área necessária para implantação de vias for inferior a 20% (vinte por cento) de destinação mínima, a diferença será acrescentada para áreas verdes ou institucional.\n§ 2°. As faixas não edificáveis em áreas destinadas à preservação permanente não poderão ser descontadas do percentual de área verde;\n§ 3°. As faixas não edificáveis como de domínio de vias, rede de energia elétrica, adutoras, rede de drenagem pluvial e rede de esgotamento sanitário não serão computadas para efeito do cálculo de áreas públicas destinadas aos espaços livres de uso e gozo público de loteamentos.\n§ 4º. As áreas doadas ao município não poderão ter inclinação superior a 20% (vinte por cento).\n§ 5º. As faixas não edificáveis quando ao longo das faixas de domínio das rodovias e ferrovias e situadas aproximadamente ao mesmo nível destas, poderá ser utilizada para áreas verdes ou sistema viário.\n§ 6°. O loteador transferirá para o patrimônio municipal, por ocasião da Licença de Implantação do loteamento, no Cartório de Registro de Imóveis, mediante escritura pública, sem qualquer ônus para o Município, as áreas de terreno de que trata o caput deste artigo.\n§ 7°. A localização das áreas destinadas a equipamentos urbanos e comunitários e dos espaços livres de uso público dos loteamentos deverá ser aprovada pelo órgão municipal competente.\n§ 8°. Quando, pelo porte do empreendimento, as áreas institucionais destinadas à implantação de equipamentos comunitários, resultarem inferiores a duas vezes o tamanho do lote mínimo do empreendimento, poderão ser substituídas por áreas situadas em outro local, ou por pagamento em espécie com base no valor de mercado, ao Fundo Municipal de Desenvolvimento Urbano, em ambos os casos a critério do órgão público e com anuência do Conselho Municipal de Desenvolvimento Urbano Sustentável.\n§ 9°. Serão considerados como loteamentos populares aqueles constituídos de no mínimo 70% (setenta por cento) de lotes com área de 125,00 m² (cento e vinte e cinco metros quadrados), com frente mínima de 5,00m (cinco metros), salvo quando o loteamento se destinar a urbanização específica ou edificação de conjuntos habitacionais de interesse social, ou ainda para regularização fundiária, previamente aprovados pelos órgãos públicos competentes.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n§ 10. Constitui-se crime contra o patrimônio público municipal a invasão de terras destinadas para as áreas comuns, áreas verdes, áreas institucionais e áreas para vias de circulação. Destarte, fica definitivamente proibida a invasão de qualquer área de terra pertencente ao município de Itabuna.\n§ 11. Qualquer pessoa que indevidamente se apossarem das referidas áreas de terras descritas no caput do parágrafo anterior, responderão processo na categoria de crime contra o patrimônio, além disso, não terão direito a nenhum tipo de indenização por parte do município pelas possíveis benfeitorias realizadas no local.\n§ 12. As áreas de terras que foram doadas no exercício das administrações anteriores e não seguiram os tramites legal conforme determinação do Artigo 150 da Lei Orgânica Municipal de Itabuna - LOMI, serão devolvidas ao município.\n§ 13. O município terá poder de polícia para agir nas ações de reintegração de posse ou a desocupação imediata das áreas invadidas, bem como quando ocorrer a identificação de uma situação relatada nos termos do caput de parágrafo 12.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os loteadores terão como obrigação, executar, de acordo com os respectivos projetos aprovados, à própria custa, no prazo fixado pelo Município, as seguintes obras:\nI - locação de ruas, quadras e lotes;\nII - movimentos de terra;\nIII - assentamento de meios-fios;\nIV - execução de sarjetas;\nV - rede de abastecimento de água potável;\nVI - assentamento do sistema de esgotamento sanitário e rede de águas pluviais;\nVII - pavimentação de todas as ruas, utilizando-se de técnicas e materiais previamente autorizados pelo setor competente da prefeitura e cujas especificações técnicas estejam dentro das normas de engenharia reconhecidas e aprovadas pelos órgãos competentes, a nível estadual e federal;\nVIII - muros de sustentação, quando necessários e indicados pelo setor competente da SEDUR;\nIX - posteação e rede de iluminação pública, incluindo as fiações, transformadores, braços, lâmpadas, reatores, fotocélulas, braçadeiras, parafusos, etc;\nX - cerca de áreas escolares; e\nXI - tratamento paisagístico das áreas verdes, sendo reflorestadas as Áreas Verdes e de APP com árvores nativas da Mata Atlântica.\nParágrafo único. São também obrigações do loteante, as constantes do Termo de Acordo e Compromisso (TAC), conforme descrito no art. 34 desta Lei.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## SEÇÃO III LOTEAMENTOS DE INTERESSE SOCIAL\nArt. 14. Os loteamentos de interesse social são os destinados ao atendimento da habitação de interesse social, promovidos pelo Poder Público ou pela iniciativa privada, nas Zonas Especiais de Interesse Social (ZEIS) estabelecidas pelo Plano Diretor Urbano e aqueles resultantes de planos habitacionais do governo municipal, estadual ou federal.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n§ 1º. A aprovação dos Loteamentos de Interesse Social deverá ter a anuência do Conselho Municipal de Desenvolvimento Urbano Sustentável.\n§ 2º. Serão aplicadas aos loteamentos de interesse social as normas pertinentes aos loteamentos, que não conflitarem com as especificadas para cada Zona de Especial Interesse Social (ZEIS).\n§ 3º. O projeto deverá prever vias de circulação de veículos para serviços de fornecimento de gás, coleta de lixo e emergência, para circulação de transporte coletivo e áreas para práticas esportivas, iluminadas e teladas, com equipamentos para sua prática, além de áreas para reuniões e para eventos culturais, cobertas e iluminadas.\n§ 4º. O sistema de esgotamento sanitário poderá ser feito segundo alternativa aprovada pela concessionária de serviços.\n§ 5º. O Município, quando não couber solução alternativa, estabelecerá parceria com o loteante e com a concessionária do serviço quando for o caso, para a implantação das redes de abastecimento de água e de esgotamento sanitário.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## SEÇÃO IV DESDOBRO, DESMEMBRAMENTO E REMEMBRAMENTO\nArt. 15. Os pedidos de desdobro, desmembramento e remembramento serão submetidos à aprovação da Prefeitura Municipal, através da Secretaria de Desenvolvimento Urbano, observados os parâmetros urbanísticos definidos no Plano Diretor Urbano, acompanhados dos seguintes documentos:\nI - requerimento assinado pelo proprietário, comprovante do pagamento dos tributos municipais que incidam sobre a área objeto do pedido, título de propriedade da área, registrado no Cartório de Registro de Imóveis.\nII - em caso de desdobro:\na) 02 (duas) vias de cópias do projeto de desdobro assinadas pelo proprietário e por profissional habilitado e registrado no CREA cotados em todas as suas linhas divisórias e superfícies, contendo:\nas eventuais construções existentes no lote, com indicação da área construída e ocupada, e do coeficiente de aproveitamento e taxa de ocupação utilizada;\nb) 02 (duas) copias da planta de situação do lote a ser desdobrado e suas dimensões;\nIII- em caso de desmembramento:\na) 02 (duas) cópias em escala 1:500 ou 1:1.000 de projeto, assinadas pelo proprietário e por profissional habilitado e registrado no CREA, contendo a indicação dos lotes resultantes do desmembramento, cotados em todas as suas linhas divisórias e superfícies. e indicação em das áreas verdes e institucionais;\nb) 02 (duas) cópias da planta em escala 1:500 ou 1:1.000 com indicação da situação da área anterior ao desmembramento, vias de circulação lindeiras, dimensões, confrontações, ou preferencialmente cópia da planta onde foram indicadas as diretrizes quando houverem;\n§ 1º. As áreas resultantes do desmembramento e desdobro deverão sempre ter a frente para via oficial de circulação de veículos existentes e observar as dimensões mínimas de lotes previstos na legislação em vigor para as diferentes zonas de uso.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n§ 2º. As edificações existentes em áreas objeto de desdobro deverão estar devidamente regularizadas.\n§ 3º. O desdobro do lote, quando vinculado a projeto de edificação, será aprovado simultaneamente com a aprovação do projeto, desde que os lotes resultantes do desdobro atendam às dimensões mínimas para a zona de uso na qual se localizem.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## SEÇÃO V DOS CONDOMÍNIOS\nArt. 16. Os condomínios de edificações ou conjunto de edificações, de um ou mais pavimentos, constituídos na forma da legislação federal, cujas unidades autônomas, destinadas a fins residenciais ou não residenciais, poderão ocorrer em glebas não edificadas ou em lotes regulares resultantes de parcelamento aprovado, sendo discriminadas as partes do terreno a ser ocupada pela edificação e aquela de uso exclusivo, bem como a fração ideal de terreno e as partes comuns correspondente a cada unidade.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Nos condomínios, o projeto destinará para as áreas comuns, áreas verdes e de circulação, a proporção mínima de 30% (trinta por cento) da área total da gleba.\n§ 1°. Fica destinada obrigatoriamente área não inferior a 10 % (dez por cento) de uso comum para implantação de Áreas Verdes de lazer, cuja declividade deve ser inferior a 20%(vinte por cento).\n§ 2°. As faixas não edificáveis ao longo de águas correntes, e áreas destinadas à Preservação Ambiental não poderão ser descontadas do percentual de área verde;\n§ 3°. As faixas não edificáveis como de domínio de vias, rede de energia elétrica, adutoras e rede de esgotamento sanitário não serão computadas para efeito do cálculo de áreas públicas destinadas aos espaços livres de uso e gozo dos condôminos.\n§ 4°. Tudo que integra o condomínio é de propriedade exclusiva dos condôminos, que não tem obrigação legal de transladar os espaços internos comuns ao município quando da sua aprovação e do registro do empreendimento no Cartório de Registro de Imóveis, permanecendo sob guarda e manutenção da administração condominial.\n§ 5°. Os limites de ocupação das áreas de uso para os condomínios residenciais unifamiliares são os mesmos estabelecidos nesta lei para as áreas em que se localizam.\n"
+      },
+      "art-0018": {
+       "label": "Art 18",
+       "kind": "article",
+       "text": "Art 18. Os condomínios devem possuir sistema viário, incluindo a ciclovia, sistema próprio de escoamento das águas pluviais, sistema de esgotamento sanitário, redes de abastecimento de água, de energia elétrica e de iluminação e coleta de resíduo sólidos, permitindo-se interligação nos pontos troncais de rede geral, sendo tais serviços implantados e mantidos pelo condomínio.\n§ 1°. A manutenção das áreas comuns de circulação, recreação e outras, no interior de um condomínio, é de responsabilidade dos condôminos.\n§ 2°. O Sistema Viário deve obedecer aos requisitos indicados nesta lei.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Não será permitida a privatização de logradouros e áreas públicas já existentes para a implantação de condomínios, exceto no caso de vias sem saída.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Os empreendimentos que se constituem em condomínios deverão obedecer às exigências do Plano Diretor do Município de Itabuna, excetuando-se do disposto na seção V desta lei.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
+      },
+      "art-0021": {
+       "label": "Art 21",
+       "kind": "article",
+       "text": "## SEÇÃO VI DAS ÁREAS INSTITUCIONAIS\nArt 21. A localização de área institucional deverá atender às seguintes exigências:\nI - estar situada junto a uma via oficial de circulação de veículos e contida, preferencialmente, em um único perímetro;\nII - estar situada em área com declividade de até 15 % (quinze por cento), tolerando-se o máximo de 20% (vinte por cento) dessa área com declividade de até 30 % (trinta por cento).\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## SEÇÃO VII DAS VIAS NO INTERIOR DE PARCELAMENTOS\nArt. 22. Toda via a ser aberta, integrante de parcelamento por loteamento ou condomínio será enquadrada em uma das categorias previstas na Lei do Plano Diretor Urbano do Município de Itabuna, devendo obedecer aos padrões técnicos nela estabelecidos.\n§ 1°. A localização das vias principais e articulação com o sistema viário oficial deverá ser aprovada pelo órgão municipal competente.\n§ 2°. As vias de circulação de veículos não poderão ter largura inferior a 6 m (seis metros).\n§ 3°. O projeto de parcelamento por loteamento ou condomínio deverá prever, em relação às vias:\nI - calçadas ou espaços exclusivos para pedestres, de modo a propiciar segurança contra veículos motorizados e mecânicos com largura mínima estabelecida na Lei do Plano Diretor.\nII - espaços para a circulação de pessoas com deficiência, mediante a adequação dos projetos às suas necessidades, como o rebaixamento do meio-fio nos pontos de travessia de pedestres e instalação de pistas táteis nas calçadas, praças, parques e demais espaços de uso público;\nIII - o projeto de drenagem, efetuado de modo a atender a vazões máximas resultantes das chuvas críticas na área;\nIV - arborização,\nV - sinalização de trânsito horizontal e vertical.\n§ 4°. Nas calçadas, o projeto incluirá o mobiliário urbano necessário: bancos, coletores de lixo e, quando julgado conveniente pela Secretaria de Desenvolvimento Urbano, instalações móveis e pontos para comércio ambulante.\n§ 5º. As ciclovias, quando previstas, terão largura mínima de 1,50m (um metro e meio), declividade máxima de 15% (quinze por cento), e serão localizadas separadamente da pista de rolamento e demarcadas por sinalização horizontal.\n§ 6º. As vias de circulação de veículos situadas em regiões acidentadas poderão ter rampas de até 20% (vinte por cento) em trechos não superiores a 100,00m (cem metros).\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n§ 7º. O raio de concordância dos alinhamentos das vias locais deverá ser de, no mínimo, 5,00m (cinco metros) e o do alinhamento destas com as vias de hierarquia imediatamente superior, de 6,00m (seis metros).\n§ 8º. As vias sem saída serão admitidas, desde que no retorno possa ser inscrito um círculo de raio igual ou superior à largura da via.\n§ 9º. Todo o perímetro do retorno de via sem saída será contornado por passeio.\n§ 10. Os lotes resultantes da modificação de vias ou de arruamentos de loteamentos, cujas dimensões mínimas não atendam ao disposto nesta Lei, serão incorporados ao domínio público, mediante desapropriação.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS LICENÇAS\n## SEÇÃO I DISPOSIÇÕES GERAIS\nArt. 23. Os projetos de empreendimentos de urbanização deverão ser licenciados em três fases, com fundamento no poder de polícia:\nI - Licença de Localização, com caráter urbano-ambiental, concedida pelo prazo de um ano, destinada à abertura de:\na) novos loteamentos urbanos;\nb) novos logradouros ao sistema viário urbano;\nc) novos condomínios horizontais em área de terreno igual ou superior a 2.000 m².\nII - Licença de Implantação, correspondente à Licença de Execução de Obras de Urbanização e de Edificação e ao Alvará de Construção, destinada à avaliação dos projetos, objetivando assegurar a observância de padrões mínimos de segurança, acessibilidade, higiene, salubridade e conforto dos empreendimentos de urbanização e da realização de atividades e somente será expedida se cumpridos todos os condicionamentos urbanísticos e ambientais estabelecidos pela legislação, consignados no respectivo procedimento administrativo; e\nIII - Licença de Operação, correspondente ao \"Habite-se\", expedida se cumpridos todos os condicionamentos urbanísticos e ambientais estabelecidos pela legislação e aprovados na respectiva Licença de Implantação, consignados no respectivo procedimento administrativo.\nParágrafo único. As Licenças serão expedidas mediante recolhimento das taxas municipais pertinentes, acrescidas, quando for o caso, do ressarcimento dos custos necessários para sua expedição.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Os interessados deverão apresentar além dos projetos, os seguintes documentos:\nI - quando pessoas jurídicas:\na) ato constitutivo, registrado no órgão competente;\nb) fotocópia do Cartão de Inscrição do Cadastro Nacional das Pessoas Jurídicas da Receita Federal (CNPJ);\nc) fotocópia da Carteira de Identidade do representante legal;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nd) fotocópia do Cartão de Inscrição no Cadastro das Pessoas Físicas da Receita Federal (CPF) do representante legal; e\nII - quando pessoas físicas:\na) fotocópia da Carteira de Identidade;\nb) fotocópia do Cartão de Inscrição no Cadastro das Pessoas Físicas da Receita Federal (CPF);\nIII - título de propriedade da área com registro no Cartório de Imóveis competente e autorização do legítimo proprietário quando for o caso;\nIV- certidão negativa de tributos municipais incidentes sobre o imóvel\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. As licenças serão expedidas pela Secretaria de Desenvolvimento Urbano após pagamento das taxas devidas.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "## SEÇÃO II DO PEDIDO DE DIRETRIZES E ANÁLISE DE ORIENTAÇÃO PRÉVIA\nArt. 26. O interessado na execução de planos de arruamento e loteamento poderá requerer á Prefeitura, preliminarmente, o fornecimento de diretrizes, instruindo o pedido com os seguintes documentos:\nI - requerimento assinado pelo proprietário;\nII - plantas, e dados que se fizerem necessários para a compreensão do projeto.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Qualquer Licença poderá ser precedida, a critério do interessado, de uma análise de orientação prévia emitida pela Secretaria Municipal de Desenvolvimento Urbano.\n§ 1º. Para solicitação da análise de orientação prévia o interessado deverá apresentar requerimento com um croqui contendo informações sobre a localização do imóvel, usos vizinhos, sistema viário da área de influência, indicação das articulações com o sistema viário oficial, e outras que se fizerem necessárias;\n§ 2º. A análise de orientação prévia para parcelamentos fornecerá as diretrizes referentes ao uso do solo e infra-estrutura e:\nI - a articulação das vias do loteamento com o sistema viário urbano existente ou projetado, quando se tratar de loteamento, processando-se uma análise criteriosa quanto à compatibilidade do empreendimento com a capacidade da via, sensibilização dos proprietários de estabelecimentos comerciais e de serviços para melhoria das edificações;\nII - acessos aos lotes, quando se tratar de desmembramento.\n§ 3º. O prazo para a expedição da análise de orientação prévia é de 30 (trinta) dias para loteamentos, condomínios, e usos especiais ou de impacto e de 15 (quinze) dias para os demais, interrompidos quando a análise depender de informações complementares por parte do requerente.\n§ 4º. A validade do resultado da análise de orientação prévia é de 180 (cento e oitenta) dias.\n§ 5º. A análise de orientação prévia não gera direitos para o interessado.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## SEÇÃO III LICENÇA DE LOCALIZAÇÃO\nArt. 28. Os pedidos de Licença de Localização de Parcelamento Urbano serão encaminhados em duas vias, constando, no mínimo de:\nI - documentos previstos no art. 24 desta Lei;\nII - endereço, croqui de localização da gleba a ser parcelada, com a indicação dos arruamentos contíguos;\nIII - plantas e dados que se fizerem necessários para a compreensão do projeto.\n§ 1º. Quando se tratar de pólo gerador de tráfego deverão os interessados apresentar o plano funcional dos acessos, contendo esquema do tráfego da área de influência, as vias, número de pistas, sentido de tráfego, sinalização, semáforos se necessário, travessia de pedestres, esquema das interseções viárias, acessos e retornos com suas características geométricas.\n§ 2º. Setor responsável pelas questões ambientais no município emitirá parecer sobre a viabilidade do empreendimento.\n§ 3°. Os documentos e plantas serão submetidos a análise de viabilidade do empreendimento pelo Conselho de Desenvolvimento Urbano Sustentável levando-se em conta os possíveis impactos urbanos e ao meio ambiente.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. Estarão isentos da Licença de Localização os casos de condomínios horizontais em área de terreno inferiores a 2.000 m² de área, desdobros, remembramentos e, desmembramentos.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. O prazo para a expedição da Licença de Localização é de 45 (quarenta e cinco) dias, interrompidos quando a análise depender de informações complementares por parte do requerente.\nParágrafo único. Na contagem do prazo, a que se refere o caput deste artigo, não será computado o período em que o processo tramitar em órgãos externos à Prefeitura ou quando existir qualquer impugnação ou restrição técnica ou legal dos órgãos especializados, ou ainda se houver responsabilidade do interessado no retardamento do processo.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "## SEÇÃO IV LICENÇA DE IMPLANTAÇÃO\nArt. 31. A Licença de Implantação deverá ser requerida pelo interessado para a implantação de parcelamentos abrangendo, quando for o caso;\nI - a implantação de canteiros de obras, em imóvel distinto daquele onde se desenvolve a obra; e\nII - a implantação e utilização de construção temporária para vendas de lotes.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Os pedidos de Licença de Implantação de Parcelamento Urbano serão encaminhados a Secretaria de Desenvolvimento Urbano constando no mínimo de:\nI - documentos previstos no art. 24, desta Lei;\nII - Cópia da Licença Ambiental;\nIII - Cópia da Licença de Localização, quando for o caso;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nIV - plantas, impressas em 03 (três) vias e em meio digital (CD), assinado pelo proprietário e por profissional de nível superior, devidamente habilitado, registrado no Conselho Regional de Engenharia, Arquitetura e Agronomia - CREA, em escala compatível com o entendimento do projeto, contendo:\na)\u0003 orientação do Norte magnético;\nb)\u0003 limites da gleba com suas cotas exatas, referências de nível e posição de meios-fios;\nc)\u0003 localização dos cursos d`água, bosques e construções existentes;\nd)\u0003 curva de nível à eqüidistância de 1m (um metro) e indicação de árvores existentes;\ne)\u0003 área da gleba;\nf)\u0003 subdivisões das quadras e/ou lotes com as respectivas dimensões, numeração e áreas;\ng)\u0003 o sistema de vias de circulação com a respectiva hierarquia, áreas livres de uso público e áreas institucionais e sua articulação com o sistema viário oficial;\nh)\u0003 Projeto de drenagem pluvial;\ni)\u0003 Relação de todas as áreas descritas na planta em metro quadrado e em percentuais, compreendendo lotes, áreas verdes, institucional e de circulação;\nj)\u0003 projeto do sistema do sistema de esgotamento sanitário, devidamente aprovado pelos órgãos e entidades públicas competentes;\nk)\u0003 projeto de rede de abastecimento de água, devidamente aprovado pelos órgãos e entidades públicas competentes;\nl)\u0003 projeto de guias, sarjetas, programação e arborização dos logradouros públicos;\nm)\u0003 projeto de ajardinamento e arborização das áreas livres, representando a terraplenagem, a arborização, cobertura vegetal e preservação dos bosques naturais, quando existentes;\nn)\u0003 perfis longitudinais e secções transversais de todas as vias de circulação em escala horizontal de 1:1.000 e vertical de 1:100 com as respectivas indicações técnicas,\no)\u0003 projeto de ciclovias, quiosques, parques infantis e áreas para prática de esportes.\nV- memorial descritivo constando, obrigatoriamente de:\na)\u0003 indicação das áreas públicas que passarão ao domínio do Município;\nb)\u0003 enumeração dos equipamentos urbanos, comunitários e dos serviços públicos ou de utilidade pública, já existente no loteamento e adjacências;\nc)\u0003 indicação em quadro, da área total da gleba, da área total dos lotes, da área do sistema viário, das áreas verdes, das áreas institucionais e do número total de lotes, medidas dos lotes e confrontantes.\nVI - Termo de viabilidade de abastecimento de água e sistema de esgotamento sanitário, energia elétrica, transporte e coleta de resíduo sólidos dos órgãos estaduais ou municipais competentes.\n§ 1º. Nas peças gráficas, havendo diferença entre a aferição em escala e a cota correspondente, prevalecerá esta última, tolerada uma margem de erro de até 5% (cinco por cento).\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. Os documentos e plantas serão submetidos à análise de viabilidade do empreendimento pelo Conselho Municipal de Desenvolvimento Urbano Sustentável e o Conselho Municipal de Meio Ambiente nos casos previstos em lei ou a critério do setor técnico.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. A Licença de Implantação de loteamentos ficará condicionada à assinatura, pelo interessado, do Termo de Acordo e Compromisso (TAC), no qual se obrigará cumprir o projeto do parcelamento conforme aprovado e executar as obras de implantação nos prazos definidos no próprio instrumento de acordo com o estabelecido nesta Lei e garantia da execução das obras exigidas, mediante:\nI - caução, em dinheiro ou fiança bancária, neste caso, com prazo de validade até à data prevista para a conclusão das obras, no valor estipulado pelo Município, a qual somente será liberada após a aceitação das obras; ou\nII - caução de, no mínimo, 40% (quarenta por cento) da área total dos lotes, devidamente identificados pelo Município.\n§ 2º. A caução dos lotes será averbada no Cartório de Registro de Imóveis pelo proprietário.\n§ 3º. Findo o prazo, caso não se tenham cumprido as obrigações acordadas, serão revertidos em favor do Município os bens caucionados, que poderão ser alienados na forma prevista pela legislação em vigor.\n§ 4º. Só depois de realizadas as obras e serviços o interessado requererá vistoria pelo Município, que, caso as aprove, expedirá a liberação dos bens caucionados juntamente com a Licença de Operação.\n§ 5º. A liberação dos bens caucionados também poderá ser feita no transcorrer das obras, observando o seu cronograma e em proporção que não desfalque a garantia suficiente para conclusão do projeto;\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. O projeto do parcelamento poderá ser modificado, mediante proposta do interessado e a critério do Município, após submissão ao Conselho Municipal de Desenvolvimento Urbano e Sustentável e Conselho Municipal do Meio Ambiente, com parecer favorável, além de aprovação do Legislativo Municipal, observadas as disposições desta Lei.\nParágrafo único. Se existirem unidades comercializadas, a modificação ficará condicionada à aprovação de todos os compradores.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. O Município expedirá a Licença de Implantação no prazo de 60 (sessenta) dias.\nParágrafo único. Na contagem do prazo, a que se refere o caput deste artigo, não será computado o período em que o processo tramitar em órgãos externos à Prefeitura ou quando existir qualquer impugnação ou restrição técnica ou legal dos órgãos especializados, ou ainda se houver responsabilidade do interessado no retardamento do processo.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. É de inteira responsabilidade do loteador a regularização do loteamento perante o Registro de Imóveis após a liberação da Licença de Implantação.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "## SEÇÃO V LICENÇA DE OPERAÇÃO Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nArt. 38. A Licença de Operação será concedida depois de finalizadas as obras de implantação do parcelamento, apresentando as instalações previstas no projeto aprovado e cumpridas todas as exigências contidas no TAC (Termo de Acordo e Compromisso) .\n§ 1º. A Licença de Operação não será concedida se não for realizada a solução de sistema de esgotamento sanitário prevista no projeto aprovado.\n§ 2º. A Licença de operação poderá ser parcial, em caso de:\nI - abertura do parcelamento por etapas, desde que a etapa concluída apresente condições mínimas de infra-estrutura e saneamento; e\nII - programas habitacionais com caráter emergencial, desenvolvidos e executados pelo Poder Público ou pela comunidade beneficiada, em regime de mutirão.\n§ 3º. A licença de operação parcial é de caráter precário e não substitui a licença de operação a ser concedida ao final das obras.\n§ 4º. O prazo para concessão da Licença de Operação não poderá exceder 30 (trinta) dias úteis.\n§ 5º. Juntamente com a Licença de Operação o Município expedirá a liberação dos bens caucionados.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "## Seção VI Regularização\nArt. 39. O Poder Executivo Municipal poderá regularizar parcelamentos irregulares, com parecer técnico favorável dos Conselhos Municipais de Desenvolvimento Urbano e Sustentável e Conselho Municipal do Meio Ambiente, em acordo com as normas vigentes e/ou mediante lei específica que determine as condições mínimas para tal regularização, tendo em vista o interesse social, ocorridos até à data desta Lei.\nParágrafo único. A regularização dos parcelamentos, quanto às vias internas, deverá observar, quando possível, as disposições do art. 29 a 32, da Lei do Plano Diretor Urbano do Município.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. O Poder Executivo poderá celebrar, com o empreendedor, Termo de Acordo e Compromisso (TAC), mediante estabelecimento de contrapartidas que poderão incluir:\nI - doação de áreas fora do perímetro do empreendimento, quando não for possível corrigir a situação;\nII - execução de obras de infra-estrutura e de serviços urbanos; e\nIII - recomposição ambiental dentro ou fora do empreendimento.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS INFRAÇÕES\nArt. 41. Aplica-se às infrações constantes desta Lei os arts. 201 a 222 do Código de Obras do Municípío, exceto quanto ao valor da multa, aplicando-se as seguintes disposições:\nI - a multa básica será de 40 (quarenta) Unidades Fiscais Municipais - UFM's.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nII - a graduação das multas far-se-á:\na) - os antecedentes do infrator, correspondente a 100% (cem por cento) da multa em caso de reincidência; e\nb) - o porte do empreendimento, correspondendo a uma vez o valor de 50% (cinquenta por cento) da multa por cada 1.000 m2 (mil metros quadrados) de área da gleba objeto do parcelamento irregular.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 42. O Poder Executivo Municipal expedirá os atos administrativos que se fizerem necessários à fiel observância dos dispositivos desta Lei.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. Os assuntos que nesta lei estiverem omissos, serão discutidos e definidos pelo Conselho Municipal de Desenvolvimento Urbano Sustentável.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. Os projetos de parcelamento em tramitação no Poder Executivo Municipal, deverão se adequar às normas desta Lei.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46. Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 04 de novembro de 2016.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.367, de 4 de novembro de 2016; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2016-02359",
+   "short": "Lei 2359/2016",
+   "title": "Lei nº 2.359, de 25 de abril de 2016",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/56",
+   "first_law": "lei-2016-02359",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-04-27",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2016/56/lei_n_2.359_-_2016.pdf",
+     "sha256": "7f02b68f45a3d57570d17bc0eaee03bd077158b27f6a107116a4b9727bdb8ef0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.359, de 25 de abril de 2016 EMENTA: Cria a Ouvidoria da Câmara Municipal de Itabuna, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES PRELIMINARES\nArt.1º. Fica criada na estrutura administrativa da Câmara Municipal de Itabuna, a Ouvidoria Parlamentar, para, com objetivo de estreitar a integração entre Sociedade e Edilidade Municipal, permitindo, por meio de sua manifestação, melhorar o desempenho das funções do Poder Legislativo, inclusive dos serviços prestados e ou colocados a disposição da Coletividade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para os fins desta Lei a Ouvidoria Parlamentar constitui-se em órgão vinculando a estrutura administrativa do Gabinete do Presidente, atuando em colaboração com os órgãos de apoio à atividade político-parlamentar e de processo legislativo; de gestão administrativa, financeira e contábil e de assessoramento formal, cuja principal função é servir de canal de ligação entre os Munícipes e o Poder Legislativo de Itabuna.\n§ 1º. A criação desse canal de Cidadania na Câmara Municipal de Itabuna deve proporcionar aos cidadãos, livre acesso para apresentar elogios, reclamações, denúncias, solicitações ou sugestões relativas ao desempenho das funções do Poder Legislativo, inclusive dos serviços prestados e ou colocados a disposição da Sociedade.\n§ 2º. Para os fins colimados nesta Lei, as terminologias apresentadas no parágrafo 1º deste artigo ficam assim definidas:\nI - sugestão - proposição de ideia ou formulação de proposta de aprimoramento do desempenho das funções do Poder Legislativo, inclusive de políticas e serviços prestados pela Casa Legislativa, apresentada por escrito ou verbalmente, hipótese esta em que será reduzida a termo pela Ouvidoria Parlamentar;\nII - elogio - demonstração, reconhecimento ou satisfação quanto ao desempenho das funções do Poder Legislativo, inclusive dos serviços prestados e ou colocados à disposição da Sociedade, por escrito ou verbalmente, hipótese esta em que será reduzida a termo pela Ouvidoria Parlamentar;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\nIII - solicitação - requerimento de adoção de providências por parte da Casa Legislativa e que esteja ligada, ao desempenho das funções do Poder Legislativo, inclusive dos serviços prestados e ou colocados a disposição da Sociedade, apresentado por escrito ou verbalmente, hipótese esta em que será reduzida a termo pela Ouvidoria Parlamentar;\nIV - reclamação - demonstração de insatisfação relativa ao desempenho das funções do Poder Legislativo, inclusive dos serviços prestados e ou colocados a disposição da Sociedade, apresentado por escrito ou verbalmente, hipótese esta em que será reduzida a termo pela Ouvidoria Parlamentar;\nV - denúncia - comunicação, por escrito, de prática de ato ilícito cujo processamento e solução esteja inserida nas competências do Poder Legislativo através do Conselho de Ética e Decoro Parlamentar, da Controladoria Interna da Edilidade e dos demais Órgãos com atribuição desta natureza.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A atividade da Ouvidoria Parlamentar da Câmara Municipal de Itabuna atenderá aos princípios da legalidade, finalidade, razoabilidade, proporcionalidade, impessoalidade, igualdade, devido processo legal, motivação, publicidade, moralidade, eficiência e demais princípios da Administração Pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II - DA COMPETÊNCIA DA OUVIDORIA PARLAMENTAR:\nArt. 4º. A Ouvidoria Parlamentar tem por finalidade receber e registrar manifestações referentes a conduta, procedimentos e ou ações dos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim os Agentes que em razão da celebração de contrato administrativo atuam ou prestam serviços interna ou externamente para a Câmara Municipal de Itabuna, competindo-lhe:\nI - colher sugestões, críticas, reclamações e representações de qualquer cidadão;\nII - propor à Mesa Diretora e ao Conselho de Ética e Decoro Parlamentar a adoção de medidas, conforme o caso, para apuração, processamento, punição, prevenção e ou a correção de condutas, procedimentos e ou ações dos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim, em relação as falhas e omissões dos responsáveis pela inadequada prestação do serviço executado pelo Poder Legislativo;\nIII - produzir relatórios estatísticos e indicativos do nível de satisfação dos usuários dos serviços prestados no âmbito do Poder Legislativo, bem como pelos Agentes que, em razão da celebração de contrato administrativo, atuam ou prestam serviços interna ou externamente para a Câmara Municipal de Itabuna, a partir de manifestações recebidas;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nIV - contribuir, mediante orientações, para a disseminação das formas de participação popular no acompanhamento das proposituras em tramitação na Câmara de Vereadores Itabuna, bem assim, na fiscalização da Prestação de Contas Anual dos Poderes Públicos Municipais e do serviço executado pelo Poder Legislativo;\nV - emitir, semestralmente e quando oportunas, mediante geração de relatórios apreciações críticas sobre a atuação dos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim dos Agentes que em razão da celebração de contrato administrativo atuam ou prestam serviços interna ou externamente para a Câmara Municipal de Itabuna, para melhoria das atividades parlamentares;\nVI - receber, encaminhar a Mesa Diretora e ao Conselho de Ética e Decoro Parlamentar, conforme o caso, e acompanhar até a solução final denúncias, reclamações e sugestões que tenham por objeto:\na) a correção, no âmbito de sua competência, de erro, omissão ou abuso praticado pelos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim os Agentes que, em razão da celebração de contrato administrativo, atuam ou prestam serviços interna ou externamente para a Câmara Municipal de Itabuna;\nb) a instauração de procedimentos disciplinares para a apuração de ilícito administrativo;\nc) a prevenção e a correção de ato ou procedimento incompatível com os princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência da Câmara Municipal de Itabuna, ainda que por um dos Edis, isolada ou conjuntamente;\nd) o resguardo, no âmbito de sua competência, dos direitos dos Munícipes em face da ocorrência de erro, omissão ou abuso praticado pelos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim os Agentes que, em razão da celebração de contrato administrativo, atuam ou prestam serviços interna ou externamente para a Câmara Municipal de Itabuna;\nVII - contribuir com sugestões para o aperfeiçoamento do desempenho das funções pelos Agentes Públicos responsáveis pelas atividades meio e fim do Poder Legislativo Municipal;\nVIII - requisitar, com a anuência do Presidente da Câmara, a órgão ou entidade da Administração da Edilidade Municipal, as informações necessárias às atividades da Ouvidoria Parlamentar;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nIX - sugerir medidas legislativas ou administrativas, bem como, ações necessárias para evitar a repetição das irregularidades constatadas;\nX - coordenar pesquisas, palestras ou seminários sobre temas relacionados com as atividades de competência do Poder Legislativo Municipal, encarregando-se da divulgação dos resultados;\nXI - atuar para o atendimento ao cidadão, viabilizando o acesso aos serviços prestados pela Ouvidoria Parlamentar;\nXII - tomar conhecimento de matérias jornalísticas divulgadas pelos meios de comunicação, referentes ao funcionamento da Câmara Municipal de Itabuna;\nXIII - propor à Mesa Diretora providências que entender necessárias ao aperfeiçoamento Institucional do Poder Legislativo Municipal;\nXIV - comunicar à Mesa Diretora condutas dos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim os Agentes que, em razão da celebração de contrato administrativo, atuam ou prestam serviços interna ou externamente para a Câmara Municipal de Itabuna, no desempenho das funções constitucionais;\nXV - requisitar, diretamente, de qualquer Departamento e/ou Setor da Câmara Municipal de Itabuna, informações, certidões, cópias de documentos ou volumes de autos relacionados com a apuração, processamento, punição, prevenção e ou a correção de condutas, procedimentos e ou ações dos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo;\nXVI - manter sigilo, quando solicitado pelo Presidente, sobre denúncias e reclamações, bem como sobre sua fonte;\nXVII - conforme determinação da Presidência da Câmara, fornecer informações sobre a apuração, processamento, punição, prevenção e ou a correção de condutas, procedimentos e ou ações dos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo;\nXVIII - manter sigilo sobre a identidade do denunciante ou reclamante, quando solicitado;\nXIX - elaborar e expedir normas para disciplinar as atividades da Ouvidoria Parlamentar.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO III - DA ESTRUTURA ORGÂNICA DA OUVIDORIA PARLAMENTAR\n## SEÇÃO I - DOS CARGOS, SEU PROVIMENTO E PREENCHIMENTO\nArt. 5º. Para atender a implantação e o funcionamento da Ouvidoria Parlamentar, fica criado na Estrutura Administrativa da Câmara Municipal de Itabuna, objeto das Leis Municipais nºs. 1.897/2003, com as alterações da Leis Municipais nº. 1.964/2005, Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna 2.185/2011 e 2.284/2014, um (1) cargo de Ouvidor Parlamentar e um (01) cargo de Assistente da Ouvidoria Parlamentar, de provimentos em comissão, símbolos, respectivamente, DASL 2 e DASL 3, com vencimentos definidos na legislação 2.185/2011.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Art. 5º - O cargo de Ouvidor Parlamentar e de Assistente da Ouvidoria Parlamentar será ocupado mediante indicação do Presidente da Câmara Municipal de Itabuna.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Para o preenchimento dos cargos de Ouvidor Parlamentar e de Assistente da Ouvidoria Parlamentar da Câmara Municipal de Itabuna, os ocupantes deverão:\nI - ter mais de vinte e um anos de idade;\nII - não possuir antecedentes criminais;\nIII - não estar cumprindo pena por condenação em processo crime inclusive por aqueles contra a Administração Pública e os chamados Crime de Improbidade Administrativa;\nIV - não ser cônjuge, ascendente ou descendente em qualquer grau do Presidente da Câmara, do Vice-Presidente, de Vereador, bem assim de servidores efetivos e comissionados;\nV - possuir reputação ilibada, comprovada mediante certidões negativas emitidas pelos cartórios competentes;\nVI - ter concluído no mínimo o curso médio para o cargo de Assistente da Ouvidoria Parlamentar;\nVII - ter concluído no mínimo o curso superior para o cargo de Ouvidor Parlamentar.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## SEÇÃO II - DAS ATRIBUIÇÕES\nArt. 8º. São atribuições dentre outras, do Ouvidor Parlamentar, além de coordenar as atividades da Ouvidoria Parlamentar, as seguintes:\nI - ouvir e anotar as queixas, críticas e sugestões de qualquer cidadão;\nII - receber denúncias de atos de improbidade administrativa e de irregularidades praticadas por os Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim por Agentes que, em razão da celebração de contrato administrativo, atuam ou prestam serviços interna ou externamente para a Câmara Municipal de Itabuna;\nIII - promover as ações necessárias à apuração da veracidade das reclamações e denúncias e, sendo o caso, levá-las ao conhecimento do Presidente da Câmara Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Municipal;\nIV - apresentar, mensalmente, ao Presidente da Câmara Municipal de Itabuna, relatório circunstanciado das atividades da Ouvidoria Parlamentar.\nV - oficiar aos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim por Agentes que em razão da celebração de contrato administrativo atua ou prestam serviços intena ou internamente para a Câmara Municipal de Itabuna, sempre que necessário ao exercício de suas funções, podendo:\na) solicitar, com a anuência do Presidente da Câmara Municipal de Itabuna, documentos e informações;\nb) providenciar a realização das inspeções, diligências e sindicâncias que reputar necessárias, mediante solicitação encaminhada ao titular do órgão em questão;\nVI - propor, fundamentadamente, ao Presidente da Câmara Municipal de Itabuna:\na) o afastamento remunerado do ocupante de cargo em comissão ou efetivo, por até dez dias, ou seu remanejamento para outro setor durante as verificações da Ouvidoria Parlamentar;\nb) as medidas cabíveis decorrentes do acolhimento de denúncias, reclamações ou sugestões;\nc) a adoção de medidas necessárias para a prevenção e a correção de omissões, falhas ou abusos verificados no âmbito do Poder Legislativo;\nd) a instauração de sindicância, inquérito ou ação para apurar a responsabilidade administrativa e civil dos Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim por Agentes que, em razão da celebração de contrato administrativo, atua ou prestam serviços intena ou internamente para a Câmara Municipal de Itabuna, no caso de indício ou suspeita de crime.\nVII - ouvir de qualquer pessoa, diretamente ou por intermédio de órgãos entidades públicas ou privadas, reclamação contra irregularidade ou abuso de autoridade praticado por Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim por Agentes que, em razão da celebração de contrato administrativo, atua ou prestam serviços intena ou internamente para a Câmara Municipal de Itabuna;\nVIII - receber denúncia de ato considerado ilegal, irregular, abusivo, arbitrário, desonesto ou indecoroso, praticado por Agentes Políticos e Servidores Públicos, Efetivos e Comissionados, do Poder Legislativo, bem assim por Agentes que, em razão da Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna celebração de contrato administrativo, atua ou prestam serviços intena ou internamente para a Câmara Municipal de Itabuna;\nIX - verificar a pertinência da denúncia ou reclamação e propor as medidas necessárias para o saneamento da irregularidade, ilegalidade ou arbitrariedade comprovada;\nX - acompanhar a tramitação e a análise das demandas recebidas e transmitir as soluções dadas ao interessado ou a seu representante legal;\nXI - propor ao Presidente da Câmara Municipal de Itabuna, as providências que considerar necessárias e úteis para o aperfeiçoamento dos serviços prestados à população;\n§ 1º. O Ouvidor Parlamentar, mediante despacho fundamentado, remeterá ao arquivo dos Setores de Recursos Humanos, a Secretaria Parlamentar, ao setor Financeiro e de Licitação, em se tratando respectivamente de servidor ou vereador da Edilidade e Agentes que, em razão da celebração de contrato administrativo, atua ou prestam serviços interna ou externamente para a Câmara Municipal de Itabuna, as comunicações desprovidas de argumento verossímil.\n§ 2º. Quando for comprovada má-fé na comunicação prestada, o Ouvidor Parlamentar notificará o fato aos órgãos competentes para as providências legais.\n§ 3º. A Mesa Diretora proporcionará os meios adequados ao desempenho das atividades da Ouvidoria Parlamentar, inclusive quanto ao corpo funcional necessário ao exercício de suas atribuições administrativas.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Ao Assistente da Ouvidoria Parlamentar compete auxiliar o Ouvidor Parlamentar na execução e desempenho das atribuições fixadas nesta Lei, sem prejuízo de atividades administrativas que lhes sejam designadas para cumprimento do objeto desta Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO III - DA FORMA E MEIO DE PARTICIPAÇÃO DOS CIDADÃOS\nArt. 10. Os cidadãos que desejarem prestar comunicações à Ouvidoria Parlamentar poderão fazê-las através de:\nI - exposição oral, perante o Ouvidor Parlamentar da Câmara;\nII - informação escrita, através de modelo próprio que faz parte integrante desta lei, e depositado nos locais indicados;\nIII - via postal; ou\nIV - telefonema.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Para a efetiva participação dos munícipes no processo de ausculta popular, a Mesa Diretora dará ampla divulgação da existência da Ouvidoria Parlamentar, informando o local e horário de funcionamento, bem como o respectivo telefone.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As sugestões, reclamações ou denúncias dirigidas à Ouvidoria Parlamentar, devem ser formuladas por escrito e instruídas, quando for o caso, com documentos e informações que possibilitem a formação de juízo prévio sobre sua procedência e plausibilidade.\n§ 1º. O Ouvidor Parlamentar determinará o arquivamento das sugestões, reclamações ou denúncias que considerar irrelevante ou não estiveram devidamente instruídas.\n§ 2º. O Ouvidor Parlamentar encaminhará ao Presidente da Câmara Municipal, para as providências legais cabíveis, os casos que configurarem indício de prática de ilícito civil e ou administrativo, inclusive as representações ou denúncias que se afigurarem manifestamente caluniosas, de acordo com as atribuições e competências legais respectivas.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## CAPÍTULO IV - DAS APURAÇÕES E DOS PROCESSOS\nArt. 13. No desempenho de suas competências à Ouvidoria Parlamentar da Câmara Municipal de Itabuna, deverá:\nI - manter banco de dados atualizado de toda a documentação relativa às denúncias, reclamações e sugestões recebidas;\nII - manter intercâmbio com entidade pública ou privada, nacional ou estrangeira, que exerça atividades similares;\nIII - elaborar relatório trimestral de suas atividades, prestando contas das atividades desenvolvidas;\nIV - prestar informações ao Presidente da Câmara Municipal de Itabuna, sobre assunto inerente às suas atribuições.\n§ 1º. A solicitação, feita por escrito, pela Ouvidoria Parlamentar, aos setores da Câmara Municipal de Itabuna, será atendida no prazo de dez dias contados do seu recebimento.\n§ 2º. Na impossibilidade de se observar o prazo fixado no § 1º, a autoridade responsável pelo setor ou entidade comunicará o fato por escrito a Ouvidoria Parlamentar, até setenta e duas horas antes do vencimento do prazo, e o Ouvidor Parlamentar poderá prorrogá-lo por, no máximo, trinta dias.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 3º. O Ouvidor Parlamentar e o Assistente da Ouvidoria Parlamentar deverão manter sigilo sobre as informações recebidas e que tenham caráter reservado.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## CAPÍTULO V - DISPOSIÇÕES FINAIS\nArt. 14. A posse do Ouvidor Parlamentar marcará a instalação da Ouvidoria Parlamentar, bem como o investimento automático no exercício de suas atribuições.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias do Poder Legislativo de Itabuna.\nParágrafo único - O Presidente da Câmara Municipal de Itabuna solicitará ao Poder Executivo a abertura de crédito suplementar, em decorrência de anulação de créditos orçamentários, para a instalação e a manutenção da Ouvidoria Parlamentar.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. A Presidência da Câmara Municipal de Itabuna, adotará medidas necessárias para oferecer suporte técnico e administrativo necessário para a instalação e funcionamento da Ouvidoria Parlamentar.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. O Presidente da Câmara Municipal de Itabuna, mediante Resolução aprovada pelo Plenário, regulamentará esta Lei no prazo de noventa dias contados a partir da data de sua publicação.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Esta Lei entra em vigor na data de sua publicação, que ocorrerá nos átrios dos Poderes Executivo e Legislativo.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 25 de abril de 2016.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.359, de 25 de abril de 2016; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2016-02357",
+   "short": "Lei 2357/2016",
+   "title": "Lei nº 2.357, de 20 de abril de 2016",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/54",
+   "first_law": "lei-2016-02357",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-04-25",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2016/54/lei_n_2.357_-_2016.pdf",
+     "sha256": "5a4f5c64f2c670452e233f3f84241102d4945d20da9e2c3cf9fbc423bde6d726",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.357, de 20 de abril de 2016 EMENTA: Assegura aos servidores públicos da Administração Centralizada, Descentralizada e Fundacional do Município de Itabuna o benefício \"Ticket Alimentação\", nos termos e na forma que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica assegurado aos servidores públicos da Administração Centralizada, Descentralizada e Fundacional do Município de Itabuna, que percebem remuneração até o valor de R$1.1000,00 (hum mil e cem reais), o benefício \"TICKET ALIMENTAÇÃO\", a ser pago mensalmente na Folha de Pagamento.\nParágrafo único - O valor inicial do benefício instituído no \"caput\" deste artigo será de R$ 80,00 (oitenta reais), devendo ser reajustado anualmente no mês de abril, quando da revisão anual e geral dos vencimentos dos servidores públicos municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Chefe do Poder Executivo Municipal devidamente autorizado a adotar as medidas administrativas cabíveis para a ampla efetivação do benefício instituído por esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As despesas decorrentes da aplicação desta Lei ocorrerão por conta das dotações orçamentárias consignadas no orçamento em vigor, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 20 de abril de 2016.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.357, de 20 de abril de 2016; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2016-02356",
+   "short": "Lei 2356/2016",
+   "title": "Lei nº 2.356, de 9 de março de 2016",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/53",
+   "first_law": "lei-2016-02356",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-03-12",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2016/53/lei_n_2.356_-_2016.pdf",
+     "sha256": "f8244280f368e657b50822de0b348f8a9466f5833b007e19faab9b94b9826782",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.356, de 09 de março de 2016 EMENTA: Altera a Lei Municipal nº 2.042, de 18 de junho de 2007 - Quadro Geral de Pessoal, define o regime jurídico dos servidores públicos da Administração Direta e Indireta do Município de Itabuna, na parte e forma que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica alterada a redação do art. 22, componente do Capítulo VII, da Lei Municipal 2.042, de 18 de junho de 2007, passando a vigorar com a seguinte redação:\n\"Art. 22 - O Quadro Geral de Pessoal do Município de Itabuna compõe-se de 6.309 (seis mil, trezentos e nove) vagas de empregos conforme descritas no ANEXO ÚNICO integrante desta Lei, que ora ficam criados\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica alterado o ANEXO ÚNICO da Lei Municipal n° 2.042, de 18.06.2007, na parte que trata da Denominação de Empregos e Número de Vagas:\nI - ADMINISTRAÇÃO DIRETA, passando a vigorar de acordo com os termos constantes da Tabela do Anexo Único que integra esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Ficam revogadas as disposições em contrário, em especial, a redação originária do art. 22 e a parte do Anexo Único mencionado no art. 2° desta Lei, ambos da Lei Municipal nº 2.042, de 18 de junho de 2007, permanecendo em vigor com sua redação original os demais dispositivos não citados nesta Lei.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis GABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 09 de março de 2016.\nCLAUDEVANE MOREIRA LEITE Prefeito CLEIDE SOUSA DE OLIVEIRA Secretária de Governo ANEXO ÚNICO - Lei Municipal nº 2.042, de 18 de junho de 2007 (Lei nº 2.356, de 09 de março de 2016)\nI - ADMINISTRAÇÃO DIRETA EMPREGO VAGAS Administrador Advogado Agente Administrativo Agente Comunitário de Saúde Agente de Comunicação Agente de Fiscalização Agente de Infra-estrutura Agente de Serviços Gerais Agente de Trânsito Agente de Tributos Agente de Endemias Analista /Programador de Sistema Analista de Tráfego e Trânsito Arquiteto Assistente de Infra-estrutura Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Assistente de Saúde Bucal Assistente de Saúde Pública Assistente Administrativo Assistente Social Auditor Fiscal Auxiliar Administrativo Auxiliar de Infra-estrutura Auxiliar de Saúde Pública Biólogo Biomédico Calceteiro Carpinteiro Contador Desenhista Economista Educador Físico Educador Social Eletricista Enfermeiro Engenheiro Agrônomo Engenheiro Civil Engenheiro em Segurança do Trabalho Facilitador de Oficina Farmacêutico Fisioterapeuta Fonoaudiólogo Guarda Civil Massoterapeuta Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Médico Médico Veterinário Motorista Nutricionista Odontólogo Operador de Máquinas Pesadas Pedagogo Professor 2.000 Psicólogo Psicopedagogo Rasteleiro/Rasteleteiro Técnico Administrativo Técnico Agrícola Técnico de Saúde Pública Técnico em Segurança do Trabalho Técnico em Agrimensura Técnico em Informática Técnico em Laboratório Terapeuta Ocupacional Tradutor INT de Libras TOTAL 6.309 Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna RETIFICAÇÃO 01 CONCURSO PÚBLICO Nº 001/2016 - PREFEITURA MUNICIPAL DE ITABUNA BAHIA 24 DE MARÇO DE 2016\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.356, de 9 de março de 2016; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2016-02355",
+   "short": "Lei 2355/2016",
+   "title": "Lei nº 2.355, de 9 de março de 2016",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/52",
+   "first_law": "lei-2016-02355",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-03-14",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2016/52/lei_n_2.355_-_2016.pdf",
+     "sha256": "549b2be59695a9d026585730d97a96da50fc38e0696899fb1616eb245195db33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.355, de 09 de março de 2016 EMENTA: Institui o Quadro de Pessoal e o Plano de Carreira dos Servidores Públicos da Fundação de Atenção à Saúde de Itabuna - FASI e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º - Esta Lei dispõe sobre a instituição do Quadro de Pessoal e o Plano de Carreira dos servidores públicos da Fundação de Atenção à Saúde de Itabuna - FASI, entidade integrante da Administração descentralizada do Município, destinado a organizar os empregos públicos da entidade, fundamentado nos princípios de qualificação profissional e do desempenho, com a finalidade de assegurar a continuidade da ação administrativa, eficiência no serviço público e valorização do servidor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Ficam instituídas, na forma desta Lei, as seguintes carreiras da Fundação de Atenção à Saúde de Itabuna - FASI:\nI - Auxiliar de Apoio da Saúde;\nII - Oficial de Suporte e Infraestrutura;\nIII - Técnico Operacional Administrativo;\nIV - Técnico Operacional da Saúde;\nV - Técnico Operacional da Saúde - Radiologia;\nVI - Técnico Operacional da Saúde - Enfermagem;\nVII - Analista de Gestão;\nVIII - Analista de Assistência à Saúde.\n§ 1° - Fica aprovado o Plano de Empregos e Ocupações da FASI, nos termos do Anexo II desta Lei, com a classificação de todos os títulos e famílias de ocupações desenvolvidas no âmbito da Fundação, com a respectiva designação das atribuições e dos empregos componentes das carreiras.\n§ 2° - O servidor poderá desempenhar qualquer das ocupações atribuídas ao emprego que ocupa, observadas suas aptidões pessoais, habilitação, conveniência e necessidade da Administração.\n§ 3° - As atribuições gerais das carreiras instituídas por esta lei são:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\nI - Auxiliar de Apoio da Saúde: executar atividades de apoio, respeitando-se as especificidades de cada profissão/função, nas áreas de manutenção geral, higienização, nutrição, lavanderia, costura, jardinagem, bem como outras atividades compatíveis com escolaridade entre o quinto e o nono ano do ensino fundamental no âmbito de atuação da FASI, nos termos do Plano de Ocupações e Atividades da Fundação, constante do Anexo II, desta Lei;\nII - Oficial de Suporte e Infraestrutura - executar atividades de apoio, respeitando-se as especificidades de cada profissão/função, nas áreas de atividades meio da FASI relacionadas com serviços de infraestrutura como cabeamento, eletricidade, edificações, pedreiro, encanador, eletricista, carpina, carpinteiro, soldador, pintor, entre outras, além de outras referentes ao suporte, condução e transporte, sempre compatíveis com o nível de escolaridade do ensino fundamental, detentores de especialidades peculiares nas mencionada atividades;\nIII - Técnico Operacional Administrativo: executar atividades de suporte compatíveis com o Nível intermediário de escolaridade nas atividades meio da FASI, controlando as rotinas administrativas, realizando atividades de apoio nas áreas de recursos humanos, administração, finanças e logística; tratam de documentos variados, cumprindo todo o procedimento necessário referente aos mesmos, organizam documentos e efetuam sua classificação; geram lançamentos contábeis, auxiliam na apuração dos impostos, conciliam contas e preenchimento de guias de recolhimento e de solicitações, junto a órgãos do governo, realizam o arquivo de documentos, entre outras funções específicas compatível com a escolaridade de nível médio.\nIV - Técnico Operacional da Saúde: executar atividades de suporte, compatíveis com o nível médio de escolaridade nas áreas assistenciais descritas como atividades fins no âmbito de atuação da FASI, de acordo com as especificidades da formação técnico-profissional, nos termos do Plano de Ocupações.\nV - Técnico Operacional da Saúde - Radiologia: executar atividades de suporte compatíveis com o nível técnico em radiologia no âmbito de atuação da FASI, de acordo com as especificidades da formação técnico-profissional ou com a função exercida, nos termos regulamentados pela legislação específica, com jornada e piso remuneratório estabelecido em lei federal.\nVI - Técnico Operacional da Saúde - Enfermagem: executar atividades de suporte compatíveis com o nível técnico em enfermagem no âmbito de atuação da FASI, de acordo com as especificidades da formação técnico-profissional ou com a função exercida, nos termos da regulamentação estabelecida em legislação federal.\nVII - Analista de Gestão: execução de serviços técnicos e administrativos, além de outras atividades compatíveis com o Nível superior de escolaridade, no âmbito de atuação da FASI, destacado como atividades meio da Fundação.\nVIII - Analista de Assistência à Saúde - executar atividades de gestão, promoção e assistência à saúde, inclusive diagnóstico e prescrição, de acordo com as especificidades da formação técnico-profissional ou com a função exercida, bem como planejamento, assessoramento, coordenação, supervisão, pesquisa e execução de serviços técnicos, além de outras atividades compatíveis com o nível superior de escolaridade, no âmbito de atuação da FASI, enquadradas como atividades fim da Fundação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para os efeitos desta Lei, considera-se:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nI - Quadro de Pessoal - O conjunto de empregos que define em seus aspectos quantitativos, a força de trabalho necessária ao desempenho das atividades normais e específicas da Fundação;\nII - Plano de Carreira: instrumento de gestão que consiste na reunião de princípios, diretrizes e normas que regulam o desenvolvimento dos servidores públicos na carreira.\nIII - Emprego: conjunto de atribuições, deveres e responsabilidades do servidor público, além de uma remuneração específica, que o particulariza frente aos demais, operado mediante vínculo contratual nos termos da Consolidação das Leis do Trabalho.\nIV - Carreira: conjunto de empregos afins, componentes de grupos ocupacionais com similaridades, dispostos em posições ordenadas segundo uma trajetória evolutiva crescente de variação das exigências requeridas para ascensão.\nV - Salário básico: remuneração do servidor público na escala de salários no primeiro nível da carreira em função do emprego ocupado, do nível de escolaridade e do tempo de serviço.\nVI - Nível: \"status\" na evolução histórica profissional correspondente à promoção, com os mesmos requisitos de capacitação e titulação, da mesma natureza, complexidade, atribuições e responsabilidades, escalonados de forma vertical na estrutura da carreira.\nVII - Grau: posição de um servidor público no escalonamento horizontal de um mesmo nível da carreira concernente à progressão profissional, vinculada preponderantemente, ao tempo de serviço.\nVIII - Promoção: desenvolvimento vertical do servidor público na carreira, estruturada em níveis, com correspondência aos investimentos na qualificação e capacitação do servidor, vinculada à escolaridade e aperfeiçoamento e o seu desempenho na função pública.\nIX - Progressão: desenvolvimento horizontal do servidor na carreira consistente no processo que requer desempenho satisfatório do servidor na carreira vinculado ao tempo de serviço e assiduidade.\nX - Avaliação de Desempenho: instrumento que visa acompanhar e analisar o desempenho do servidor público durante o exercício das atribuições do emprego para efeito de servir como instrumento de condicionamento para a progressão e promoção na carreira, mensurando produtividade, eficiência e comprometimento, garantindo a ascensão por mérito, obtida mediante avaliação de desenvolvimento funcional que considera os fatores:\na. Conhecimento técnico;\nb. Conhecimento da organização da instituição;\nc. Competências sociais e relações humanas;\nd. Amplitude de pensamento;\ne. Grau de dificuldade;\nf. Autonomia para tomada de decisão;\ng. Intensidade da influência e;\nh. Assiduidade efetiva do servidor no trabalho desenvolvido.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Fica assegurado ao Servidor Público da Fundação:\nI - Ingresso no serviço público exclusivamente por concurso público de provas ou provas e títulos, ressalvadas as contratações em regime especial por tempo determinado para atender necessidade temporária de excepcional interesse público, mediante processo de seleção simplificado, nos termos da Lei;\nII - Aperfeiçoamento profissional continuado, inclusive com licenciamento periódico remunerado para fim de realização de cursos de capacitação, a critério da Administração, servindo estes, a teor do regulamento, como ingrediente da avaliação de desempenho e promoção na carreira;\nIII - Piso salarial por carreira;\nIV - Progressão funcional baseada no tempo de serviço, na assiduidade e na avaliação de desempenho;\nV - Período reservado a estudos, planejamento e avaliação, incluído na jornada de trabalho conforme regulamentação da Administração;\nVI - Condições adequadas de trabalho.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA CARREIRA DO SERVIDOR PÚBLICO DO FASI\n## Seção I Dos princípios básicos\nArt. 5º - A carreira do Servidor Público da Fundação tem como princípios básicos:\nI - A profissionalização, que pressupõe vocação e dedicação ao serviço público e qualificação profissional, com remuneração condigna e condições adequadas de trabalho;\nII - A valorização do desempenho, da qualificação, do conhecimento e do tempo de serviço;\nIII - A ascensão funcional através de mudança de nível de habilitação e de promoções periódicas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "## Seção II Do ingresso\nArt. 6° - O ingresso em emprego de carreira instituída por esta Lei depende de aprovação em concurso público de provas ou de provas e títulos e dar-se-á no grau A do nível inicial respeitada a formação exigida.\nParágrafo único - Durante o período de estágio probatório, serão objeto de avaliação a aptidão a capacidade do servidor para o desempenho no emprego.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° - O concurso público para ingresso nas carreiras instituídas por esta Lei será de caráter eliminatório e classificatório e poderá conter as seguintes etapas sucessivas:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nI - Provas ou provas e títulos;\nII - Prova de aptidão psicológica e psicotécnica, se necessário;\nIII - Prova prática, se necessário;\nIV - Curso de formação técnico-profissional, se necessário, de acordo com as habilidades exigidas para o emprego.\nParágrafo único - As instruções reguladoras do concurso público serão publicadas em edital, que conterá, tendo em vista as especificidades das atribuições do emprego, no mínimo:\nI - O número de vagas existentes;\nII - As matérias sobre as quais versarão as provas e os respectivos programas;\nIII - O desempenho mínimo exigido para aprovação nas provas;\nIV - Os critérios de avaliação dos títulos, se for o caso;\nV - O caráter eliminatório ou classificatório de cada etapa do concurso;\nVI - Os requisitos para a inscrição, com exigência mínima de comprovação pelo candidato:\na) de estar no gozo dos direitos políticos;\nb) de estar em dia com as obrigações militares;\nVII - A escolaridade mínima exigida para o ingresso na carreira;\nVIII - A carga horária de trabalho.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° - Concluído o concurso público e homologados os resultados, a contratação dos candidatos aprovados obedecerá à ordem de classificação e ao prazo de validade do concurso.\n§ 1º - O prazo de validade do concurso será contado a partir da data de sua homologação, respeitados os limites constitucionais.\n§ 2º - Para a posse e assunção do emprego componente do quadro efetivo, o candidato aprovado deverá comprovar:\nI - Cumprimento dos requisitos constantes dos incisos VI e VII, do parágrafo único, do art.\n7°;\nII - Idoneidade e conduta ilibada, nos termos de regulamento, se necessário;\nIII - Aptidão física e mental para o exercício do emprego, por meio de avaliação médica, nos termos da legislação vigente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "## Seção III Do Desenvolvimento na Carreira Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt. 9° - O desenvolvimento do servidor nas carreiras instituídas por esta Lei dar-se-á mediante progressão ou promoção.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Progressão é a passagem do servidor do grau em que se encontra para o grau subsequente, no mesmo Nível da carreira a que pertence.\nParágrafo único - Fará jus à progressão o servidor que preencher os seguintes requisitos:\nI - Encontrar-se em efetivo exercício;\nII - Ter cumprido o interstício de três anos de efetivo exercício no mesmo grau, descontadas as faltas, ainda que justificadas;\nIII - Não ter sido reprovado em avaliações de desempenho individual que deverá ocorrer pelo menos uma vez a cada interstício, situação em que, a progressão será atrasada em um ano e a retomada da evolução dependerá de aprovação em uma nova avaliação, tudo nos termos da regulamentação expedida pela Presidência.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - Promoção é a passagem do servidor do Nível em que se encontra para o Nível subsequente, na carreira a que pertence.\n§ 1º - Fará jus à promoção o servidor que preencher os seguintes requisitos:\nI - Encontrar-se em efetivo exercício;\nII - Ter cumprido o interstício de cinco anos de efetivo exercício no mesmo nível, descontadas as faltas, ainda que justificadas;\nIII - Comprovar a escolaridade mínima exigida para o Nível ao qual pretende ser promovido;\nIV - Comprovar participação e aprovação em atividades de formação e aperfeiçoamento definida e indicada pela Administração para a promoção da respectiva carreira.\nV - Cumprir as exigências regulamentares quando a avaliação de desempenho.\n§ 2º - O posicionamento do servidor no Nível para o qual for promovido dar-se-á no mesmo grau ocupado no nível anterior no momento da promoção.\n§ 3º - Para fins de promoção dos servidores ocupantes de empregos de provimento efetivo das carreiras de Analista de Gestão, de Analista de Assistência à Saúde e de Médico serão considerados, além dos requisitos constantes no § 1º deste artigo, certificados e diplomas de cursos de educação profissional reconhecidos pelos respectivos Conselhos Regionais e Federais, na forma definida pela legislação.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - A contagem do prazo para fins da primeira promoção e progressão coincidirá com o período do estágio probatório, desde que o servidor tenha sido aprovado na avaliação de desempenho.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - Perderá o direito à progressão e à promoção o servidor que, no período aquisitivo:\nI - Sofrer punição disciplinar em que seja:\na. Suspenso;\nb. Exonerado ou destituído de cargo de provimento em comissão ou função gratificada que estiver exercendo;\nII - Afastar-se das funções específicas de seu emprego, excetuados os casos previstos como de efetivo exercício nas normas vigentes e em legislação específica.\n§ 1º - Na hipótese prevista no inciso II, deste artigo, o afastamento ensejará a suspensão do período aquisitivo para fins de promoção e progressão, contando-se, para tais fins, o período anterior ao afastamento, respeitada as regras relativas à avaliação periódica de desempenho individual.\n§ 2º - Na hipótese do inciso I, a decisão administrativa que aplicar punição já deverá mencionar expressamente suas consequências na evolução na carreira;\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - A critério da Administração, as vagas de empregos poderão ser distribuídas pelos Níveis e Graus para efeito de enquadramento e ascensão dos servidores que ingressarem na carreira definida desta Lei.\n§ 1° - Fazendo-se a opção pela providência prevista no \"caput\" deste artigo, o número de empregos públicos de cada Nível e Grau será revisado anualmente por ato do Presidente da FASI, admitido o excesso de ocupantes apenas como resultado do enquadramento inicial com os atuais integrantes do quadro de pessoal.\n§ 2° - Fixado o número de empregos na forma do \"caput\" deste artigo, a mudança de Nível e Grau depende de existência de vaga e vigorará no exercício seguinte àquele em que for deferido o requerimento do interessado, cuja solicitação deverá estar acompanhada do comprovante das condições exigidas para o avanço.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## Seção IV Da qualificação profissional\nArt. 15 - A qualificação profissional, objetivando o aprimoramento permanente do serviço público e a promoção na carreira, será assegurada através de cursos autorizados pela Administração, de formação, aperfeiçoamento ou especialização, em instituições credenciadas ou órgão instituído pela Administração para este fim, de programas de aperfeiçoamento em serviço e de outras atividades de atualização profissional.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 - A licença para qualificação profissional consiste no afastamento do ocupante do emprego da carreira de suas funções, sem prejuízo de seu salário, computado o tempo de afastamento para todos os fins de direito, e será concedida, de acordo com a conveniência da Administração, para frequência a cursos de formação, pós-graduação, em instituições credenciadas, mediante pedido formal encaminhado à Presidência, com antecedência mínima de 30 (trinta) dias, ou por iniciativa da própria Diretoria Administrativa da FASI.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA JORNADA DE TRABALHO NA FASI\nArt. 17 - A jornada máxima de trabalho do ocupante de emprego público do quadro da Fundação, ressalvadas as atividades com carga horária específica, definida em regulamentação própria, atenderá ao estabelecido na Constituição.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18 - Os servidores da Fundação que ingressarem em emprego de carreira instituída por esta Lei terão as seguintes cargas horárias semanais de trabalho:\nI - 40h (quarenta horas) para as atividades meio ou fim que não demandem permanência ininterrupta no serviço e não correspondam aos serviços de tempo integral da Fundação, cujo exercício seja compatível com esta jornada;\nII - 36h (trinta e seis horas) para os ocupantes de empregos de técnico de enfermagem, e outras atividades correlatas que cumpram jornada em regime de escala;\nIII - 30h (trinta horas) para os ocupantes de empregos cujas atividades tenham jornada fixada com esta limitação, podendo ser cumprida em regime de revezamento ininterrupto ou não, conforme definido no anexo II desta lei;\nIV - 24h (vinte e quatro horas) para os ocupantes de empregos de atividades fim da Fundação, cuja legislação limite a quatro horas diárias a jornada de trabalho ou a vinte e quatro semanais, exercidas em regime normal ou de plantão.\n§ 1° - As jornadas de trabalho previstas neste capítulo poderão ser cumpridas da seguinte forma:\nI - prestação de 04 (quatro) horas de forma ininterrupta, observada a escala de trabalho e os dias de descanso;\nII - prestação de 06 (seis) horas diárias, observada a escala de trabalho e os dias de descanso;\nIII - prestação de 08 (oito) horas diárias, com intervalo para refeições, observada a escala de trabalho e dias de descanso remunerados;\nIV - prestação de 12 (doze) horas diárias de forma ininterrupta em regime de revezamento, por 36 (trinta e seis), observada a escala de trabalho e de folga para descanso;\n§ 2° - A Jornada poderá variar entre as vinte horas de atividade ambulatorial para as vinte e quatro para o regime de plantão para algumas especialidades.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DA REMUNERAÇÃO\n## Seção I Da Remuneração Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt. 19 - A remuneração do titular do emprego público municipal corresponde ao salário relativo ao grau e ao nível da carreira em que se encontre, acrescido das vantagens pecuniárias a que fizer jus, nos termos da Consolidação das Leis do Trabalho - CLT.\n§ 1° - Considera-se salário básico da carreira o fixado para cada emprego, no Nível I e no grau 1.\n§ 2° - O valor dos salários correspondentes aos empregos, níveis e graus da carreira do servidor fundacional são os constantes do Anexo III desta Lei.\n§ 3° - Fica assegurado ao servidor integrante das carreiras instituídas por esta lei, uma proporção de 5% (cinco por cento) da remuneração entre os graus e de 20% (vinte por cento) entre os níveis.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20 - Fica estabelecido o dia 1° de maio como data base para realização da revisão geral e anual de que trata o art. 37, X, da Constituição Federal.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## Seção II Das vantagens\nArt. 21 - Além do salário, o ocupante de emprego da carreira fará jus às vantagens definidas na Constituição Federal, na Consolidação das Leis do Trabalho - CLT e na legislação especial aplicável, cuja hipótese não coincida com os fatores de evolução na carreira, vedada a instituição de quaisquer outras vantagens por ato do Poder Público Municipal, ressalvadas as funções gratificadas previstas em lei.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## CAPÍTULO V DA COMISSÃO DE GESTÃO DO PLANO DE CARREIRA\nArt. 22 - Fica instituída a Comissão de Gestão do Plano de Carreira do Servidor Público da Fundação de Atenção à Saúde de Itabuna, com a finalidade de orientar sua implantação e operacionalização.\n§ 1º - A Comissão de Gestão será presidida pelo Diretor Administrativo e integrada pelo Diretor Financeiro, pelo Assessor de Gestão Jurídica, e pelos representantes do Departamento de Recursos Humanos, da classe médica, dos profissionais de enfermagem, e do sindicato dos servidores municipais.\n§ 2º - A Comissão de Gestão contribuirá com a elaboração do Regulamento de Promoções, devendo apresentar minuta no prazo de 90 (noventa) dias, cujas regras serão utilizadas para a avaliação de desempenho do servidor.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO EXERCÍCIO DOS EMPREGOS\n## Seção I Das Atribuições\nArt. 23 - São atribuições dos servidores públicos executar as atividades relativas ao seu emprego e o respectivo grupo ocupacional, conforme definido no Anexo II desta Lei.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24 - A Administração, levando em conta a necessidade da Instituição e a aptidão do servidor, pode alterar as ocupações deste, desde que estas sejam componentes do mesmo emprego, na forma definida no Anexo II desta Lei.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "## Seção II Dos Deveres\nArt. 25 - Aos integrantes do Quadro de Pessoal da FASI incumbe observar e cumprir, além dos que lhe são próprios em virtude da condição de servidor público, os seguintes deveres especiais:\nI - Lealdade e respeito às instituições constitucionais e administrativas a que servir;\nII - Dedicação e zelo, num esforço comum de bem servir à causa pública em prol do desenvolvimento municipal;\nIII - O respeito aos preceitos éticos do serviço público;\nIV - Cumprir com eficiência e responsabilidade as atribuições específicas de seu emprego;\nV - Conhecer, cumprir e fazer cumprir as normas, os horários e o calendário de trabalho;\nVI - Manter e fazer com que seja mantida a disciplina no trabalho;\nVII - Comparecer e participar das reuniões para as quais for convocado, contribuindo para a gestão democrática do serviço público;\nVIII - Empenhar-se pela qualidade do serviço, zelando pelo bom nome da sua unidade de trabalho;\nIX - Respeitar, igualmente, a todos colegas, autoridades, servidores administrativos;\nusuários, pacientes e internos da Fundação;\nX - Zelar pelo cumprimento dos princípios funcionais estabelecidos;\nXI - Zelar pelo respeito à igualdade de direitos, quanto às diferenças socioeconômicas, de raça, sexo, credo religioso e convicção política ou filosófica;\nXII - Respeitar o pluralismo de ideias e concepções ideológicas;\nXIII - Guardar sigilo profissional, quando for o caso;\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DISPOSIÇÕES GERAIS E TRANSITÓRIAS\n## Seção I Da implantação do Plano de Carreira Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt. 26 - O Quadro de Pessoal da Fundação de Atenção à Saúde de Itabuna, composto de 767 (setecentos e sessenta e sete) vagas de empregos constantes do Anexo I desta Lei, que ora ficam definidos, serão distribuídos nos Graus e Classes na forma definida pela Diretoria.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27 - A conversão dos empregos atuais para os previstos neste plano ocorrerá mediante Ato do Diretor Presidente para cada empregado do quadro permanente.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28 - O primeiro provimento dos empregos do Quadro de Pessoal dar-se-á com os atuais servidores públicos efetivos da Fundação, no emprego correspondente e de mesma nomenclatura.\n§ 1º - Os que não tiverem o emprego mantido na estrutura criada, passarão a ocupar emprego equivalente, atendidas as exigências mínimas de habilitação específica para cada emprego, levando em consideração o atual padrão remuneratório e o nível de complexidade e responsabilidade de suas atividades.\n§ 2º - O enquadramento dos atuais ocupantes do emprego de Auxiliar de Saúde Pública, cuja atividade insere-se no âmbito do apoio administrativo, será efetuado no emprego de Técnico Operacional Administrativo, desde que o servidor seja detentor de curso de nível médio.\n§ 3º - No enquadramento já serão consideradas as disposições desta lei, para efeito de acomodação nos respectivos graus e níveis do plano de carreira instituído, não se gerando imediata alteração de remuneração.\n§ 4º - O Presidente poderá expedir ato conferindo ao servidor em desvio de função, em exercício da atividade diversa do emprego em que esteja investido, prazo para reassumir suas funções originárias.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## Seção II Das disposições finais\nArt. 29 - É considerado Transitório o Quadro de servidores que não obtiverem as condições para o enquadramento no plano instituído por essa Lei, devendo ser enquadrados logo que obtiverem as condições exigidas para tal.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30 - Realizado o primeiro provimento do Plano de Carreira e atendido tanto quanto possível a distribuição de que trata o art. 14, os candidatos aprovados em concurso para o ingresso no serviço público poderão ser contratados, observado o número de vagas, ingressando na forma da lei.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31 - Lei Especifica disporá sobre a contratação por tempo determinado para atender às necessidades de substituição temporária pessoal, nos casos de excepcional interesse público, nas funções definidas nesta Lei, exigindo-se para tal a aprovação em processo seletivo simplificado.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32 - O Presidente da Fundação de Atenção à Saúde aprovará o regulamento de promoções e progressões, que disciplinará a avaliação de desempenho e os demais critérios para elevação de nível nas carreiras, em até 180 (cento e oitenta) dias após a entrada em vigor desta Lei.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33 - Ficam criadas as coordenadorias, conforme Anexo IV desta Lei, que responderá por função de chefia da repartição correspondente, consistindo em função gratificada para os ocupantes de emprego da Fundação, nomeados através de portaria da presidência da FASI.\n§ 1° - Aqueles servidores que assumirem as coordenadorias terão um acréscimo de 50% (cinquenta por cento) do seu salário-base.\n§ 2° - A presidência da FASI, com a anuência do Conselho Deliberativo da Instituição, poderá definir novas coordenadorias, mediante edição de portaria.\n§ 3° - Até o provimento efetivo de todos os empregos criados por esta Lei, através de concurso público, as coordenadorias poderão provisoriamente ser ocupadas por servidores contratados sob o regime definido no art. 37, IX da Constituição Federal.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34 - As despesas decorrentes da aplicação desta Lei correrão à conta dos recursos consignados no orçamento.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35 - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36 - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 09 de março de 2016.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.355, de 9 de março de 2016; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2016-02354",
+   "short": "Lei 2354/2016",
+   "title": "Lei nº 2.354, de 9 de março de 2016",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/51",
+   "first_law": "lei-2016-02354",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-03-18",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2016/51/lei_n_2.354_-_2016.pdf",
+     "sha256": "fd3366d6f3dd78a149e7a1e24f260eed11e08df53e21a977e15eca7e38d837c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.354, de 09 de março de 2016 EMENTA: Autoriza a colocação de brinquedos e equipamentos para crianças e pessoas portadoras de necessidades especiais em parque, praças e outros locais públicos destinados à prática de esportes e lazer e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo Municipal autorizado a despender recursos para a construção e reformas de parques, praças e outros locais que têm por objetos oferecer a prática de esportes e lazer, onde deverão prever a colocação de brinquedos e equipamentos desenvolvidos para utilização de crianças e pessoas portadoras de necessidade especiais.\nParágrafo único - Nos locais referidos no caput deste artigo deverão ser afixadas placas indicativas com a seguinte informação: \"Parque infantil adaptado para integração de crianças com necessidades especiais\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os brinquedos e equipamentos deverão ser sinalizados, delimitando sua finalidade de serem adaptados para integração dos portadores de necessidades especiais, sejam eles crianças ou adultos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os parques infantis deverão ser implantados de forma gradual e progressiva.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - É facultada ao Poder Executivo Municipal a celebração de novos convênios com a finalidade especifica de instalação de brinquedos e equipamentos desenvolvidos para utilização por pessoas portadoras de necessidades especiais nas praças, parques e outros locais públicos já existentes para a prática de esportes e lazer.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Os novos projetos de parques, praças e outros locais públicos, realizados através de recursos próprios e de convênios entre os Poderes Executivos do Estado ou União, destinados à prática de atividades de esporte e lazer, deverão ter acesso especial para cadeirantes, preferencialmente até o brinquedo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A instalação de parques infantis de que trata esta lei obedecerá as normas técnicas e legais pertinentes.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° - As despesas com a instalação a que se refere esta lei ocorrerão por conta de dotação do orçamento vigente, suplementada se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 09 de março de 2016.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.354, de 9 de março de 2016; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2016-02353",
+   "short": "Lei 2353/2016",
+   "title": "Lei nº 2.353, de 9 de março de 2016",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/50",
+   "first_law": "lei-2016-02353",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-03-18",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2016/50/lei_n_2.353_-_2016.pdf",
+     "sha256": "1783a65ed017e3c3a6d249cffb3da1fdf0697e9015bd3ea5924db17bfcb29872",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.353, de 09 de março de 2016 EMENTA:\nDispõe sobre a obrigatoriedade de contratação de Bombeiros Civis no âmbito no Município de Itabuna e seus distritos, por estabelecimentos onde haja grande circulação de pessoas e, dá outras providencias.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - É obrigatória a contratação de Bombeiros Civis, em todo território da Cidade de Itabuna - Bahia e seus distritos, por entidades públicas conforme cita a Lei federal 11.901/09; ou entidades privadas, nos estabelecimentos e similares, abaixo discriminados:\n§ 1º - Os estabelecimentos que se refere o art. 1.º são:\nI - Shopping center;\nII - Casa de shows e espetáculos;\nIII - Hipermercado;\nIV - Campus universitário;\nV - Centros Educacionais nível médio e técnicos com características de edificação com pavimentos possuindo sistema de elevador ou não;\nVI - Empresa de grande porte instalada em imóvel com área superior a 3.000m2 (três mil metros quadrados);\nVII - Hangar de aeronaves de asas fixas e rotativas de sistema de transporte civil;\nVIII - Aeródromos públicos e/ou privados;\nIX - qualquer estabelecimento que receba grande concentração de pessoas, em número acima de 500 (Quinhentas) total ou transitoriamente; e\nX - Casas Religiosas.\n§ 2º - Para os fins do disposto nesta lei, considera-se:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\nI - Shopping Centers, empreendimento empresarial, com reunião de lojas comerciais, restaurantes, cinemas, em um só conjunto arquitetônico;\nII - Casa de shows e espetáculos: empreendimento destinado à realização de shows artísticos e/ou apresentação de peças teatrais e de reuniões públicas e/ou privados, a quantidade mínima para este item desta lei serão 04 quatro profissionais.\nAcrescentando para cada quatrocentas pessoas um bombeiro civil. Durante a montagem das estruturas metálicas a exemplo de palcos, camarotes e estrutura de som de grande porte, obrigatoriamente devem ser contratados 02 dois bombeiros civis para analisar e acompanhar as atividades, registrando as atividades em livro de ocorrência respeitando o disposto nesta Lei.\nIII - Hipermercado: supermercado grande, que, além dos produtos tradicionais, venda outros como eletrodomésticos e confecções;\nIV - Campus universitário: conjunto de faculdades e/ou escolas para especialização profissional e científica, instalado em imóvel com área superior a 3.000m² (três mil metros quadrados).\nV - Centros Educacionais níveis médios e técnicos com características de edificação com pavimentos possuindo sistema de elevador ou não;\n§ 3º - No caso de hipermercados ou de outros estabelecimentos mencionados nesta lei, que seja (m) associado (s) a shopping Center, a unidade de combate a incêndio poderá ser única atendendo, de responsabilidade do shopping Center e o estabelecimento associado.\n§ 4° Fica estabelecido o número mínimo de Bombeiros Civis por estabelecimento, bem como sua formação, qualificação e atuação, de acordo com o previsto pelo Comitê Brasileiro de Segurança Contra Incêndio (ABNT/CB-24).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - São considerados Bombeiros Civis aqueles que, habilitados nos termos da Lei Federal nº 11.901 de 12 de janeiro de 2009, inseridos nos critérios de formação da ABNT Associação Brasileira de Normas Técnicas da norma NBR 14.608 e inscritos no CNBC Conselho Nacional de Bombeiros Civis, exerçam, em caráter habitual, função remunerada e exclusiva de prevenção e combate a incêndio, como empregado contratado diretamente por empresas privadas ou públicas, sociedades de economia mista ou empresas especializadas em prestação de serviços de prevenção e combate a incêndio.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - No que tange à organização do bombeiro civil, cada unidade de combate a incêndio deverá ser estruturada da seguinte forma:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§1º - Recurso de Pessoal:\nI - Pelo menos 03 (três) bombeiros civis por turno de trabalho de nível básico, combatente direto ou não do fogo;\nII - 01 (um) bombeiro civil líder por turno de trabalho, com habilitação técnica de nível médio comprovada proficiência na área de combate a incêndio experiência como Bombeiro Civil.\nIII - Bombeiro Líder que comprovadamente tenha atuado em mais de 02 (dois) anos como Bombeiro Civil;\n§ 2º - Para efeito de contratação e visando salvaguardar a integridade física do profissional contratado, deve o mesmo submeter-se a exames médicos compatíveis com a exigência de esforço físico descrito em suas atividades no CBO MTE 51.71-1, em especial testes cardiológicos além dos demais exames de praxe que se exige através do SESMT das empresas, MTE Ministério do -Trabalho e Emprego.\n§ 3º- A cada 03 (três) bombeiros civis designados em unidade de combate, bem como nas atividades constantes no art. 10, deverá conter no mínimo:\nI - 01 (um) bombeiro civil do sexo feminino.\nII - Equipamentos obrigatórios:\na) 01 (um) kit autônomo de respiração por bombeiro civil;\nb) material de corte ou assemelhado;\nc) equipamentos de proteção individual incluindo bota cano longo operacional e bota cano longo de aproximação por bombeiro civil;\nd) detector de gás.\ne) Prancha (s) rígida (s) completa (s) com estabilizador (es) de cabeça e cinto estabilizador modelo \"aranha\" compatíveis com a quantidade populacional da edificação, posicionadas em locais estratégicos, conforme o §1º do art. 1º onde especifica os estabelecimentos;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - As funções de Bombeiro Civil são assim classificadas, nos termos desta Lei, com base na LEI 11.901/09:\nI - Bombeiro Civil, nível básico, combatente direto ou não do fogo;\nII - Bombeiro Civil Líder, o formado como técnico em prevenção e combate a incêndio, em nível de ensino médio Técnico, comandante de guarnição em seu horário Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna de trabalho;\nIII - Bombeiro Civil Mestre, o formado em engenharia com especialização em prevenção e combate a incêndio, responsável pelo Departamento de Prevenção e Combate a Incêndio.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - VETADO\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - VETADO\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - VETADO\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - VETADO\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Caberá aos órgãos oficias da prefeitura a fiscalização do cumprimento desta lei.\nParagrafo único - A Fiscalização que trata o caput deste artigo será realizada nas empresas e subcontratadas que também prestam serviços em eventos de pequeno, médio e grande porte denominado shows, em locais públicos e/ou privativos, clubes, hotéis, shoppings centers, camarotes, indústrias, que se utilizam desses profissionais. As empresas que por ventura prestarem serviços em eventos temporários deverão enviar cópia dos documentos necessários e exigidos pela prefeitura para terem ciência da segurança aplicada no local conforme descrito nesta lei, bem como ter controle dos profissionais lotados na planta como sendo realmente Bombeiro Profissional Civil.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - As empresas especializadas e os cursos de formação de Bombeiro Profissional Civil, bem como os cursos técnicos de segundo grau de prevenção e combate a incêndio que infringirem as disposições da NBR.14.608/2007 e da Lei, ficarão sujeitos às seguintes penalidades:\nI - Advertência;\nII - Multa de 01 (um) a 10 (dez) salários mínimos, conforme grau de risco da empresa, conforme citado no plano de emergência e/ou projeto;\nIII - proibição temporária de funcionamento;\nIV - cancelamento da autorização e registro para funcionar.\n§ 1º - O descumprimento por parte de empresas públicas e/ou privadas, dobrará o valor da multa estipulada no inciso anterior, sendo que a edificação a partir de grau de risco 3, neste caso, a multa será no mínimo de 20 (vinte) salários mínimos;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 2º - A destinação das multas referentes ao descumprimento desta lei, poderá ser revertida em 45% para entidades de serviços sociais e humanitárias conveniada a prefeitura em especial aquelas denominadas CORPO DE BOMBEIROS VOLUNTÁRIOS E/OU COMUNITÁRIOS para que possam adquirir equipamentos pertinentes ao propósito dos serviços, desde que prestem contas em regime de transparência, de conformidade com a legislação.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Os estabelecimentos a que se refere o art. 1º desta lei terão o prazo de 90 (noventa) dias, após a publicação desta Lei, para incluírem Bombeiros Civis de ambos os sexos em seu quadro de pessoal.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - VETADO\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 09 de março de 2016.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.353, de 9 de março de 2016; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-02341",
+   "short": "Lei 2341/2015",
+   "title": "Lei nº 2.341, de 8 de dezembro de 2015",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/102",
+   "first_law": "lei-2015-02341",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-02-11",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2015/102/lei_n_2.341_-_2015.pdf",
+     "sha256": "a1c09f5f5a8d8167d52ab7001a7b76843d0fd5171ed9d3f58f4cc4277b9ff836",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.341, de 08 de dezembro de 2015 EMENTA: Institui mecanismo de retenção de provisões de encargos trabalhistas e previdenciários nos contratos de serviços no âmbito do Município de Itabuna e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Os editados de licitação e contratos de serviços terceirizados com previsão de mão de obra residente nas dependências do contratante, no âmbito do Poder Público Municipal, sem prejuízo das disposições legais aplicáveis, observarão as normas desta Lei.\nParágrafo único - Os editais referentes ás contratações de empresas para prestação de serviço terceirizado aos órgãos públicos municipais, na forma prevista no caput, deverão conter expressamente o disposto no art. 2º desta Lei, bem como disposição sobre a obrigatoriedade de observância de todos os seus termos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Deverão ser glosados, mensalmente, do valor faturado pelas empresas contratadas para a prestação de serviços terceirizados, percentual equivalente às provisões de encargos trabalhistas relativas a férias, abono de férias, décimo terceiro salário e multa do FGTS por dispensa, sem justa causa, bem como a incidência dos encargos previdenciários, sociais e FGTS sobre férias, abono de férias e décimo terceiro salário, que serão depositado, exclusivamente, em banco público oficial.\n§ 1º - Os depósitos de que trata o caput deste artigo devem ser efetivados em conta corrente vinculada - bloqueada para movimentação - aberta em nome da empresa, unicamente para essa finalidade e com movimento somente por ordem do órgão ou entidade contratante.\n§ 2º - Serão também glosadas mensalmente do valor faturado pelas empresas contratadas parcelas de mesma natureza das elencadas no caput, desde que previstas em convenção coletiva.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O edital de licitação e o contrato de serviços terceirizados deverão prever a obrigação de que a empresa contratada adote as providências para a abertura da conta vinculada - bloqueada para Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis movimentação, ficando responsável pelas respectivas taxas bancárias, ficando o órgão ou entidade contratante responsável pela autorização para movimentar a conta corrente vinculada, na forma do regulamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Os órgãos contratantes deverão firmar acordo de cooperação com banco público oficial, determinando os termos para abertura da conta corrente vinculada - bloqueada para movimentação, na forma do regulamento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A assinatura do contrato de prestação de serviçoes entre o órgão contratante e a empresa vencedora do certame será precedida da abertura da conta vinculada - bloqueada para movimentação - pela empresa contratada, com a assinatura de autorização para que o órgão ou entidade contratante tenha acesso aos saldos e extratos e do termo de vinculação de movimentação dos valores depositados à prévia autorização do Poder Público.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Os saldos da conta vinculada - bloqueada para movimentação - serão remunerados pelo índice da popança ou outro definido no acordo de cooperação previsto no art. 5º desta Lei, sempre escolhido o de maior rentabilidade.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Os percentuais a serem aplicados para os descontos mensais serão determinados pela autoridade competente através de ato oficial, devendo ser definido no contrato, o setor encarregado de autorizar a movimentação da conta vinculada.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - A empresa contratada poderá solicitar autorização do órgão competente para efetivação do pagamento dos valores referentes às despesas com indenização trabalhistas dos empregados que prestam os serviços contratados, ocorridas durante a vigência do contrato, na forma a ser definida em regulamento.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Nos casos de determinação judicial para bloqueio de valores a crédito da empresa, o saldo da conta vinculada eventualmente utilizado será recomposto nos termos a serem determinados em regulamento.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - O saldo total da conta corrente vinculada - bloqueada para movimentação - será liberado à empresa, no momento do encerramento do contrato, mediante declaração do sindicato da categoria correspondente aos serviços contratados, atestando a quitação das indenizações trabalhistas, independente da rescisão dos contratos de trabalho.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 1º - Somente será considerado encerrado o contrato mediante a comprovação do pagamento de todas as obrigações trabalhistas, sociais e previdenciárias relativas aos seus empregados.\n§ 2º - A falta de saldo suficiente da conta corrente vinculada não exime a responsabilidade da contratada de quitação dos débitos trabalhistas, socais e previdenciários relativos a seus empregados.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - O Poder Executivo regulamentará esta Lei no prazo de sessenta dias contados de sua publicação.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Revogam-se as disposições em contrário.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 08 de dezembro de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.341, de 8 de dezembro de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-02340",
+   "short": "Lei 2340/2015",
+   "title": "Lei nº 2.340, de 27 de novembro de 2015",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/103",
+   "first_law": "lei-2015-02340",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-12-01",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2015/103/lei_n_2.340_-_2015.pdf",
+     "sha256": "279f18456cd28ba5ebedaf5c4ed791d2bdecf76653401359c5309af764c2731e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.340, de 27 de novembro de 2015 EMENTA: Altera a redação original do art. 2º da Lei Municipal nº 2.260, de 19 de dezembro de 2013 e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O art. 2º \"caput\", da Lei Municipal nº 2.260, de 19 de dezembro de 2013, que \"dispõe sobre a instituição do Serviço Individual de Passageiros e Cargas em Motocicletas denominado MOTOTAXI e MOTOFRETE\" passará a vigorar com a seguinte redação:\n\"Art. 2º - Poderão operar o serviço de transporte individual de passageiros ou cargas por meio de motocicleta, as pessoas físicas autônomas e jurídicas na modalidade exclusiva de Micro Empreendedor Individual-MEI, constituídas em conformidade com a legislação aplicável.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Ficam revogadas as disposições em contrário, em especial, a redação originária constante do art. 2º da Lei Municipal nº 2.260, de 19 de dezembro de 2013 ora alterada.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 27 de novembro de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.340, de 27 de novembro de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-02337",
+   "short": "Lei 2337/2015",
+   "title": "Lei nº 2.337, de 24 de novembro de 2015",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/99",
+   "first_law": "lei-2015-02337",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-12-01",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2015/99/lei_n_2.337_-_2015.pdf",
+     "sha256": "a233a48ebcc95715803c700866510cc47854e10c1bc8a4c6211711b139b5510f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.337, de 24 de novembro de 2015 EMENTA: Dispõe sobre o reconhecimento de Utilidade Pública Municipal da entidade que indica, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica reconhecida de Utilidade Pública Municipal, a ASSOCIAÇÃO FESTSUL GOSPEL - AFESG, entidade fundada em 27 de julho de 2009, inscrita no Cadastro Nacional de Pessoas Jurídicas - CNPJ nº 11.053.276/0001-54, sediada nesta Cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, que deverá se processar nos termos do art. 107, da Lei Orgânica do Município de Itabuna e por meio eletrônico, através do site oficial da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Ficam revogadas as disposições em contrário.\n. GABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 24 de novembro de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.337, de 24 de novembro de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-02334",
+   "short": "Lei 2334/2015",
+   "title": "Lei nº 2.334, de 6 de novembro de 2015",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/104",
+   "first_law": "lei-2015-02334",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-12-30",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2015/104/lei_n_2.334_-_2015.pdf",
+     "sha256": "ea1056a31af0a17d5fcba365d71551735338ad931a855839f5d0c08c6b16b8d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.334, de 06 de novembro de 2015 EMENTA: Dispõe sobre o Reconhecimento de Utilidade Pública Municipal da entidade que indica, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica reconhecida de Utilidade Pública Municipal, a FUNDAÇÃO REGINA CUNHA, entidade fundada em 25 de julho de 1985, inscrita em 30 de outubro de 1987, no Cartório de Registro de Títulos e Registro Civil das Pessoas Jurídicas da Comarca de Itabuna/Bahia sob o Número de Ordem 28.703, fls. 86, protocolo A-4, sob a denominação de Fundação Santa Luzia de Oftalmologia e Prevenção da Cegueira, com os fins e finalidades definidos nos arts. 1º e 2º do seu Estatuto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação, que deverá se processar nos termos do art. 107, da Lei Orgânica do Município de Itabuna e por meio eletrônico, através do site oficial da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Ficam revogadas as disposições em contrário.\n. GABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 06 de novembro de 2015.\nCLAUDEVANE MOREIRA LEITE Prefeito CLEIDE SOUSA DE OLIVEIRA Secretária de Governo Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: AI0TGLNZHCA+MN5TX0ZKMG Sexta-feira 6 de Novembro de 2015\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.334, de 6 de novembro de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-02324",
+   "short": "Lei 2324/2015",
+   "title": "Lei nº 2.324, de 30 de junho de 2015",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/87",
+   "first_law": "lei-2015-02324",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-07-07",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2015/87/lei_n_2.324_-_2015.pdf",
+     "sha256": "b31c7723f607d2d474aff3b23cc20e56e4bd20963cc2a845121aea98f71edd66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.324, de 30 de junho de 2015 EMENTA: Reconhece de Utilidade Pública Municipal, a entidade filantrópica que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica reconhecida de Utilidade Pública Municipal, a ASSOCIAÇÃO BENEFICIENTE ESPERANÇA - ABESP, entidade filantrópica fundada em 26.01.2006, inscrita no Cadastro Nacional das Pessoas Jurídicas - CNPJ sob o nº. 07.947.726/0001-85, com sede nesta cidade de Itabuna - Bahia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, a qual se processará nos termos do art. 107 da Lei Orgânica Municipal e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 30 de junho de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.324, de 30 de junho de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-02323",
+   "short": "Lei 2323/2015",
+   "title": "Lei nº 2.323, de 30 de junho de 2015",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/86",
+   "first_law": "lei-2015-02323",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-07-07",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2015/86/lei_n_2.323_-_2015.pdf",
+     "sha256": "3f982440778a29fa7f1029ab9e480f89c241fc898ccd4953d46ac12027dcb91d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.323, de 30 de junho de 2015 EMENTA: Reconhece de Utilidade Pública Municipal, a entidade filantrópica que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica reconhecido de Utilidade Pública Municipal, o CENTRO DE RECUPERAÇÃO NASCENDO EM CRISTO, entidade filantrópica, fundada em 14 de abril de 2012, inscrita no Cadastro Nacional das Pessoas Jurídicas - CNPJ, sob o nº.\n15.488.983/0001-24, com sede nesta cidade de Itabuna - Bahia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, a qual se processará nos termos do art. 107 da Lei Orgânica Municipal e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 30 de junho de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.323, de 30 de junho de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-02322",
+   "short": "Lei 2322/2015",
+   "title": "Lei nº 2.322, de 30 de junho de 2015",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/85",
+   "first_law": "lei-2015-02322",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-07-07",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2015/85/lei_n_2.322_-_2015.pdf",
+     "sha256": "a027666a056dc0b472e90c762ca228f19dd6e2c95fbaf936f058a633eb6bdce4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.322, de 30 de junho de 2015 EMENTA: Dispõe sobre a garantia de matrícula para Alunos com Deficiência Locomotora nas escolas municipais próximas de suas residências, e, dá outras providências.\nO PREFEITO MUNICPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica assegurada matrícula a todo aluno com deficiência locomotora nas escolas municipais próximas de sua residência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os alunos com deficiência locomotora deverão dentro do possível, fazerem parte de turmas, cujas salas de aula estejam localizadas em espaço físico de fácil acesso.\nParagrafo único - Para cumprimento do disposto no \"caput\" deste artigo deverão serem feitas as adaptações necessárias nas escolas da rede municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O aluno deverá apresentar comprovante de residência no ato da matrícula.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A escola deverá devera solicitar ao aluno atestado médico comprobatório de deficiência locomotora.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - As escolas municipais deverão oferecer ao aluno matriculado com deficiência locomotora atividades esportivas adequadas.\nParagrafo único - As escolas da rede municipal de ensino deverão articular entre si, visando proporcionar ao aluno com deficiência locomotora a participação em jogos e disputas desportivas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O Poder Executivo deverá regulamentar a presente lei no prazo de 60 (sessenta) dias, a contar da data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - As despesas decorrentes da execução desta lei ocorrerão por conta de dotações orçamentarias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 30 de junho de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.322, de 30 de junho de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
