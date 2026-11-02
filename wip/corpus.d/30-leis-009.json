@@ -22,7 +22,7 @@
    "url": "https://sapl.itabuna.ba.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "15 acts in this part."
+   "notes": "13 acts in this part."
   }
  ],
  "laws": {
@@ -33,17 +33,6 @@
    "enacted": "2017-01-19",
    "published": null,
    "url": "https://sapl.itabuna.ba.leg.br/norma/246",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2016-02367": {
-   "label": "Lei nº 2.367, de 4 de novembro de 2016",
-   "title": "Dispõe sobre a instituição de diretrizes para o PARCELAMENTO DO SOLO URBANO DO MUNICÍPIO DE ITABUNA e, dá outras providências.",
-   "kind": "law",
-   "enacted": "2016-11-04",
-   "published": "2017-06-09",
-   "url": "https://sapl.itabuna.ba.leg.br/norma/64",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -66,17 +55,6 @@
    "enacted": "2016-04-20",
    "published": "2016-04-25",
    "url": "https://sapl.itabuna.ba.leg.br/norma/54",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2016-02356": {
-   "label": "Lei nº 2.356, de 9 de março de 2016",
-   "title": "Altera a Lei Municipal nº 2.042, de 18 de junho de 2007 - Quadro Geral de Pessoal, define o regime jurídico dos servidores públicos da Administração Direta e Indireta do Município de Itabuna, na parte e forma que indica e, dá outras providências.",
-   "kind": "law",
-   "enacted": "2016-03-09",
-   "published": "2016-03-12",
-   "url": "https://sapl.itabuna.ba.leg.br/norma/53",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -262,259 +240,6 @@
    ]
   },
   {
-   "slug": "lei-2016-02367",
-   "short": "Lei 2367/2016",
-   "title": "Lei nº 2.367, de 4 de novembro de 2016",
-   "url": "https://sapl.itabuna.ba.leg.br/norma/64",
-   "first_law": "lei-2016-02367",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2017-06-09",
-     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2016/64/lei_n_2.367_-_2016.pdf",
-     "sha256": "797e23eeb68a010a2183964ddc5657489ccbd5e484e8db5e628c5cb9f3f53c17",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# L E I Nº 2.367, de 04 de novembro de 2016 EMENTA: Dispõe sobre a instituição de diretrizes para o PARCELAMENTO DO SOLO URBANO DO MUNICÍPIO DE ITABUNA e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "## CAPÍTULO I DO PARCELAMENTO DO SOLO\n## SEÇÃO I DISPOSIÇÕES GERAIS\nArt. 1º. Ficam instituídas as diretrizes para o Parcelamento do Solo Urbano do Município de Itabuna, em complemento às disposições contidas no Código de Obras e no Código Municipal do Meio Ambiente.\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º. O parcelamento do solo urbano far-se-á por meio de loteamento, desmembramento, desdobro, remembramento ou condomínio horizontal e demais conceitos explicitados neste caput.\nParágrafo único. Entende-se por Loteamento, Desmembramento, Desdobro, Remembramento e Condomínio Horizontal, além dos conceitos de Área Verde, Área Institucional e Vias de Circulação, o seguinte:\na) Loteamento - qualquer divisão do solo, de que resultem novas unidades imobiliárias, implicando abertura de logradouros públicos ou ampliação dos existentes, doação de áreas públicas e realização de obras de urbanização.\nb) Desmembramento - qualquer divisão de gleba voltada para logradouro público, de que resultem novas unidades imobiliárias, desde que não implique na criação de novas vias e logradouros públicos, nem prolongamento, modificação ou ampliação dos existentes.\nc) Desdobro - a divisão de um lote integrante de loteamento ou de desmembramento, para formação de novo ou novos lotes.\nd) Remembramento - a unificação de dois ou mais lotes.\ne) Condomínio Horizontal - a divisão interna de uma gleba, para uso e ocupação por diferentes proprietários, mediante a instituição de um regulamento interno, com reserva de áreas e vias de propriedade do próprio condomínio.\nf) Área Verde - espaço de domínio público que desempenhe função ecológica, paisagística e recreativa, propiciando a melhoria da qualidade estética, funcional e ambiental da cidade, sendo dotado de vegetação e espaços livres de permeabilização, como praças e jardins.\ng) Área Institucional - área pública destinada à instalação de equipamentos urbanos e comunitários, tais como escolas, creches, postos de saúde, ginásios de esportes, delegacias de polícia, caixas d´água e outros similares, mantidos pelo poder público ou por entidades civis sem fins lucrativos, comprovadamente aptas ao cumprimento de atividades institucionais.\nLeis Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nh) Vias de Circulação - é o espaço destinado a circulação de veículos e ou pedestres, podendo compreender a pista, o canteiro central e a calçada, sendo que:\na) via pública oficial de circulação de veículos e/ou pedestres: é aquela denominada ou não, integrante do patrimônio do município por meio da transferência do domínio particular para o público, por destinação e uso ou por registro em Cartório;\nb) via particular de circulação de veículos e/ou pedestres: é aquela integrante de propriedade privada.\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º. Não será permitido o parcelamento do solo:\nI - sem licença prévia da Prefeitura Municipal de Itabuna;\nII - em terrenos alagadiços e sujeitos a inundações antes de tomadas as providencias para assegurar o escoamento das águas, sem prejuízo para o entorno (inundações);\nIII - em terrenos que tenham sido aterrados com material nocivo à saúde pública, sem que sejam previamente saneados;\nIV - em terrenos com declividade igual ou superior a 30% (trinta por cento), salvo atendidas as exigências especificas das autoridades competentes;\nV - em terrenos onde as condições geológicas não aconselham a edificação;\nVI - em áreas de preservação permanente ou naquelas onde a poluição impeça condições sanitárias suportáveis até a sua correção;\nVII - em áreas que pelas condições de localização, seja inacessível á rede publica de abastecimento e saneamento, a menos que o interessado firme compromisso com a prefeitura de implantar as suas expensas estes serviços.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º. Os loteamentos, desmembramentos, remembramentos e modificações de parcelamento não poderão resultar em áreas que não possam se constituir em lotes de acordo com os parâmetros estabelecidos no Plano Diretor do Município.\n"
-      },
-      "art-0005": {
-       "label": "Art. 5°",
-       "kind": "article",
-       "text": "Art. 5°. A aprovação de parcelamentos por loteamento e desmembramento está condicionada à obediência às disposições da Lei Federal nº 6.766/79 e suas modificações, bem como às disposições dos arts. 15 a 32, da Lei do Plano Diretor Urbano, no que se refere ao zoneamento urbano e nesta Lei.\n"
-      },
-      "art-0006": {
-       "label": "Art. 6º",
-       "kind": "article",
-       "text": "Art. 6º. A aprovação de condomínios horizontais está condicionada à obediência às disposições desta Lei e no art 8º da Lei Federal 4.591/64.\n"
-      },
-      "art-0007": {
-       "label": "Art. 7°",
-       "kind": "article",
-       "text": "Art. 7°. A aprovação de condomínios verticais dar-se-á de acordo com as disposições da legislação municipal, estadual e federal específicas.\n"
-      },
-      "art-0008": {
-       "label": "Art. 8°",
-       "kind": "article",
-       "text": "Art. 8°. Deverão obrigatoriamente ser encaminhados ao Conselho Municipal de Desenvolvimento Urbano Sustentável, para Parecer Técnico, os requerimentos de parcelamento na forma de loteamentos.\n"
-      },
-      "art-0009": {
-       "label": "Art. 9°",
-       "kind": "article",
-       "text": "Art. 9°. As quadras resultantes do parcelamento não poderão ultrapassar 250,00m (duzentos e cinqüenta metros) de extensão, seja de largura ou de comprimento.\n"
-      },
-      "art-0010": {
-       "label": "Art. 10",
-       "kind": "article",
-       "text": "Art. 10. Os lotes resultantes de parcelamento só poderão ser objeto de subdivisão mediante projeto aprovado pela Secretaria Municipal de Desenvolvimento Urbano e, de acordo com as disposições desta Lei, atendendo as exigências de dimensões mínimas por zona de acordo com a classificação constante do Plano Diretor Urbano do Município.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
-      },
-      "art-0011": {
-       "label": "Art. 11",
-       "kind": "article",
-       "text": "Art. 11. Aplicar-se-ão as disposições contidas nesta Lei às atividades industriais, residenciais, comerciais e de serviço, mesmo quando localizados em área rural.\nParágrafo único. Nos casos definidos neste artigo, os parcelamentos e edificações seguirão parâmetros definidos na Lei do Plano Diretor Urbano para a zona mais próxima.\n"
-      },
-      "art-0012": {
-       "label": "Art. 12",
-       "kind": "article",
-       "text": "## SEÇÃO II LOTEAMENTO\nArt. 12. Nos loteamentos, o projeto destinará para as áreas comuns, áreas verdes e de circulação, a proporção mínima de 35% (trinta e cinco por cento) da área total da gleba, que serão destinados para doação ao município, observados os seguintes parâmetros mínimos:\nI - 10% (dez por cento) para áreas verdes;\nII - 5% (cinco por cento) para área institucional; e\nIII - 20% (vinte por cento) para vias de circulação.\n§ 1º. Quando a área necessária para implantação de vias for inferior a 20% (vinte por cento) de destinação mínima, a diferença será acrescentada para áreas verdes ou institucional.\n§ 2°. As faixas não edificáveis em áreas destinadas à preservação permanente não poderão ser descontadas do percentual de área verde;\n§ 3°. As faixas não edificáveis como de domínio de vias, rede de energia elétrica, adutoras, rede de drenagem pluvial e rede de esgotamento sanitário não serão computadas para efeito do cálculo de áreas públicas destinadas aos espaços livres de uso e gozo público de loteamentos.\n§ 4º. As áreas doadas ao município não poderão ter inclinação superior a 20% (vinte por cento).\n§ 5º. As faixas não edificáveis quando ao longo das faixas de domínio das rodovias e ferrovias e situadas aproximadamente ao mesmo nível destas, poderá ser utilizada para áreas verdes ou sistema viário.\n§ 6°. O loteador transferirá para o patrimônio municipal, por ocasião da Licença de Implantação do loteamento, no Cartório de Registro de Imóveis, mediante escritura pública, sem qualquer ônus para o Município, as áreas de terreno de que trata o caput deste artigo.\n§ 7°. A localização das áreas destinadas a equipamentos urbanos e comunitários e dos espaços livres de uso público dos loteamentos deverá ser aprovada pelo órgão municipal competente.\n§ 8°. Quando, pelo porte do empreendimento, as áreas institucionais destinadas à implantação de equipamentos comunitários, resultarem inferiores a duas vezes o tamanho do lote mínimo do empreendimento, poderão ser substituídas por áreas situadas em outro local, ou por pagamento em espécie com base no valor de mercado, ao Fundo Municipal de Desenvolvimento Urbano, em ambos os casos a critério do órgão público e com anuência do Conselho Municipal de Desenvolvimento Urbano Sustentável.\n§ 9°. Serão considerados como loteamentos populares aqueles constituídos de no mínimo 70% (setenta por cento) de lotes com área de 125,00 m² (cento e vinte e cinco metros quadrados), com frente mínima de 5,00m (cinco metros), salvo quando o loteamento se destinar a urbanização específica ou edificação de conjuntos habitacionais de interesse social, ou ainda para regularização fundiária, previamente aprovados pelos órgãos públicos competentes.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n§ 10. Constitui-se crime contra o patrimônio público municipal a invasão de terras destinadas para as áreas comuns, áreas verdes, áreas institucionais e áreas para vias de circulação. Destarte, fica definitivamente proibida a invasão de qualquer área de terra pertencente ao município de Itabuna.\n§ 11. Qualquer pessoa que indevidamente se apossarem das referidas áreas de terras descritas no caput do parágrafo anterior, responderão processo na categoria de crime contra o patrimônio, além disso, não terão direito a nenhum tipo de indenização por parte do município pelas possíveis benfeitorias realizadas no local.\n§ 12. As áreas de terras que foram doadas no exercício das administrações anteriores e não seguiram os tramites legal conforme determinação do Artigo 150 da Lei Orgânica Municipal de Itabuna - LOMI, serão devolvidas ao município.\n§ 13. O município terá poder de polícia para agir nas ações de reintegração de posse ou a desocupação imediata das áreas invadidas, bem como quando ocorrer a identificação de uma situação relatada nos termos do caput de parágrafo 12.\n"
-      },
-      "art-0013": {
-       "label": "Art. 13",
-       "kind": "article",
-       "text": "Art. 13. Os loteadores terão como obrigação, executar, de acordo com os respectivos projetos aprovados, à própria custa, no prazo fixado pelo Município, as seguintes obras:\nI - locação de ruas, quadras e lotes;\nII - movimentos de terra;\nIII - assentamento de meios-fios;\nIV - execução de sarjetas;\nV - rede de abastecimento de água potável;\nVI - assentamento do sistema de esgotamento sanitário e rede de águas pluviais;\nVII - pavimentação de todas as ruas, utilizando-se de técnicas e materiais previamente autorizados pelo setor competente da prefeitura e cujas especificações técnicas estejam dentro das normas de engenharia reconhecidas e aprovadas pelos órgãos competentes, a nível estadual e federal;\nVIII - muros de sustentação, quando necessários e indicados pelo setor competente da SEDUR;\nIX - posteação e rede de iluminação pública, incluindo as fiações, transformadores, braços, lâmpadas, reatores, fotocélulas, braçadeiras, parafusos, etc;\nX - cerca de áreas escolares; e\nXI - tratamento paisagístico das áreas verdes, sendo reflorestadas as Áreas Verdes e de APP com árvores nativas da Mata Atlântica.\nParágrafo único. São também obrigações do loteante, as constantes do Termo de Acordo e Compromisso (TAC), conforme descrito no art. 34 desta Lei.\n"
-      },
-      "art-0014": {
-       "label": "Art. 14",
-       "kind": "article",
-       "text": "## SEÇÃO III LOTEAMENTOS DE INTERESSE SOCIAL\nArt. 14. Os loteamentos de interesse social são os destinados ao atendimento da habitação de interesse social, promovidos pelo Poder Público ou pela iniciativa privada, nas Zonas Especiais de Interesse Social (ZEIS) estabelecidas pelo Plano Diretor Urbano e aqueles resultantes de planos habitacionais do governo municipal, estadual ou federal.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n§ 1º. A aprovação dos Loteamentos de Interesse Social deverá ter a anuência do Conselho Municipal de Desenvolvimento Urbano Sustentável.\n§ 2º. Serão aplicadas aos loteamentos de interesse social as normas pertinentes aos loteamentos, que não conflitarem com as especificadas para cada Zona de Especial Interesse Social (ZEIS).\n§ 3º. O projeto deverá prever vias de circulação de veículos para serviços de fornecimento de gás, coleta de lixo e emergência, para circulação de transporte coletivo e áreas para práticas esportivas, iluminadas e teladas, com equipamentos para sua prática, além de áreas para reuniões e para eventos culturais, cobertas e iluminadas.\n§ 4º. O sistema de esgotamento sanitário poderá ser feito segundo alternativa aprovada pela concessionária de serviços.\n§ 5º. O Município, quando não couber solução alternativa, estabelecerá parceria com o loteante e com a concessionária do serviço quando for o caso, para a implantação das redes de abastecimento de água e de esgotamento sanitário.\n"
-      },
-      "art-0015": {
-       "label": "Art. 15",
-       "kind": "article",
-       "text": "## SEÇÃO IV DESDOBRO, DESMEMBRAMENTO E REMEMBRAMENTO\nArt. 15. Os pedidos de desdobro, desmembramento e remembramento serão submetidos à aprovação da Prefeitura Municipal, através da Secretaria de Desenvolvimento Urbano, observados os parâmetros urbanísticos definidos no Plano Diretor Urbano, acompanhados dos seguintes documentos:\nI - requerimento assinado pelo proprietário, comprovante do pagamento dos tributos municipais que incidam sobre a área objeto do pedido, título de propriedade da área, registrado no Cartório de Registro de Imóveis.\nII - em caso de desdobro:\na) 02 (duas) vias de cópias do projeto de desdobro assinadas pelo proprietário e por profissional habilitado e registrado no CREA cotados em todas as suas linhas divisórias e superfícies, contendo:\nas eventuais construções existentes no lote, com indicação da área construída e ocupada, e do coeficiente de aproveitamento e taxa de ocupação utilizada;\nb) 02 (duas) copias da planta de situação do lote a ser desdobrado e suas dimensões;\nIII- em caso de desmembramento:\na) 02 (duas) cópias em escala 1:500 ou 1:1.000 de projeto, assinadas pelo proprietário e por profissional habilitado e registrado no CREA, contendo a indicação dos lotes resultantes do desmembramento, cotados em todas as suas linhas divisórias e superfícies. e indicação em das áreas verdes e institucionais;\nb) 02 (duas) cópias da planta em escala 1:500 ou 1:1.000 com indicação da situação da área anterior ao desmembramento, vias de circulação lindeiras, dimensões, confrontações, ou preferencialmente cópia da planta onde foram indicadas as diretrizes quando houverem;\n§ 1º. As áreas resultantes do desmembramento e desdobro deverão sempre ter a frente para via oficial de circulação de veículos existentes e observar as dimensões mínimas de lotes previstos na legislação em vigor para as diferentes zonas de uso.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n§ 2º. As edificações existentes em áreas objeto de desdobro deverão estar devidamente regularizadas.\n§ 3º. O desdobro do lote, quando vinculado a projeto de edificação, será aprovado simultaneamente com a aprovação do projeto, desde que os lotes resultantes do desdobro atendam às dimensões mínimas para a zona de uso na qual se localizem.\n"
-      },
-      "art-0016": {
-       "label": "Art. 16",
-       "kind": "article",
-       "text": "## SEÇÃO V DOS CONDOMÍNIOS\nArt. 16. Os condomínios de edificações ou conjunto de edificações, de um ou mais pavimentos, constituídos na forma da legislação federal, cujas unidades autônomas, destinadas a fins residenciais ou não residenciais, poderão ocorrer em glebas não edificadas ou em lotes regulares resultantes de parcelamento aprovado, sendo discriminadas as partes do terreno a ser ocupada pela edificação e aquela de uso exclusivo, bem como a fração ideal de terreno e as partes comuns correspondente a cada unidade.\n"
-      },
-      "art-0017": {
-       "label": "Art. 17",
-       "kind": "article",
-       "text": "Art. 17. Nos condomínios, o projeto destinará para as áreas comuns, áreas verdes e de circulação, a proporção mínima de 30% (trinta por cento) da área total da gleba.\n§ 1°. Fica destinada obrigatoriamente área não inferior a 10 % (dez por cento) de uso comum para implantação de Áreas Verdes de lazer, cuja declividade deve ser inferior a 20%(vinte por cento).\n§ 2°. As faixas não edificáveis ao longo de águas correntes, e áreas destinadas à Preservação Ambiental não poderão ser descontadas do percentual de área verde;\n§ 3°. As faixas não edificáveis como de domínio de vias, rede de energia elétrica, adutoras e rede de esgotamento sanitário não serão computadas para efeito do cálculo de áreas públicas destinadas aos espaços livres de uso e gozo dos condôminos.\n§ 4°. Tudo que integra o condomínio é de propriedade exclusiva dos condôminos, que não tem obrigação legal de transladar os espaços internos comuns ao município quando da sua aprovação e do registro do empreendimento no Cartório de Registro de Imóveis, permanecendo sob guarda e manutenção da administração condominial.\n§ 5°. Os limites de ocupação das áreas de uso para os condomínios residenciais unifamiliares são os mesmos estabelecidos nesta lei para as áreas em que se localizam.\n"
-      },
-      "art-0018": {
-       "label": "Art 18",
-       "kind": "article",
-       "text": "Art 18. Os condomínios devem possuir sistema viário, incluindo a ciclovia, sistema próprio de escoamento das águas pluviais, sistema de esgotamento sanitário, redes de abastecimento de água, de energia elétrica e de iluminação e coleta de resíduo sólidos, permitindo-se interligação nos pontos troncais de rede geral, sendo tais serviços implantados e mantidos pelo condomínio.\n§ 1°. A manutenção das áreas comuns de circulação, recreação e outras, no interior de um condomínio, é de responsabilidade dos condôminos.\n§ 2°. O Sistema Viário deve obedecer aos requisitos indicados nesta lei.\n"
-      },
-      "art-0019": {
-       "label": "Art. 19",
-       "kind": "article",
-       "text": "Art. 19. Não será permitida a privatização de logradouros e áreas públicas já existentes para a implantação de condomínios, exceto no caso de vias sem saída.\n"
-      },
-      "art-0020": {
-       "label": "Art. 20",
-       "kind": "article",
-       "text": "Art. 20. Os empreendimentos que se constituem em condomínios deverão obedecer às exigências do Plano Diretor do Município de Itabuna, excetuando-se do disposto na seção V desta lei.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
-      },
-      "art-0021": {
-       "label": "Art 21",
-       "kind": "article",
-       "text": "## SEÇÃO VI DAS ÁREAS INSTITUCIONAIS\nArt 21. A localização de área institucional deverá atender às seguintes exigências:\nI - estar situada junto a uma via oficial de circulação de veículos e contida, preferencialmente, em um único perímetro;\nII - estar situada em área com declividade de até 15 % (quinze por cento), tolerando-se o máximo de 20% (vinte por cento) dessa área com declividade de até 30 % (trinta por cento).\n"
-      },
-      "art-0022": {
-       "label": "Art. 22",
-       "kind": "article",
-       "text": "## SEÇÃO VII DAS VIAS NO INTERIOR DE PARCELAMENTOS\nArt. 22. Toda via a ser aberta, integrante de parcelamento por loteamento ou condomínio será enquadrada em uma das categorias previstas na Lei do Plano Diretor Urbano do Município de Itabuna, devendo obedecer aos padrões técnicos nela estabelecidos.\n§ 1°. A localização das vias principais e articulação com o sistema viário oficial deverá ser aprovada pelo órgão municipal competente.\n§ 2°. As vias de circulação de veículos não poderão ter largura inferior a 6 m (seis metros).\n§ 3°. O projeto de parcelamento por loteamento ou condomínio deverá prever, em relação às vias:\nI - calçadas ou espaços exclusivos para pedestres, de modo a propiciar segurança contra veículos motorizados e mecânicos com largura mínima estabelecida na Lei do Plano Diretor.\nII - espaços para a circulação de pessoas com deficiência, mediante a adequação dos projetos às suas necessidades, como o rebaixamento do meio-fio nos pontos de travessia de pedestres e instalação de pistas táteis nas calçadas, praças, parques e demais espaços de uso público;\nIII - o projeto de drenagem, efetuado de modo a atender a vazões máximas resultantes das chuvas críticas na área;\nIV - arborização,\nV - sinalização de trânsito horizontal e vertical.\n§ 4°. Nas calçadas, o projeto incluirá o mobiliário urbano necessário: bancos, coletores de lixo e, quando julgado conveniente pela Secretaria de Desenvolvimento Urbano, instalações móveis e pontos para comércio ambulante.\n§ 5º. As ciclovias, quando previstas, terão largura mínima de 1,50m (um metro e meio), declividade máxima de 15% (quinze por cento), e serão localizadas separadamente da pista de rolamento e demarcadas por sinalização horizontal.\n§ 6º. As vias de circulação de veículos situadas em regiões acidentadas poderão ter rampas de até 20% (vinte por cento) em trechos não superiores a 100,00m (cem metros).\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n§ 7º. O raio de concordância dos alinhamentos das vias locais deverá ser de, no mínimo, 5,00m (cinco metros) e o do alinhamento destas com as vias de hierarquia imediatamente superior, de 6,00m (seis metros).\n§ 8º. As vias sem saída serão admitidas, desde que no retorno possa ser inscrito um círculo de raio igual ou superior à largura da via.\n§ 9º. Todo o perímetro do retorno de via sem saída será contornado por passeio.\n§ 10. Os lotes resultantes da modificação de vias ou de arruamentos de loteamentos, cujas dimensões mínimas não atendam ao disposto nesta Lei, serão incorporados ao domínio público, mediante desapropriação.\n"
-      },
-      "art-0023": {
-       "label": "Art. 23",
-       "kind": "article",
-       "text": "## CAPÍTULO II DAS LICENÇAS\n## SEÇÃO I DISPOSIÇÕES GERAIS\nArt. 23. Os projetos de empreendimentos de urbanização deverão ser licenciados em três fases, com fundamento no poder de polícia:\nI - Licença de Localização, com caráter urbano-ambiental, concedida pelo prazo de um ano, destinada à abertura de:\na) novos loteamentos urbanos;\nb) novos logradouros ao sistema viário urbano;\nc) novos condomínios horizontais em área de terreno igual ou superior a 2.000 m².\nII - Licença de Implantação, correspondente à Licença de Execução de Obras de Urbanização e de Edificação e ao Alvará de Construção, destinada à avaliação dos projetos, objetivando assegurar a observância de padrões mínimos de segurança, acessibilidade, higiene, salubridade e conforto dos empreendimentos de urbanização e da realização de atividades e somente será expedida se cumpridos todos os condicionamentos urbanísticos e ambientais estabelecidos pela legislação, consignados no respectivo procedimento administrativo; e\nIII - Licença de Operação, correspondente ao \"Habite-se\", expedida se cumpridos todos os condicionamentos urbanísticos e ambientais estabelecidos pela legislação e aprovados na respectiva Licença de Implantação, consignados no respectivo procedimento administrativo.\nParágrafo único. As Licenças serão expedidas mediante recolhimento das taxas municipais pertinentes, acrescidas, quando for o caso, do ressarcimento dos custos necessários para sua expedição.\n"
-      },
-      "art-0024": {
-       "label": "Art. 24",
-       "kind": "article",
-       "text": "Art. 24. Os interessados deverão apresentar além dos projetos, os seguintes documentos:\nI - quando pessoas jurídicas:\na) ato constitutivo, registrado no órgão competente;\nb) fotocópia do Cartão de Inscrição do Cadastro Nacional das Pessoas Jurídicas da Receita Federal (CNPJ);\nc) fotocópia da Carteira de Identidade do representante legal;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nd) fotocópia do Cartão de Inscrição no Cadastro das Pessoas Físicas da Receita Federal (CPF) do representante legal; e\nII - quando pessoas físicas:\na) fotocópia da Carteira de Identidade;\nb) fotocópia do Cartão de Inscrição no Cadastro das Pessoas Físicas da Receita Federal (CPF);\nIII - título de propriedade da área com registro no Cartório de Imóveis competente e autorização do legítimo proprietário quando for o caso;\nIV- certidão negativa de tributos municipais incidentes sobre o imóvel\n"
-      },
-      "art-0025": {
-       "label": "Art. 25",
-       "kind": "article",
-       "text": "Art. 25. As licenças serão expedidas pela Secretaria de Desenvolvimento Urbano após pagamento das taxas devidas.\n"
-      },
-      "art-0026": {
-       "label": "Art. 26",
-       "kind": "article",
-       "text": "## SEÇÃO II DO PEDIDO DE DIRETRIZES E ANÁLISE DE ORIENTAÇÃO PRÉVIA\nArt. 26. O interessado na execução de planos de arruamento e loteamento poderá requerer á Prefeitura, preliminarmente, o fornecimento de diretrizes, instruindo o pedido com os seguintes documentos:\nI - requerimento assinado pelo proprietário;\nII - plantas, e dados que se fizerem necessários para a compreensão do projeto.\n"
-      },
-      "art-0027": {
-       "label": "Art. 27",
-       "kind": "article",
-       "text": "Art. 27. Qualquer Licença poderá ser precedida, a critério do interessado, de uma análise de orientação prévia emitida pela Secretaria Municipal de Desenvolvimento Urbano.\n§ 1º. Para solicitação da análise de orientação prévia o interessado deverá apresentar requerimento com um croqui contendo informações sobre a localização do imóvel, usos vizinhos, sistema viário da área de influência, indicação das articulações com o sistema viário oficial, e outras que se fizerem necessárias;\n§ 2º. A análise de orientação prévia para parcelamentos fornecerá as diretrizes referentes ao uso do solo e infra-estrutura e:\nI - a articulação das vias do loteamento com o sistema viário urbano existente ou projetado, quando se tratar de loteamento, processando-se uma análise criteriosa quanto à compatibilidade do empreendimento com a capacidade da via, sensibilização dos proprietários de estabelecimentos comerciais e de serviços para melhoria das edificações;\nII - acessos aos lotes, quando se tratar de desmembramento.\n§ 3º. O prazo para a expedição da análise de orientação prévia é de 30 (trinta) dias para loteamentos, condomínios, e usos especiais ou de impacto e de 15 (quinze) dias para os demais, interrompidos quando a análise depender de informações complementares por parte do requerente.\n§ 4º. A validade do resultado da análise de orientação prévia é de 180 (cento e oitenta) dias.\n§ 5º. A análise de orientação prévia não gera direitos para o interessado.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
-      },
-      "art-0028": {
-       "label": "Art. 28",
-       "kind": "article",
-       "text": "## SEÇÃO III LICENÇA DE LOCALIZAÇÃO\nArt. 28. Os pedidos de Licença de Localização de Parcelamento Urbano serão encaminhados em duas vias, constando, no mínimo de:\nI - documentos previstos no art. 24 desta Lei;\nII - endereço, croqui de localização da gleba a ser parcelada, com a indicação dos arruamentos contíguos;\nIII - plantas e dados que se fizerem necessários para a compreensão do projeto.\n§ 1º. Quando se tratar de pólo gerador de tráfego deverão os interessados apresentar o plano funcional dos acessos, contendo esquema do tráfego da área de influência, as vias, número de pistas, sentido de tráfego, sinalização, semáforos se necessário, travessia de pedestres, esquema das interseções viárias, acessos e retornos com suas características geométricas.\n§ 2º. Setor responsável pelas questões ambientais no município emitirá parecer sobre a viabilidade do empreendimento.\n§ 3°. Os documentos e plantas serão submetidos a análise de viabilidade do empreendimento pelo Conselho de Desenvolvimento Urbano Sustentável levando-se em conta os possíveis impactos urbanos e ao meio ambiente.\n"
-      },
-      "art-0029": {
-       "label": "Art. 29",
-       "kind": "article",
-       "text": "Art. 29. Estarão isentos da Licença de Localização os casos de condomínios horizontais em área de terreno inferiores a 2.000 m² de área, desdobros, remembramentos e, desmembramentos.\n"
-      },
-      "art-0030": {
-       "label": "Art. 30",
-       "kind": "article",
-       "text": "Art. 30. O prazo para a expedição da Licença de Localização é de 45 (quarenta e cinco) dias, interrompidos quando a análise depender de informações complementares por parte do requerente.\nParágrafo único. Na contagem do prazo, a que se refere o caput deste artigo, não será computado o período em que o processo tramitar em órgãos externos à Prefeitura ou quando existir qualquer impugnação ou restrição técnica ou legal dos órgãos especializados, ou ainda se houver responsabilidade do interessado no retardamento do processo.\n"
-      },
-      "art-0031": {
-       "label": "Art. 31",
-       "kind": "article",
-       "text": "## SEÇÃO IV LICENÇA DE IMPLANTAÇÃO\nArt. 31. A Licença de Implantação deverá ser requerida pelo interessado para a implantação de parcelamentos abrangendo, quando for o caso;\nI - a implantação de canteiros de obras, em imóvel distinto daquele onde se desenvolve a obra; e\nII - a implantação e utilização de construção temporária para vendas de lotes.\n"
-      },
-      "art-0032": {
-       "label": "Art. 32",
-       "kind": "article",
-       "text": "Art. 32. Os pedidos de Licença de Implantação de Parcelamento Urbano serão encaminhados a Secretaria de Desenvolvimento Urbano constando no mínimo de:\nI - documentos previstos no art. 24, desta Lei;\nII - Cópia da Licença Ambiental;\nIII - Cópia da Licença de Localização, quando for o caso;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nIV - plantas, impressas em 03 (três) vias e em meio digital (CD), assinado pelo proprietário e por profissional de nível superior, devidamente habilitado, registrado no Conselho Regional de Engenharia, Arquitetura e Agronomia - CREA, em escala compatível com o entendimento do projeto, contendo:\na)\u0003 orientação do Norte magnético;\nb)\u0003 limites da gleba com suas cotas exatas, referências de nível e posição de meios-fios;\nc)\u0003 localização dos cursos d`água, bosques e construções existentes;\nd)\u0003 curva de nível à eqüidistância de 1m (um metro) e indicação de árvores existentes;\ne)\u0003 área da gleba;\nf)\u0003 subdivisões das quadras e/ou lotes com as respectivas dimensões, numeração e áreas;\ng)\u0003 o sistema de vias de circulação com a respectiva hierarquia, áreas livres de uso público e áreas institucionais e sua articulação com o sistema viário oficial;\nh)\u0003 Projeto de drenagem pluvial;\ni)\u0003 Relação de todas as áreas descritas na planta em metro quadrado e em percentuais, compreendendo lotes, áreas verdes, institucional e de circulação;\nj)\u0003 projeto do sistema do sistema de esgotamento sanitário, devidamente aprovado pelos órgãos e entidades públicas competentes;\nk)\u0003 projeto de rede de abastecimento de água, devidamente aprovado pelos órgãos e entidades públicas competentes;\nl)\u0003 projeto de guias, sarjetas, programação e arborização dos logradouros públicos;\nm)\u0003 projeto de ajardinamento e arborização das áreas livres, representando a terraplenagem, a arborização, cobertura vegetal e preservação dos bosques naturais, quando existentes;\nn)\u0003 perfis longitudinais e secções transversais de todas as vias de circulação em escala horizontal de 1:1.000 e vertical de 1:100 com as respectivas indicações técnicas,\no)\u0003 projeto de ciclovias, quiosques, parques infantis e áreas para prática de esportes.\nV- memorial descritivo constando, obrigatoriamente de:\na)\u0003 indicação das áreas públicas que passarão ao domínio do Município;\nb)\u0003 enumeração dos equipamentos urbanos, comunitários e dos serviços públicos ou de utilidade pública, já existente no loteamento e adjacências;\nc)\u0003 indicação em quadro, da área total da gleba, da área total dos lotes, da área do sistema viário, das áreas verdes, das áreas institucionais e do número total de lotes, medidas dos lotes e confrontantes.\nVI - Termo de viabilidade de abastecimento de água e sistema de esgotamento sanitário, energia elétrica, transporte e coleta de resíduo sólidos dos órgãos estaduais ou municipais competentes.\n§ 1º. Nas peças gráficas, havendo diferença entre a aferição em escala e a cota correspondente, prevalecerá esta última, tolerada uma margem de erro de até 5% (cinco por cento).\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\n"
-      },
-      "art-0033": {
-       "label": "Art. 33",
-       "kind": "article",
-       "text": "Art. 33. Os documentos e plantas serão submetidos à análise de viabilidade do empreendimento pelo Conselho Municipal de Desenvolvimento Urbano Sustentável e o Conselho Municipal de Meio Ambiente nos casos previstos em lei ou a critério do setor técnico.\n"
-      },
-      "art-0034": {
-       "label": "Art. 34",
-       "kind": "article",
-       "text": "Art. 34. A Licença de Implantação de loteamentos ficará condicionada à assinatura, pelo interessado, do Termo de Acordo e Compromisso (TAC), no qual se obrigará cumprir o projeto do parcelamento conforme aprovado e executar as obras de implantação nos prazos definidos no próprio instrumento de acordo com o estabelecido nesta Lei e garantia da execução das obras exigidas, mediante:\nI - caução, em dinheiro ou fiança bancária, neste caso, com prazo de validade até à data prevista para a conclusão das obras, no valor estipulado pelo Município, a qual somente será liberada após a aceitação das obras; ou\nII - caução de, no mínimo, 40% (quarenta por cento) da área total dos lotes, devidamente identificados pelo Município.\n§ 2º. A caução dos lotes será averbada no Cartório de Registro de Imóveis pelo proprietário.\n§ 3º. Findo o prazo, caso não se tenham cumprido as obrigações acordadas, serão revertidos em favor do Município os bens caucionados, que poderão ser alienados na forma prevista pela legislação em vigor.\n§ 4º. Só depois de realizadas as obras e serviços o interessado requererá vistoria pelo Município, que, caso as aprove, expedirá a liberação dos bens caucionados juntamente com a Licença de Operação.\n§ 5º. A liberação dos bens caucionados também poderá ser feita no transcorrer das obras, observando o seu cronograma e em proporção que não desfalque a garantia suficiente para conclusão do projeto;\n"
-      },
-      "art-0035": {
-       "label": "Art. 35",
-       "kind": "article",
-       "text": "Art. 35. O projeto do parcelamento poderá ser modificado, mediante proposta do interessado e a critério do Município, após submissão ao Conselho Municipal de Desenvolvimento Urbano e Sustentável e Conselho Municipal do Meio Ambiente, com parecer favorável, além de aprovação do Legislativo Municipal, observadas as disposições desta Lei.\nParágrafo único. Se existirem unidades comercializadas, a modificação ficará condicionada à aprovação de todos os compradores.\n"
-      },
-      "art-0036": {
-       "label": "Art. 36",
-       "kind": "article",
-       "text": "Art. 36. O Município expedirá a Licença de Implantação no prazo de 60 (sessenta) dias.\nParágrafo único. Na contagem do prazo, a que se refere o caput deste artigo, não será computado o período em que o processo tramitar em órgãos externos à Prefeitura ou quando existir qualquer impugnação ou restrição técnica ou legal dos órgãos especializados, ou ainda se houver responsabilidade do interessado no retardamento do processo.\n"
-      },
-      "art-0037": {
-       "label": "Art. 37",
-       "kind": "article",
-       "text": "Art. 37. É de inteira responsabilidade do loteador a regularização do loteamento perante o Registro de Imóveis após a liberação da Licença de Implantação.\n"
-      },
-      "art-0038": {
-       "label": "Art. 38",
-       "kind": "article",
-       "text": "## SEÇÃO V LICENÇA DE OPERAÇÃO Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nArt. 38. A Licença de Operação será concedida depois de finalizadas as obras de implantação do parcelamento, apresentando as instalações previstas no projeto aprovado e cumpridas todas as exigências contidas no TAC (Termo de Acordo e Compromisso) .\n§ 1º. A Licença de Operação não será concedida se não for realizada a solução de sistema de esgotamento sanitário prevista no projeto aprovado.\n§ 2º. A Licença de operação poderá ser parcial, em caso de:\nI - abertura do parcelamento por etapas, desde que a etapa concluída apresente condições mínimas de infra-estrutura e saneamento; e\nII - programas habitacionais com caráter emergencial, desenvolvidos e executados pelo Poder Público ou pela comunidade beneficiada, em regime de mutirão.\n§ 3º. A licença de operação parcial é de caráter precário e não substitui a licença de operação a ser concedida ao final das obras.\n§ 4º. O prazo para concessão da Licença de Operação não poderá exceder 30 (trinta) dias úteis.\n§ 5º. Juntamente com a Licença de Operação o Município expedirá a liberação dos bens caucionados.\n"
-      },
-      "art-0039": {
-       "label": "Art. 39",
-       "kind": "article",
-       "text": "## Seção VI Regularização\nArt. 39. O Poder Executivo Municipal poderá regularizar parcelamentos irregulares, com parecer técnico favorável dos Conselhos Municipais de Desenvolvimento Urbano e Sustentável e Conselho Municipal do Meio Ambiente, em acordo com as normas vigentes e/ou mediante lei específica que determine as condições mínimas para tal regularização, tendo em vista o interesse social, ocorridos até à data desta Lei.\nParágrafo único. A regularização dos parcelamentos, quanto às vias internas, deverá observar, quando possível, as disposições do art. 29 a 32, da Lei do Plano Diretor Urbano do Município.\n"
-      },
-      "art-0040": {
-       "label": "Art. 40",
-       "kind": "article",
-       "text": "Art. 40. O Poder Executivo poderá celebrar, com o empreendedor, Termo de Acordo e Compromisso (TAC), mediante estabelecimento de contrapartidas que poderão incluir:\nI - doação de áreas fora do perímetro do empreendimento, quando não for possível corrigir a situação;\nII - execução de obras de infra-estrutura e de serviços urbanos; e\nIII - recomposição ambiental dentro ou fora do empreendimento.\n"
-      },
-      "art-0041": {
-       "label": "Art. 41",
-       "kind": "article",
-       "text": "## CAPÍTULO III DAS INFRAÇÕES\nArt. 41. Aplica-se às infrações constantes desta Lei os arts. 201 a 222 do Código de Obras do Municípío, exceto quanto ao valor da multa, aplicando-se as seguintes disposições:\nI - a multa básica será de 40 (quarenta) Unidades Fiscais Municipais - UFM's.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 Prefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano\nII - a graduação das multas far-se-á:\na) - os antecedentes do infrator, correspondente a 100% (cem por cento) da multa em caso de reincidência; e\nb) - o porte do empreendimento, correspondendo a uma vez o valor de 50% (cinquenta por cento) da multa por cada 1.000 m2 (mil metros quadrados) de área da gleba objeto do parcelamento irregular.\n"
-      },
-      "art-0042": {
-       "label": "Art. 42",
-       "kind": "article",
-       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 42. O Poder Executivo Municipal expedirá os atos administrativos que se fizerem necessários à fiel observância dos dispositivos desta Lei.\n"
-      },
-      "art-0043": {
-       "label": "Art. 43",
-       "kind": "article",
-       "text": "Art. 43. Os assuntos que nesta lei estiverem omissos, serão discutidos e definidos pelo Conselho Municipal de Desenvolvimento Urbano Sustentável.\n"
-      },
-      "art-0044": {
-       "label": "Art. 44",
-       "kind": "article",
-       "text": "Art. 44. Os projetos de parcelamento em tramitação no Poder Executivo Municipal, deverão se adequar às normas desta Lei.\n"
-      },
-      "art-0045": {
-       "label": "Art. 45",
-       "kind": "article",
-       "text": "Art. 45. Esta Lei entrará em vigor na data de sua publicação.\n"
-      },
-      "art-0046": {
-       "label": "Art. 46",
-       "kind": "article",
-       "text": "Art. 46. Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 04 de novembro de 2016.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.367, de 4 de novembro de 2016; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
    "slug": "lei-2016-02359",
    "short": "Lei 2359/2016",
    "title": "Lei nº 2.359, de 25 de abril de 2016",
@@ -677,49 +402,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.357, de 20 de abril de 2016; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2016-02356",
-   "short": "Lei 2356/2016",
-   "title": "Lei nº 2.356, de 9 de março de 2016",
-   "url": "https://sapl.itabuna.ba.leg.br/norma/53",
-   "first_law": "lei-2016-02356",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2016-03-12",
-     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2016/53/lei_n_2.356_-_2016.pdf",
-     "sha256": "f8244280f368e657b50822de0b348f8a9466f5833b007e19faab9b94b9826782",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# L E I Nº 2.356, de 09 de março de 2016 EMENTA: Altera a Lei Municipal nº 2.042, de 18 de junho de 2007 - Quadro Geral de Pessoal, define o regime jurídico dos servidores públicos da Administração Direta e Indireta do Município de Itabuna, na parte e forma que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º - Fica alterada a redação do art. 22, componente do Capítulo VII, da Lei Municipal 2.042, de 18 de junho de 2007, passando a vigorar com a seguinte redação:\n\"Art. 22 - O Quadro Geral de Pessoal do Município de Itabuna compõe-se de 6.309 (seis mil, trezentos e nove) vagas de empregos conforme descritas no ANEXO ÚNICO integrante desta Lei, que ora ficam criados\".\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º - Fica alterado o ANEXO ÚNICO da Lei Municipal n° 2.042, de 18.06.2007, na parte que trata da Denominação de Empregos e Número de Vagas:\nI - ADMINISTRAÇÃO DIRETA, passando a vigorar de acordo com os termos constantes da Tabela do Anexo Único que integra esta Lei.\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º - Ficam revogadas as disposições em contrário, em especial, a redação originária do art. 22 e a parte do Anexo Único mencionado no art. 2° desta Lei, ambos da Lei Municipal nº 2.042, de 18 de junho de 2007, permanecendo em vigor com sua redação original os demais dispositivos não citados nesta Lei.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis GABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 09 de março de 2016.\nCLAUDEVANE MOREIRA LEITE Prefeito CLEIDE SOUSA DE OLIVEIRA Secretária de Governo ANEXO ÚNICO - Lei Municipal nº 2.042, de 18 de junho de 2007 (Lei nº 2.356, de 09 de março de 2016)\nI - ADMINISTRAÇÃO DIRETA EMPREGO VAGAS Administrador Advogado Agente Administrativo Agente Comunitário de Saúde Agente de Comunicação Agente de Fiscalização Agente de Infra-estrutura Agente de Serviços Gerais Agente de Trânsito Agente de Tributos Agente de Endemias Analista /Programador de Sistema Analista de Tráfego e Trânsito Arquiteto Assistente de Infra-estrutura Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Assistente de Saúde Bucal Assistente de Saúde Pública Assistente Administrativo Assistente Social Auditor Fiscal Auxiliar Administrativo Auxiliar de Infra-estrutura Auxiliar de Saúde Pública Biólogo Biomédico Calceteiro Carpinteiro Contador Desenhista Economista Educador Físico Educador Social Eletricista Enfermeiro Engenheiro Agrônomo Engenheiro Civil Engenheiro em Segurança do Trabalho Facilitador de Oficina Farmacêutico Fisioterapeuta Fonoaudiólogo Guarda Civil Massoterapeuta Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Médico Médico Veterinário Motorista Nutricionista Odontólogo Operador de Máquinas Pesadas Pedagogo Professor 2.000 Psicólogo Psicopedagogo Rasteleiro/Rasteleteiro Técnico Administrativo Técnico Agrícola Técnico de Saúde Pública Técnico em Segurança do Trabalho Técnico em Agrimensura Técnico em Informática Técnico em Laboratório Terapeuta Ocupacional Tradutor INT de Libras TOTAL 6.309 Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna RETIFICAÇÃO 01 CONCURSO PÚBLICO Nº 001/2016 - PREFEITURA MUNICIPAL DE ITABUNA BAHIA 24 DE MARÇO DE 2016\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.356, de 9 de março de 2016; dated by its publication date in SAPL."
     }
    ]
   },

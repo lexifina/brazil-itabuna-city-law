@@ -22,21 +22,10 @@
    "url": "https://sapl.itabuna.ba.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "9 acts in this part."
+   "notes": "8 acts in this part."
   }
  ],
  "laws": {
-  "lei-2018-02421": {
-   "label": "Lei nº 2.421, de 31 de janeiro de 2018",
-   "title": "Autoriza o Poder Executivo, através da Secretaria Municipal de Saúde, celebrar CONTRATO DE GESTÃO com entidades sem fins lucrativos, qualificadas como Organizações Sociais, na forma e nos termos indicados nesta Lei e, dá outras providências.",
-   "kind": "law",
-   "enacted": "2018-01-31",
-   "published": "2018-01-31",
-   "url": "https://sapl.itabuna.ba.leg.br/norma/109",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lei-2017-02419": {
    "label": "Lei nº 2.419, de 28 de dezembro de 2017",
    "title": "Autoriza o Município de Itabuna a participar do Consórcio Público Interfederativo de Saúde, subscrevendo por conseguinte o Protocolo de Intenções, a ser firmado com o Estado da Bahia, através da Secretaria de Saúde do Estado da Bahia e outros Municípios Baianos e, dá outras providências.",
@@ -127,69 +116,6 @@
   }
  },
  "acts": [
-  {
-   "slug": "lei-2018-02421",
-   "short": "Lei 2421/2018",
-   "title": "Lei nº 2.421, de 31 de janeiro de 2018",
-   "url": "https://sapl.itabuna.ba.leg.br/norma/109",
-   "first_law": "lei-2018-02421",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2018-01-31",
-     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2018/109/lei_n_2.421_-_2018.pdf",
-     "sha256": "7dc52d7d9e20bbb151955fc6a6bc924708a2dd6cb0c190a46cad67ba4cfd87a5",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# L E I N.º 2.421, de 31 de janeiro de 2018 Autoriza o Poder Executivo, através da Secretaria Municipal de Saúde, celebrar CONTRATO DE GESTÃO com entidades sem fins lucrativos, qualificadas como Organizações Sociais, na forma e nos termos indicados nesta Lei e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º - Fica o Poder Executivo, através da Secretaria Municipal de Saúde, autorizado a celebrar CONTRATO DE GESTÃO com entidades sem fins lucrativos, qualificadas como Organizações Sociais, pessoas jurídicas de direito privado, cujas atividades estejam voltadas para a gestão, operacionalização e execução das ações e serviços de saúde na Unidade de Pronto Atendimento - UPA, localizada na Rua \"O\", s/n, Bairro Monte Cristo, neste Município.\n"
-      },
-      "art-0002": {
-       "label": "Art. 2",
-       "kind": "article",
-       "text": "Art. 2.º - Do contrato a ser celebrado, em face da autorização concedida nos termos desta Lei, deverá constar prazo de vigência do ajuste, hipótese de distrato, dentre outras estabelecidas em lei e pela Administração Municipal, também aquele advinda da ineficiência na prestação dos serviços em relação ao contratado inicialmente ou em face de aditamento contratual, constatada mediante auditoria da Secretaria Municipal de Saúde, bem como, cláusula estabelecendo a avaliação de desempenho do contratado na prestação do objeto ajustado.\n"
-      },
-      "art-0003": {
-       "label": "Art. 3",
-       "kind": "article",
-       "text": "Art. 3.º- No contrato a ser celebrado, deverá observar, no que for aplicável, as regras e condições dispostas nos arts. 5º, 6º e 7º, da Lei Federal nº 9.637, de 15 de maio de 1998, e suas alterações posteriores.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º - Do contrato a ser celebrado nos moldes da autorização contida nesta lei, deverá constar cláusula a ser observada pela contratada que contemple o envio ao Poder Legislativo, trimestralmente, de relatório dos serviços.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: A2QWWHWEKMZHEBLJ7KCUSA Leis\n"
-      },
-      "art-0005": {
-       "label": "Art. 5º",
-       "kind": "article",
-       "text": "Art. 5º - O contrato deverá conter cláusula que disponha sobre a competência da Secretaria Municipal de Saúde para exercer fiscalização sobre a prestação dos serviços objeto do ajuste autorizado por esta Lei.\n"
-      },
-      "art-0006": {
-       "label": "Art. 6º",
-       "kind": "article",
-       "text": "Art. 6º - As despesas resultantes do contrato a ser celebrado, em face da autorização concedida por esta Lei, deverá ocorrer à conta da seguinte dotação orçamentária:\nDOTAÇÃO ORÇAMENTÁRIA UNIDADE GESTORA FONTE PROJETO/ATIVIDADE ELEMENTO DE DESPESA 2201 2390 33.90.39.00\n"
-      },
-      "art-0007": {
-       "label": "Art. 7º",
-       "kind": "article",
-       "text": "Art. 7º - Esta Lei entrará em vigor na data de sua publicação, a qual, deverá ocorrer na forma do disposto no art. 107 da Lei Orgânica do Município de Itabuna.\n"
-      },
-      "art-0008": {
-       "label": "Art. 8º",
-       "kind": "article",
-       "text": "Art. 8º - Ficam revogadas as disposições em contrário, em especial, qualquer ajuste celebrado para contemplar o objeto descrito no art. 1º desta Lei.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 31 de janeiro de 2018.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.421, de 31 de janeiro de 2018; dated by its publication date in SAPL."
-    }
-   ]
-  },
   {
    "slug": "lei-2017-02419",
    "short": "Lei 2419/2017",
