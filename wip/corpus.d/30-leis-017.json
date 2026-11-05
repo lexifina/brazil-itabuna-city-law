@@ -1,0 +1,1056 @@
+{
+ "country": {
+  "code": "BR-BA-ITABUNA",
+  "name": "Itabuna",
+  "slug": "brazil-itabuna-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Itabuna (SAPL)",
+   "email": "sapl@itabuna.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Itabuna, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2015-02311": {
+   "label": "Lei nº 2.311, de 5 de maio de 2015",
+   "title": "Promove revisão geral anual nos vencimentos e salários dos ocupantes de cargos e empregos públicos do Poder Legislativo de Itabuna e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2015-05-05",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/75",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-02310": {
+   "label": "Lei nº 2.310, de 5 de maio de 2015",
+   "title": "Reconhece de Utilidade Pública Municipal a entidade que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2015-05-05",
+   "published": null,
+   "url": "https://sapl.itabuna.ba.leg.br/norma/74",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02299": {
+   "label": "Lei nº 2.299, de 19 de dezembro de 2014",
+   "title": "Reconhece de Utilidade Pública Municipal a instituição que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-12-19",
+   "published": "2014-12-19",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/154",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02295": {
+   "label": "Lei nº 2.295, de 6 de novembro de 2014",
+   "title": "Altera o art. 4º da Lei Municipal nº. 1.790 de 28 de maio de 1999, na parte que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-11-06",
+   "published": "2014-11-10",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/150",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02294": {
+   "label": "Lei nº 2.294, de 6 de novembro de 2014",
+   "title": "Denomina Logradouro Público deste Município, na forma que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-11-06",
+   "published": "2014-11-10",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/149",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02280": {
+   "label": "Lei nº 2.280, de 6 de agosto de 2014",
+   "title": "Altera a Lei Municipal nº. 2.246 de 04 de outubro de 2013, na parte que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-08-06",
+   "published": "2014-08-11",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/137",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02275": {
+   "label": "Lei nº 2.275, de 25 de junho de 2014",
+   "title": "Altera o texto da Lei Municipal nº 2.192, de 27 junho de 2011, na forma que indica, e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-06-25",
+   "published": "2014-06-27",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/135",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02274": {
+   "label": "Lei nº 2.274, de 25 de junho de 2014",
+   "title": "Institui e regula, no âmbito do Município de Itabuna, o Sistema Municipal de Cultura, estabelecendo seus princípios, objetivos, estrutura, organização, gestão, inter-relações entre os seus componentes, recursos humanos, financiamento e o Conselho Municipal de políticas Culturais, além de revogar a Lei Municipal nº. 1.577 de 08 de junho de 1992, e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-06-25",
+   "published": "2014-06-27",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/133",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02273": {
+   "label": "Lei nº 2.273, de 25 de junho de 2014",
+   "title": "Dispõe sobre a organização do Sistema Municipal de Defesa do Consumidor - SMDC - instituição do Conselho Municipal de Proteção e Defesa do Consumidor - CONDECON, e do Fundo Municipal de Proteção e Defesa do Consumidor - FMDC - e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-06-25",
+   "published": "2014-06-27",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/132",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02267": {
+   "label": "Lei nº 2.267, de 28 de fevereiro de 2014",
+   "title": "Altera a Lei Municipal nº 2.114, de 1º de janeiro de 2009 - Estrutura Administrativa do Município de Itabuna na parte e forma que indica; extingue a Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI e, dá outras providência",
+   "kind": "law",
+   "enacted": "2014-02-28",
+   "published": "2014-02-28",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/129",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2015-02311",
+   "short": "Lei 2311/2015",
+   "title": "Lei nº 2.311, de 5 de maio de 2015",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/75",
+   "first_law": "lei-2015-02311",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-05-05",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2015/75/lei_n_2.311_-_2015.pdf",
+     "sha256": "f1e010dbf24c38463d51c0da9d47c4f45d13731fd1519e9880e6b7819f2320a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.311, de 05 de maio de 2015 EMENTA: Promove revisão geral anual nos vencimentos e salários dos ocupantes de cargos e empregos públicos do Poder Legislativo de Itabuna e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Em cumprimento à norma do art. 37, inciso X, da Constituição Federal/88, observando a competência reservada a Edilidade Itabunense no art. 18, inciso V, da Lei Orgânica do Município de Itabuna - LOMI, promove revisão dos valores financeiros relativos aos vencimentos e salários dos cargos e empregos públicos do Poder Legislativo de Itabuna, criados pela Resolução n°. 15/1990, Lei Municipal nº. 1.897/2003, com as alterações das Leis Municipais nºs: 1.964/2005, 008/2007 e 2.185/2011, num percentual de 6.4076%, correspondente a inflação apurada do exercício financeiro de 2014 pelo Índice de Preços ao Consumidor Amplo - IPCA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os efeitos do disposto no art. 1º desta Lei retroagem a 1° (primeiro) de janeiro de 2015, para recomposição do poder aquisitivo dos servidores ocupantes dos cargos e empregos do Poder Legislativo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As despesas decorrentes desta Lei ocorrerão por conta da dotação orçamentária:\nVencimentos e Vantagens Fixas - Pessoal constante da Lei Orçamentária Municipal nº. 2.307, de 30 de dezembro de 2014.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação, devendo ser publicada no Átrio do Poder Legislativo, haja vista ser este um dos veículos de publicação oficial dos Atos da Administração Municipal, consoante determinado no art. 107, da Lei Orgânica deste Município e por meio eletrônico em site destinado a publicação institucional da Câmara Municipal de Itabuna.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 05 de maio de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.311, de 5 de maio de 2015; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-02310",
+   "short": "Lei 2310/2015",
+   "title": "Lei nº 2.310, de 5 de maio de 2015",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/74",
+   "first_law": "lei-2015-02310",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-05-05",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2015/74/lei_n_2.310_-_2015.pdf",
+     "sha256": "a5610441ec5d424e2ec8054304a95b431332abd4d46fbc2f0b616971d348d083",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.310, de 05 de maio de 2015 EMENTA: Reconhece de Utilidade Pública Municipal a entidade que indica, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica reconhecida de Utilidade Pública Municipal, a ASSOCIAÇÃO DOS TRABALHADORES RODOVIÁRIOS DO SUL E EXTREMO SUL DA BAHIA, entidade fundada em 10 de dezembro de 2009, inscrita no Cadastro Nacional das Pessoas Jurídicas - CNPJ, sob o número 11.515.531/0001-33, sediada neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Revogam-se as disposições em contrário.\n. GABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 05 de maio de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.310, de 5 de maio de 2015; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02299",
+   "short": "Lei 2299/2014",
+   "title": "Lei nº 2.299, de 19 de dezembro de 2014",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/154",
+   "first_law": "lei-2014-02299",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-12-19",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2014/154/lei_n_2.299_-_2014.pdf",
+     "sha256": "17119d8b61f103c5344e2fcca68e4769ed630814cea44bfc2b08850dc08e2dfe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.299, de 19 de dezembro de 2014 EMENTA: Reconhece de Utilidade Pública Municipal a instituição que indica, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica reconhecido de Utilidade Pública Municipal, O GRUPO INTEGRADO DE SAÚDE E AÇÃO SOCIAL - GISAS, sediado neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, devendo se processar nos termos do art. 107 da Lei Orgânica do Município de Itabuna e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Revogam-se as disposições em contrário.\n. GABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 19 de dezembro de 2014.\nCLAUDEVANE MOREIRA LEITE Prefeito CLEIDE SOUSA DE OLIVEIRA Secretária de Governo Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: QHJL1UKHU6QFKJCYBI1PBG Segunda-feira 22 de Dezembro de 2014\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.299, de 19 de dezembro de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02295",
+   "short": "Lei 2295/2014",
+   "title": "Lei nº 2.295, de 6 de novembro de 2014",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/150",
+   "first_law": "lei-2014-02295",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-11-10",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2014/150/lei_n_2.295_-2014.pdf",
+     "sha256": "06a2669111a2fe0487a62117370a7c759d200bcd24c7c8911756e12d94f9b441",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.295, de 06 de novembro de 2014 EMENTA: Altera o art. 4º da Lei Municipal nº.\n1.790 de 28 de maio de 1999, na parte que indica, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O art. 4º da Lei Municipal nº. 1.790 de 28 de maio de 1999, passa por força desta Legislação a viger com os seguintes termos:\n\" Art. 4º. Os recursos arrecadados resultantes das multas aplicadas pela violação das normas desta Lei, deverão ser depositados em conta específica do Fundo Municipal de Defesa de Proteção e Defesa do Consumidor - FMDC.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação que deverá se processar nos termos do art. 107 da Lei Orgânica do Município de Itabuna e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 06 de novembro de 2014.\nCLAUDEVANE MOREIRA LEITE Prefeito CLEIDE SOUSA DE OLIVEIRA Secretária de Governo Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: 9KQNAIUI66ZNE4VS5MRRKQ Segunda-feira 10 de Novembro de 2014\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.295, de 6 de novembro de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02294",
+   "short": "Lei 2294/2014",
+   "title": "Lei nº 2.294, de 6 de novembro de 2014",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/149",
+   "first_law": "lei-2014-02294",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-11-10",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2014/149/lei_n_2.294_-_2014.pdf",
+     "sha256": "9bfbf56c359cd5e27fd306f09897b4585d1929168ae9e6f6fe25aa5f80ec2d3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.294, de 06 de novembro de 2014 EMENTA: Denomina Logradouro Público deste Município, na forma que indica, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica denominado, nos termos desta Lei, de PRAÇA PASTOR HÉLIO LOURENÇO DA SILVA, o logradouro público municipal situado no Bairro Goés Calmon, na confluência das vias públicas denominadas Rua Gileno Amado, Avenida Felix Mendonça e Avenida Aziz Maron, nesta Cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Medidas administrativas deverão ser adotadas no âmbito do Poder Executivo, para, em observância às normas de ordenamento urbano do território do Município de Itabuna, afixar placa nominativa do logradouro público e cientificar os órgãos públicos da nominação estatuída nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As despesas decorrentes com a execução do disposto nesta Lei, ocorrerão por conta das dotações orçamentárias deste Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação, que deverá se processar nos termos do art. 107 da Lei Orgânica do Município de Itabuna e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 06 de novembro de 2014.\nCLAUDEVANE MOREIRA LEITE Prefeito CLEIDE SOUSA DE OLIVEIRA Secretária de Governo Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: 9KQNAIUI66ZNE4VS5MRRKQ Segunda-feira 10 de Novembro de 2014\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.294, de 6 de novembro de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02280",
+   "short": "Lei 2280/2014",
+   "title": "Lei nº 2.280, de 6 de agosto de 2014",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/137",
+   "first_law": "lei-2014-02280",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-08-11",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2014/137/lei_n_2.280_-_2014.pdf",
+     "sha256": "278e58050de9f27ce5c25d8168e7022315b25a7c3a0614c47c4cf0debfb8376f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.280, de 06 de agosto de 2014 EMENTA: Altera a Lei Municipal nº. 2.246 de 04 de outubro de 2013, na parte que indica, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O ANEXO ÚNICO da Lei Municipal nº. 2.246, de 04 de outubro de 2013, passa a vigorar com os termos desta legislação, restabelecendo-se a nominação de Dr.\nAntônio Menezes Filho para a Unidade de Ensino Municipal situada no Bairro São Pedro, nesta Cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Por efeito da alteração ocorrida no Anexo Único da Lei Municipal n° 2.246, de 04 de outubro de 2013, o mesmo passará a integrar e vigorar na forma em que dispõe o artigo anterior desta lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Poder Executivo Municipal em razão das determinações desta Lei, afixará placa nominativa na Unidade de Ensino mencionada no artigo 1° desta Legislação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação que deverá se processar nos termos do art. 107 da Lei Orgânica do Município de Itabuna e por meio eletrônico através do site da Prefeitura. Municipal de Itabuna.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 06 de agosto de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.280, de 6 de agosto de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02275",
+   "short": "Lei 2275/2014",
+   "title": "Lei nº 2.275, de 25 de junho de 2014",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/135",
+   "first_law": "lei-2014-02275",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-06-27",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2014/135/lei_n_2.275_-_2014.pdf",
+     "sha256": "08df7657ec26accb31d7219c41d33547ae3e8b1bca8dfe778b379eb7ced8f650",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.275, de 25 de junho de 2014 EMENTA: Altera o texto da Lei Municipal nº 2.192, de 27 junho de 2011, na forma que indica, e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O inciso X do art. 3º da Lei Municipal nº. 2.192, de 27 de junho de 2011, passa a vigorar com os termos desta legislação a seguir grafado:\n\"(...)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. .........................\n(...)\nX - realizar a conferência municipal dos direitos das pessoas com deficiência a cada 02 (dois) anos;\n(...)\"\nArt. 2º - O art.. 4º da Lei Municipal nº. 2.192, de 27 de junho de 2011, passará vigorar com a redação abaixo:\n\"(...)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Conselho Municipal dos Direitos de Pessoas com Deficiência de Itabuna é paritário, composto por instituições governamentais e da sociedade civil organizada, sediadas no Município de Itabuna.\n(...)\"\nArt. 3º - Os arts. 5º e seu Paragrafo único e 6º da Lei Municipal nº. 2.192, de 27 de junho de 2011 passarão a vigorar com os termos seguintes:\n\"(...)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O Conselho Municipal dos Direitos de Pessoas com Deficiência de Itabuna será composto paritariamente por 24 (vinte e quatro) membros, titulares e suplentes, representantes dos seguintes Órgãos e Entidades:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nI - 12 (doze) membros titulares e seus respectivos suplentes, representando as entidades da sociedade civil organizada, diretamente ligadas à defesa e/ou ao atendimento da pessoa com deficiência na cidade de Itabuna, legalmente constituídas e em funcionamento há pelo menos 01 (um) ano, eleitas dentre os seguintes segmentos:\na) 01 (um) representante de entidade que atua na área de deficiência física;\nb) 01 (um) representante de entidade que atue na área auditiva;\nc) 01 (um) representante de entidade que atue na área de deficiência visual;\nd) 01 (um) representante de entidade que atue na área de deficiência mental;\ne) 01 (um) representante de entidade que atue na área de síndromes deficitárias;\nf) 01 (um) representante de entidade que atue na área de síndrome de Down;\ng) 01 (um) representante de entidade que atue na área de autismo;\nh) 01 (um) representante de entidade que atue na área de deficiência múltipla;\ni) 01 (um) representante de entidade que atue na área de deficiência patológica;\nj) 01 (um) representante da OAB/BA;\nk) 01 (um) representante do Conselho Regional de Engenharia e Agronomia - CREA/BA;\nl) 01 (um) representante de associação de profissionais que prestem serviços às pessoas com deficiência.\nII - 12 (doze) membros titulares e seus respectivos suplentes, representando o Poder Público, assim discriminado:\na) Secretaria Municipal de Assistência Social;\nb) Secretaria Municipal de Saúde;\nc) Secretaria Municipal de Educação;\nd) Secretaria Municipal de Esportes e Recreação;\ne) Secretaria Municipal de Transporte e Trânsito;\nf) Secretaria Municipal de Planejamento e Tecnologia;\ng) Secretaria Municipal de Desenvolvimento Urbano;\nh) Secretaria Municipal de Agricultura e Meio Ambiente;\ni) Secretaria Municipal de Indústria, Comércio e Turismo;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nj) Secretaria Municipal de Administração;\nk) Centro de Referência de Assistência Social - CRAS; e\nl) Centro de Reabilitação de Desenvolvimento Humano de Itabuna - CREAD.\nParágrafo único - Fica assegurada a participação, com direito a voz, de outras entidades, órgãos e organizações envolvidos na política municipal de atendimento dos direitos das pessoas com deficiência, por meio das comissões temporárias ou permanentes.\n"
+      },
+      "art-0006": {
+       "label": "Art.6º",
+       "kind": "article",
+       "text": "Art.6º. Os conselheiros titulares e respectivos suplentes serão indicados para o mandato de 03 (três) anos, podendo ser reconduzido ao cargo por igual período.\n(...)\"\nArt.4º. O Parágrafo único do art. 12 da Lei Municipal nº. 2.192, de 27 de junho de 2011 passará vigorar com a redação a seguir:\n\"(...)\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. ........................................\nParágrafo único - Os cargos de Presidente e Vice-Presidente são privativos de representantes da sociedade civil.\n(...)\"\nArt.5º - Inclui-se após o art. 12 da Lei Municipal nº. 2.192, de 27 de junho de 2011, mais 01 (um) artigo, que será o de número \"13\", renumerando-se os demais dispositivos, com a seguinte redação:\n\"(...)\n"
+      },
+      "art-0013": {
+       "label": "Art.13",
+       "kind": "article",
+       "text": "Art.13 . Somente o conselheiro representante de entidade civil poderá votar para escolha do Presidente e Vice-presidente do Conselho Municipal de Pessoas com Deficiências.\n(...)\"\nArt.6º. Fica revogado o art. 13 e seu Parágrafo único da Lei Municipal nº. 2.192, de 27 de junho de 2011, devendo ser renumerados os dispositivos seguintes.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt.7º. Esta Lei entrará em vigor na data de sua publicação, devendo ser republicada a Lei Municipal nº. 2.192, de 27 de junho de 2011, com as alterações efetuadas por esta Lei.\nArt.8º. Ficam revogadas as disposições em contrario em especial, o inciso X do art. 3°; art. 4°; arts. 5° e seu Parágrafo único e 6° e art. 12, da Lei Municipal n° 2.192, de 27 de junho de 2011.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.275, de 25 de junho de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02274",
+   "short": "Lei 2274/2014",
+   "title": "Lei nº 2.274, de 25 de junho de 2014",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/133",
+   "first_law": "lei-2014-02274",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-06-27",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2014/133/lei_n_2.274_-_2014.pdf",
+     "sha256": "4bc61f7373853a605b7eafa06efd482c398f23a26b4bb778df070ba4ebfb6e86",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.274, de 25 de junho de 2014 EMENTA: Institui e regula, no âmbito do Município de Itabuna, o Sistema Municipal de Cultura, estabelecendo seus princípios, objetivos, estrutura, organização, gestão, inter-relações entre os seus componentes, recursos humanos, financiamento e o Conselho Municipal de políticas Culturais, além de revogar a Lei Municipal nº. 1.577 de 08 de junho de 1992, e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## TÍTULO I DISPOSIÇÃO PRELIMINAR\nArt. 1º - Esta lei institui e regula no Município de Itabuna, em conformidade com a Constituição da República Federativa do Brasil e a Lei Orgânica do Município, o Sistema Municipal de Cultura - SMC, que tem por finalidade promover o desenvolvimento humano, social e econômico, com pleno exercício dos direitos culturais.\nParágrafo único - O Sistema Municipal de Cultura - SMC de Itabuna integra o Sistema Nacional de Cultura - SNC e se constitui no principal articulador, no âmbito municipal, das políticas públicas de cultura, estabelecendo mecanismos de gestão compartilhada com os demais entes federados e a sociedade civil.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## TÍTULO II DA POLÍTICA MUNICIPAL DE CULTURA\nArt. 2º - A política municipal de cultura estabelece o papel do Poder Público Municipal na gestão da cultura, explicita os direitos culturais que devem ser assegurados a todos os munícipes e define pressupostos que fundamentam as políticas, programas, projetos e ações formuladas e executadas pela Fundação Itabunense de Cultura e Cidadania- FICC, com a efetiva participação da sociedade, no campo da cultura.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DO PAPEL DO PODER PÚBLICO MUNICIPAL NA GESTÃO DA CULTURA\nArt. 3º- A cultura é um direito fundamental do ser humano, devendo o Poder Público Municipal prover as condições indispensáveis ao seu pleno exercício, no âmbito do Município de Itabuna.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- A cultura é um importante vetor de desenvolvimento humano, social e econômico, devendo ser tratada como uma área estratégica para o desenvolvimento sustentável e para a promoção da paz no Município de Itabuna.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- É responsabilidade do Poder Público Municipal, com a participação da sociedade, planejar e fomentar políticas públicas de cultura, assegurar a preservação e promover a valorização do patrimônio cultural material e imaterial do Município de Itabuna e estabelecer condições para o desenvolvimento da economia da cultura, considerando em primeiro plano o interesse público e o respeito à diversidade cultural.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Cabe ao Poder Público do Município de Itabuna planejar e implementar políticas públicas para:\nI - assegurar os meios para o desenvolvimento da cultura como direito de todos os cidadãos, com plena liberdade de expressão e criação;\nII - universalizar o acesso aos bens e serviços culturais;\nIII - contribuir para a construção da cidadania cultural;\nIV - reconhecer, proteger, valorizar e promover a diversidade das expressões culturais presentes no município;\nV - promover a equidade social e territorial do desenvolvimento cultural;\nVI - qualificar e garantir a transparência da gestão cultural;\nVII - estruturar e regulamentar a economia da cultura, no âmbito local;\nVIII- consolidar a cultura como importante vetor do desenvolvimento sustentável;\nIX - intensificar as trocas, os intercâmbios e os diálogos interculturais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º- A atuação do Poder Público Municipal no campo da cultura não se contrapõe ao setor privado, com o qual deve, sempre que possível, desenvolver parcerias e buscar a complementaridade das ações, evitando superposições e desperdícios.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. A política cultural deve ser transversal, estabelecendo uma relação estratégica com as demais políticas públicas, em especial com as políticas de inclusão, educação, comunicação social, meio ambiente, turismo, ciência e tecnologia, esporte, lazer, saúde, segurança pública e igualdade racial.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Os planos e projetos de desenvolvimento, na sua formulação e execução, devem sempre considerar os fatores culturais e, na sua avaliação, uma ampla gama de critérios que vão da liberdade política, econômica e social às oportunidades individuais de saúde, educação, cultura, produção, criatividade, dignidade pessoal e respeito aos direitos humanos, conforme indicadores sociais.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS DIREITOS CULTURAIS\nArt. 10 - Cabe ao Poder Público Municipal garantir a todos os munícipes o pleno exercício dos direitos culturais, entendidos como:\nI - o direito à identidade e à diversidade cultural;\nII - o direito à participação na vida cultural, compreendendo:\na) livre criação e expressão;\nb) livre acesso;\nc) livre difusão;\nd) livre participação nas decisões de política cultural.\nIII - o direito autoral;\nIV - o direito ao intercâmbio cultural nacional e internacional.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA CONCEPÇÃO TRIDIMENSIONAL DA CULTURA\nArt. 11 - O Poder Público Municipal compreende a concepção tridimensional da cultura simbólica, cidadã e econômica como fundamento da política municipal de cultura.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## SEÇÃO I DA DIMENSÃO SIMBÓLICA DA CULTURA\nArt. 12 - A dimensão simbólica da cultura compreende os bens de natureza material e imaterial que constituem o patrimônio cultural do Município de Itabuna, abrangendo todos os modos de viver, fazer e criar dos diferentes grupos formadores da sociedade local, conforme os princípios formulados no art. 216 da Constituição Federal da República Federativa do Brasil.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - Cabe ao Poder Público Municipal promover e proteger as infinitas possibilidades de criações simbólicas expressas em modos de vida, crenças, valores, práticas, rituais e identidades culturais.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - A política cultural deve contemplar as expressões que caracterizam a diversidade cultural do Município, abrangendo toda a produção nos campos das culturas populares e eruditas, da indústria cultural e, sobretudo, na economia criativa.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - Cabe ao Poder Público Municipal promover diálogos interculturais, nos planos local, regional, nacional e internacional, considerando as diferentes concepções de dignidade humana, presentes em todas as culturas, como instrumento de construção da paz, moldada em padrões de coesão, integração e harmonia entre os cidadãos, as comunidades, os grupos sociais, os povos e nações.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## SEÇÃO II DA DIMENSÃO CIDADÃ DA CULTURA\nArt. 16 - Os direitos culturais fazem parte dos direitos humanos e devem se constituir numa plataforma de sustentação das políticas culturais, posto que a cidadania plena só será atingida quando a cidadania cultural puder ser usufruída por todos os cidadãos do Município de Itabuna.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Cabe ao Poder Público Municipal assegurar o pleno exercício dos direitos culturais a todos os cidadãos, promovendo o acesso universal à cultura por meio do estímulo à criação artística, da democratização das condições de produção, da oferta de formação técnica, da expansão dos meios de difusão, da ampliação das possibilidades de fruição e da livre circulação de valores culturais.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O direito à identidade e à diversidade cultural deve ser assegurado pelo Poder Público Municipal por meio de políticas públicas de promoção e proteção do patrimônio cultural do município, reconhecimento e valorização da cultura de todos os grupos sociais, étnicos e de gênero, nos termos preconizados nas disposições contidas nos arts. 215 e 216 da Constituição Federal vigente.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. O direito à participação na vida cultural deve ser assegurado pelo Poder Público Municipal com a garantia da plena liberdade para criar, fruir e difundir a cultura.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O direito à participação na vida cultural deve ser assegurado igualmente às pessoas com deficiência, que devem ter garantidas condições de acessibilidade e de oportunidades para desenvolver e utilizar seu potencial criativo, artístico e intelectual.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. O estímulo à participação da sociedade local nas decisões de política cultural deve ser efetivado por meio da criação e articulação de conselhos paritários, com os representantes eleitos democraticamente pelos respectivos segmentos, bem como, da realização de conferências e da instalação de colegiados, comissões e fóruns.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## SEÇÃO III DA DIMENSÃO ECONÔMICA DA CULTURA\nArt. 22. Cabe ao Poder Público Municipal criar as condições para o desenvolvimento da cultura como espaço de inovação e expressão da criatividade local e fonte de oportunidades de geração de ocupações produtivas e de renda, fomentando a Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna sustentabilidade e promovendo a desconcentração dos fluxos de formação, produção e difusão das distintas linguagens artísticas e múltiplas expressões culturais.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. O Poder Público Municipal deve fomentar a economia da cultura como:\nI - sistema de produção, materializado em cadeias produtivas, num processo que envolva as fases de pesquisa, formação, produção, difusão, distribuição e consumo;\nII - elemento estratégico da economia contemporânea, em que se configura como um dos segmentos mais dinâmicos e importante fator de desenvolvimento econômico e social;\nIII - conjunto de valores e práticas que têm como referência a identidade e a diversidade cultural dos povos, possibilitando compatibilizar modernização e desenvolvimento humano.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. As políticas públicas no campo da economia da cultura devem compreender os bens culturais como portadores de ideias, valores e sentidos que constituem a identidade e a diversidade cultural do município, não restritos ao seu valor mercantil.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. As políticas de fomento à cultura devem ser implementadas de acordo com as especificidades de cada cadeia produtiva.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. O objetivo das políticas públicas de fomento à cultura no Município de Itabuna voltar-se-á para o estímulo à criação e ao desenvolvimento de bens, produtos e serviços e à geração de conhecimentos a serem compartilhados por todos.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. O Poder Público Municipal deve priorizar a atuação os artistas e dos produtores culturais do Município de Itabuna para que tenham assegurado o direito autoral de suas obras, considerando o direito de acesso à cultura por toda sociedade.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## TÍTULO III DO SISTEMA MUNICIPAL DE CULTURA\n## CAPÍTULO I DAS DEFINIÇÕES E DOS PRINCÍPIOS\nArt. 28. O Sistema Municipal de Cultura - SMC se constitui num instrumento de articulação, gestão, fomento e promoção de políticas públicas, bem como de formação e informação na área cultural, tendo como essência a coordenação e cooperação intergovernamental com vistas ao fortalecimento institucional, à democratização dos processos decisórios e à obtenção de economicidade, eficiência, eficácia, equidade e efetividade na aplicação dos recursos públicos investidos na cultura.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. O Sistema Municipal de Cultura-SMC fundamenta-se na política municipal de cultura expressa nesta Lei e nas diretrizes estabelecidas no Plano Municipal de Cultura, para instituir um processo de gestão compartilhada com os demais entes federativos da República Brasileira - União, Estados, Municípios e Distrito Federal - com suas respectivas políticas e instituições culturais e a sociedade civil.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Os princípios do Sistema Municipal de Cultura - SMC, que devem orientar a conduta do Governo Municipal, dos demais entes federados e da sociedade civil nas suas relações como parceiro e responsável pelo seu funcionamento, são:\nI - diversidade das expressões culturais;\nII - universalização do acesso aos bens e serviços culturais;\nIII - fomento à produção, difusão e circulação de conhecimento e bens culturais;\nIV - cooperação entre os entes federados, os agentes públicos e privados atuantes na área cultural;\nV - integração e interação na execução das políticas, programas, projetos e ações culturais desenvolvidas;\nVI - complementaridade nos papéis dos agentes culturais;\nVII - transversalidade das políticas culturais;\nVIII - autonomia dos entes federados e das instituições da sociedade civil;\nIX - transparência e compartilhamento das informações;\nX - democratização dos processos decisórios com participação e controle social;\nXI - descentralização articulada e pactuada da gestão, dos recursos e das ações;\nXII - ampliação progressiva dos recursos contidos nos orçamentos públicos para a cultura.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS OBJETIVOS\nArt. 31. O Sistema Municipal de Cultura - SMC tem como objetivo formular e implementar políticas públicas de cultura, democráticas e permanentes, pactuadas com a sociedade civil e com os demais entes da federação, quando necessário, promovendo o desenvolvimento - humano, social e econômico - com pleno exercício dos direitos culturais e acesso aos bens e serviços culturais, no âmbito do Município.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. São objetivos específicos do Sistema Municipal de Cultura - SMC:\nI - estabelecer um processo democrático de participação na gestão das políticas e dos recursos públicos na área cultural;\nII - assegurar uma partilha equilibrada dos recursos públicos da área da cultura entre os diversos segmentos artísticos e culturais, distritos, regiões e bairros do município;\nIII - articular e implementar políticas públicas que promovam a interação da cultura com as demais áreas, considerando seu papel estratégico no processo do desenvolvimento sustentável do Município;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nIV - promover o intercâmbio com os demais entes federados e instituições municipais para a formação, capacitação e circulação de bens e serviços culturais, viabilizando a cooperação técnica e a otimização dos recursos financeiros e humanos disponíveis;\nV - criar instrumentos de gestão para acompanhamento e avaliação das políticas públicas de cultura desenvolvidas no âmbito do Sistema Municipal de Cultura - SMC.\nVI - estabelecer parcerias entre os setores públicos e privados nas áreas de gestão e de promoção da cultura.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA ESTRUTURA\n## SEÇÃO I DOS COMPONENTES\nArt. 33. Integram o Sistema Municipal de Cultura - SMC:\nI - Coordenação:\na)FundaçãoItabunense de Cultura e Cidadania - FICC\nII - Instâncias de Articulação, Pactuação e Deliberação:\na) Conselho Municipal de Políticas Culturais de Itabuna - CMPCI;\nb) Conferência Municipal de Cultura - CMC.\nIII - Instrumentos de Gestão:\na) Plano Municipal de Cultura - PMC;\nb) Sistema Municipal de Financiamento à Cultura - SMFC;\nc) Sistema Municipal de Informações e Indicadores Culturais - SMIIC;\nd) Programa Municipal de Formação na Área da Cultura - PROMFAC.\nIV - Sistemas Setoriais de Cultura:\na) Sistema Municipal de Patrimônio Cultural - SMPC;\nb) Sistema Municipal de Museus - SMM;\nc) Sistema Municipal de Bibliotecas, Livro, Leitura e Literatura - SMBLLL;\nParágrafo único. O Sistema Municipal de Cultura - SMC estará articulado com os demais sistemas municipais ou políticas setoriais, em especial, da educação, da comunicação, da ciência e tecnologia, do planejamento urbano, do desenvolvimento econômico, da ação social, da indústria e comércio, das relações internacionais, do meio ambiente, do turismo, do esporte, da saúde, dos direitos humanos e da segurança, conforme regulamentação.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "## SEÇÃO II DA COORDENAÇÃO DO SISTEMA MUNICIPAL DE CULTURA - SMC Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt. 34. A Fundação Itabunense de Cultura e Cidadania - FICC é órgão superior e se constitui no órgão gestor e coordenador do Sistema Municipal de Cultura - SMC, a quem compete:\nI - exercer a coordenação geral do Sistema Municipal de Cultura - SMC;\nII - promover a integração do Município ao Sistema Nacional de Cultura - SNC e ao Sistema Estadual de Cultura - SEC, por meio da assinatura dos respectivos termos de adesão voluntária;\nIII - instituir as orientações e deliberações normativas e de gestão, aprovadas no plenário do Conselho Municipal de Políticas Culturais de Itabuna - CMPCI e nas suas instâncias setoriais;\nIV - emitir recomendações, resoluções e outros pronunciamentos sobre matérias relacionadas com o Sistema Municipal de Cultura - SMC, sempre em consonância com as diretrizes aprovadas pelo Conselho Municipal de Políticas Culturais de Itabuna - CMPCI;\nV - colaborar para o desenvolvimento de indicadores e parâmetros quantitativos e qualitativos que contribuam para a descentralização dos bens e serviços culturais promovidos ou apoiados, direta ou indiretamente, com recursos do Sistema Nacional de Cultura - SNC e do Sistema Estadual de Cultura - SEC, atuando de forma colaborativa com os Sistemas Nacional e Estadual de Informações e Indicadores Culturais;\nVI - colaborar, no âmbito do Sistema Nacional de Cultura - SNC, para a compatibilização e interação de normas, procedimentos técnicos e sistemas de gestão;\nVII - subsidiar a formulação e a implementação das políticas e ações transversais da cultura nos programas, planos e ações estratégicos do Governo Municipal.\nVIII - auxiliar o Governo Municipal e subsidiar os demais entes federados no estabelecimento de instrumentos metodológicos e na classificação dos programas e ações culturais no âmbito dos respectivos planos de cultura;\nIX - colaborar, no âmbito do Sistema Nacional de Cultura - SNC, com o Governo do Estado e com o Governo Federal na implementação de Programas de Formação na Área da Cultura, especialmente capacitando e qualificando recursos humanos responsáveis pela gestão das políticas públicas de cultura do Município;\nX - coordenar e convocar a Conferência Municipal de Cultura - CMC.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. São atribuições da Fundação Itabunense de Cultura e Cidadania - FICC:\nI - formular e implementar, com a participação da sociedade civil, o Plano Municipal de Cultura - PMC, executando as políticas e as ações culturais definidas;\nII - implementar o Sistema Municipal de Cultura - SMC, integrado aos Sistemas Nacional e Estadual de Cultura, articulando os atores públicos e privados no âmbito do Município, estruturando e integrando a rede de equipamentos culturais, descentralizando e democratizando a sua estrutura e atuação;\nIII - promover o planejamento e fomento das atividades culturais com uma visão ampla e integrada no território do Município, considerando a cultura como uma área estratégica para o desenvolvimento local;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nIV - valorizar todas as manifestações artísticas e culturais que expressam a diversidade étnica e social do Município;\nV - preservar e valorizar o patrimônio cultural do Município;\nVI - pesquisar, registrar, classificar, organizar e expor ao público a documentação e os acervos artísticos, culturais e históricos de interesse do Município;\nVII - manter articulação com entes públicos e privados visando à cooperação em ações na área da cultura;\nVIII - promover o intercâmbio cultural em nível regional, nacional e internacional;\nIX - assegurar o funcionamento do Sistema Municipal de Financiamento à Cultura -SMFC e promover ações de fomento ao desenvolvimento da produção cultural no âmbito do Município;\nX - descentralizar os equipamentos, as ações e os eventos culturais, democratizando o acesso aos bens culturais;\nXI - estruturar e realizar cursos de formação e qualificação profissional nas áreas de criação, produção e gestão cultural;\nXII - estruturar, elaborar, fomentar e divulgar o calendário dos eventos culturais do Município;\nXIII - elaborar estudos das cadeias produtivas da cultura para implementar políticas específicas de fomento e incentivo;\nXIV - captar recursos para projetos e programas específicos junto a órgãos, entidades e programas internacionais, federais e estaduais.\nXV - operacionalizar as atividades do Conselho Municipal de Políticas Culturais de Itabuna - CMPCI e dos Fóruns de Cultura do Município;\nXVI - realizar a Conferência Municipal de Cultura - CMC, colaborar na realização e participar das Conferências Estadual e Nacional de Cultura;\nXVII - exercer outras atividades correlatas com as suas atribuições.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "## SEÇÃO III DAS INSTÂNCIAS DE ARTICULAÇÃO, PACTUAÇÃO E DELIBERAÇÃO\nArt. 36. Constituem-se instâncias de articulação, pactuação e deliberação do Sistema Municipal de Cultura - SMC:\nI - Conselho Municipal de Políticas Culturais de Itabuna - CMPCI;\nII - Conferência Municipal de Cultura - CMC;\nIII - Fórum Permanente de Cultura\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "## SUBSEÇÃO I DO CONSELHO MUNICIPAL DE POLÍTICAS CULTURAIS DE ITABUNA - CMPCI\nArt. 37. O Conselho Municipal de Políticas Culturais de Itabuna - CMPCI - é o órgão de representação autônoma da Sociedade Civil com participação do Poder Público e de assessoramento da administração pública, vinculado ao órgão de cultura do município, com funções deliberativas, propositivas, opinativas, fiscalizadoras e consultivas.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. O Conselho Municipal de Políticas Culturais de Itabuna - CMPCI tem as seguintes finalidades:\nI - formular políticas e diretrizes para o Plano Municipal de Cultura;\nII - apreciar, aprovar e acompanhar a execução do Plano Municipal de Cultura;\nIII - garantir a cidadania cultural como direito de acesso e fruição dos bens culturais, de produção cultural e de preservação das memórias histórica, social, política, artística, paisagística e ambiental, encorajando a distribuição das atividades de produção, construção e propagação culturais no município;\nIV - defender o patrimônio cultural e artístico do Município e incentivar sua difusão e proteção;\nV - manifestar-se em parecer, sobre as propostas de tombamento relativas a bens situados no Município, após eventual impugnação apresentada pelos respectivos proprietários;\nVI - zelar pelo patrimônio artístico e histórico-cultural, oferecendo sugestões ao governo municipal para sua defesa, e propondo as medidas administrativas julgadas necessárias;\nVII - emitir pareceres sobre solicitações de subvenções do governo municipal por parte de entidades com fins culturais existentes no Município;\nVIII - colaborar na articulação das ações entre organismos públicos e privados da área da cultura;\nIX - criar mecanismos de comunicação permanente com a comunidade, cumprindo seu papel articulador e mediador no campo cultural, entre a sociedade civil e o poder público;\nX - formular diretrizes para financiamento de projetos culturais apoiados pelo Fundo Municipal de Cultura de Itabuna;\nXI - supervisionar, acompanhar e fiscalizar as ações do Fundo Municipal de Cultura;\nXII - promover e incentivar a realização de estudos e pesquisas na área cultural.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. O Conselho Municipal de Políticas Culturais de Itabuna - CMPCI será integrado por 20 (vinte) membros, sendo 10 (dez) representantes da Sociedade Civil, e 10 (dez) representantes do Poder Público.\n§ 1º. Os representantes da Sociedade Civil serão eleitos nos Colegiados Setoriais de Cultura:\nI - 01(um) representante de cada Colegiado Setorial das seguintes áreas:\na) Artes Cênicas;\nb) Música;\nc) Artes Visuais e Design;\nd) Audiovisual;\ne) Culturas Populares e Identidárias;\nf) Culturas Afro-brasileiras;\ng) Comunicação Social;\nh) Meio Ambiente;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\ni) Literatura;\nj) Artesanato.\n§ 2º. Os representantes do Poder Público serão nomeados entre os responsáveis por setores que realizam trabalho ligado à Cultura, sendo obrigatória a indicação de um membro por:\na) Fundação Itabunense de Cultura e Cidadania-FICC;\nb) Secretaria Municipal de Educação;\nc) Secretaria Municipal de Comércio, Indústria e Turismo;\nd) Secretaria Municipal de Governo;\ne) Fundação Marimbeta - Sítios de Integração da Criança e do Adolescente\nf) Universidade Federal do Sul da Bahia;\ng) Diretoria Regional de Educação - DIREC 7;\nh) Secretaria Estadual de Cultura - SECULT;\ni) Ministério Público Estadual;\nj) Diretor do centro de Cultura Adonias Filho.;\n§3º. Cada conselheiro terá um suplente, igualmente eleito ou indicado, que o substituirá nos casos previstos na forma do Regimento do Conselho Municipal de Políticas Culturais de Itabuna - CMPCI.\n§4º. O Conselho Municipal de Políticas Culturais de Itabuna-CMPCI deverá eleger, entre os seus membros, o Presidente e o Secretário Geral com o seu respectivo suplente.\n§5º. Os membros do Conselho Municipal de Políticas Culturais de Itabuna-CMPCI terão mandato de 02 (dois) anos podendo ser reeleitos durante a vigência dos respectivos mandatos com apenas uma recondução.\n§ 6º. O exercício da função de membro do Conselho Municipal de Políticas Culturais de Itabuna-CMPCI é considerado relevante, sendo vedada aos mesmos à percepção de qualquer retribuição pecuniária ou vantagens de qualquer espécie.\n§ 7º. As despesas de custeio do Conselho Municipal de Políticas Culturais de Itabuna-CMPCI serão a cargo das verbas da Fundação Itabunense de Cultura e Cidadania - FICC e com recursos do Fundo Municipal da Cultura de Itabuna.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. A composição do Conselho Municipal de Políticas Culturais de Itabuna - CMPCI poderá ser alterada, mediante a deliberação de 2/3 (dois terços) de seus conselheiros, em reunião ordinária especialmente convocada para esse fim, após envio de proposta de alteração a essa Lei, ao legislativo Municipal e sanção do Executivo Municipal.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. Compete ao Presidente:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nI - convocar e presidir as sessões plenárias, verificar o quórum, conceder apartes e decidir sobre questões de ordem;\nII - representar o conselho pessoalmente ou por delegação;\nIII - proclamar as decisões do pleno cumprindo-as e fazendo cumpri-las;\nIV - garantir o andamento dos trabalhos e a livre manifestação dos conselheiros em plenário, permitindo tão-somente a presença de pessoas estranhas ao quadro do conselho quando convidadas;\nV - manter a ordem das sessões de conformidade com o seu Regimento Interno;\nVI - encaminhar as solicitações e proposições dos colegiados e dos conselheiros;\nVII - distribuir por pertinência e equanimidade os processos e as matérias aos colegiados e aos conselheiros;\nVIII - assinar os atos e expedientes administrativos do conselho;\nIX - encaminhar, quando necessários ou por solicitação do pleno, os atos do conselho aos quais se devam dar conhecimento às Autoridades ou publicação no Meio de Comunicação Oficial do Município;\nX - propor alterações no Regimento Interno;\nXI - participar, quando entender oportuno, sem direito a voto, dos Colegiados ou dos Fóruns Permanentes;\nXII - criar comissões e nomear seus membros, a pedido do pleno;\nXIII - autorizar despesas e pagamentos;\nXIV - receber e mandar processar as comunicações de licença e as convocações de suplentes;\nXV - baixar normas, ouvido o pleno, visando a disciplinar e aperfeiçoar os trabalhos do Conselho;\nXVI - submeter os casos omissos ao pleno;\nXVII - exercer, por decisão do pleno, outras funções diretivas não previstas nesta lei.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. Compete ao Secretário Geral:\nI - substituir o presidente em seus impedimentos e ausências;\nII - assessorar o presidente na direção geral do conselho;\nIII - exercer, por delegação do presidente ou do pleno, outros encargos permitidos por esta Lei;\nIV - passar a presidência ao seu suplente, em caso de impedimento ou ausência, quando estiver na função de presidente em exercício;\nV - supervisionar o trabalho dos funcionários do conselho;\nVI - receber, protocolar, preparar e encaminhar o expediente interno e externo do conselho;\nVII - organizar a pauta das sessões, submetendo-as à aprovação do presidente;\nVIII - tomar as providências necessárias à instalação e ao funcionamento das sessões em geral;\nIX - proceder à leitura das atas das sessões do pleno para discussão, assinando-as juntamente com o presidente, depois de aprovadas;\nX - fixar horário e local das sessões;\nXI - exercer outras atividades correlatas.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. O Conselho Municipal de Políticas Culturais de Itabuna-CMPCI deverá elaborar o seu Regimento Interno, devendo ser publicado no Diário Oficial do Município no prazo de 15 (quinze) dias da sua aprovação.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. São órgãos do Conselho Municipal de Políticas Culturais de Itabuna-CMPCI: o Pleno, os Colegiados e os Fóruns Permanentes.\nParágrafo único. Os órgãos do Conselho Municipal de Políticas Culturais de Itabuna-CMPCI poderão, a critério de conveniência e oportunidade, convidar pessoas, entidades ou instituições para participarem de suas sessões ou emitirem pareceres sobre questões de interesse para a política cultural do município ou que estejam sendo objeto de debate entre os seus membros.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. O Conselho Municipal de Políticas Culturais de Itabuna-CMPCI submeterá, anualmente, ao pleno, o relatório de suas atividades que, depois de analisado, será encaminhado ao Prefeito Municipal no prazo de 15 (quinze) dias.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "## SUBSEÇÃO II DA CONFERÊNCIA MUNICIPAL DE CULTURA - CMC\nArt. 46. A Conferência Municipal de Cultura - CMC constitui-se numa instância de participação social, em que ocorre articulação entre o Governo Municipal e a sociedade civil, por meio de organizações culturais e segmentos sociais, para analisar a conjuntura da área cultural no município e propor diretrizes para a formulação de políticas públicas de Cultura, que comporão o Plano Municipal de Cultura - PMC.\n§ 1º. É de responsabilidade da Conferência Municipal de Cultura - CMC analisar, aprovar moções, proposições e avaliar a execução das metas concernentes ao Plano Municipal de Cultura - PMC e às respectivas revisões ou adequações.\n§ 2º. Cabe à Fundação Itabunense de Cultura e Cidadania - FICC convocar e coordenar a Conferência Municipal de Cultura - CMC, que se reunirá ordinariamente a cada dois anos ou, extraordinariamente, a qualquer tempo, a critério do Conselho Municipal de Política Cultural - CMPC.\n§ 3º. A data de realização da Conferência Municipal de Cultura - CMC deverá estar de acordo com o calendário de convocação das Conferências Estadual e Nacional de Cultura.\n§ 4º. A Conferência Municipal de Cultura - CMC será precedida de Conferências Setoriais e Territoriais, que serão realizadas a cada 02 (dois) anos.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 5º. A representação da sociedade civil na Conferência Municipal de Cultura - CMC será, no mínimo, de 2/3 (dois terços) dos delegados, sendo os mesmos eleitos em Conferências Setoriais e Territoriais.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "## SUBSEÇÃO III DO FÓRUM PERMANENTE DE CULTURA\nArt. 47. Fica criado o Fórum de Cultura Itabunense, órgão permanente de caráter consultivo e propositivo, vinculado a Fundação Itabunense de Cultura e Cidadania- FICC como disposto nesta Lei, que representa democraticamente a Sociedade Civil e é constituído pelo conjunto de câmaras setoriais, de acordo com as áreas cadastradas no Sistema Municipal de Informações e Indicadores Culturais, bem como integrantes dos movimentos culturais livres, agentes culturais independentes, sem limite de integrantes.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48. O Fórum de Cultura Itabunense tem como atribuição e competência apoiar a Fundação Itabunense de Cultura e Cidadania- FICC e o Conselho Municipal de Política Cultural com o objetivo de incentivar o desenvolvimento da cultura, no que tange ao encaminhamento de propostas dos diversos segmentos representados nas câmaras setoriais, de projetos culturais e outros assuntos que lhe forem pertinentes, democratizando o debate da pauta cultural no Município de Itabuna.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "## SEÇÃO IV DOS INSTRUMENTOS DE GESTÃO\nArt. 49. Constituem-se em instrumentos de gestão do Sistema Municipal de Cultura -SMC:\nI - Plano Municipal de Cultura - PMC;\nII - Sistema Municipal de Financiamento à Cultura - SMFC;\nIII - Sistema Municipal de Informações e Indicadores Culturais - SMIIC;\nIV - Programa Municipal de Formação na Área da Cultura - PROMFAC.\nParágrafo único. Os instrumentos de gestão do Sistema Municipal de Cultura - SMC se caracterizam como ferramentas de planejamento, inclusive técnico e financeiro, e de qualificação dos recursos humanos.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "## SUBSEÇÃO I DO PLANO MUNICIPAL DE CULTURA - PMC\nArt. 50. O Plano Municipal de Cultura - PMC tem duração decenal e é um instrumento de planejamento estratégico que organiza, regula e norteia a execução da Política Municipal de Cultura na perspectiva do Sistema Municipal de Cultura - SMC.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51. A elaboração do Plano Municipal de Cultura - PMC e dos Planos Setoriais de âmbito municipal é de responsabilidade da Fundação Itabunense de Cultura e Cidadania-FICC, que, a partir das diretrizes propostas pela Conferência Municipal de Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Cultura - CMC, formulará anteprojeto de Lei a ser submetido ao Conselho Municipal de Política Cultural - CMPC, para posterior encaminhamento ao Executivo Municipal para posterior encaminhamento à Câmara de Vereadores.\nParágrafo único. Os Planos devem conter:\nI - diagnóstico do desenvolvimento da cultura;\nII - diretrizes e prioridades;\nIII - objetivos gerais e específicos;\nIV - estratégias, metas e ações;\nV - prazos de execução;\nVI - resultados e impactos esperados;\nVII - recursos materiais, humanos e financeiros disponíveis e necessários;\nVIII - mecanismos e fontes de financiamento;\nIX - indicadores de monitoramento e avaliação.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "## SUBSEÇÃO II DO SISTEMA MUNICIPAL DE FINANCIAMENTO À CULTURA - SMFC\nArt. 52. O Sistema Municipal de Financiamento à Cultura - SMFC é constituído pelo conjunto de mecanismos de financiamento público da cultura, no âmbito do Município de Itabuna, que devem ser diversificados e articulados.\nParágrafo único. São mecanismos de financiamento público da cultura, no âmbito do Município de Itabuna:\nI - Orçamento Público do Município, estabelecido na Lei Orçamentária Anual (LOA);\nII - Fundo Municipal de Cultura, definido nesta lei;\nIII - Lei Municipal nº 1.839 de 17 de Dezembro de 2001 (Lei de Incentivo à Cultura);\nIV - outros que venham a ser criados.\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "## SUBSEÇÃO III DO SISTEMA MUNICIPAL DE INFORMAÇÕES E INDICADORES CULTURAIS - SMIIC\nArt. 53. Cabe à Fundação Itabunense de Cultura e Cidadania-FICC desenvolver o Sistema Municipal de Informações e Indicadores Culturais-SMIIC, com a finalidade de gerar informações e estatísticas da realidade cultural local com cadastros e indicadores culturais construídos a partir de dados coletados pelo Município.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 1º.O Sistema Municipal de Informações e Indicadores Culturais-SMIIC é constituído de bancos de dados referentes a bens, serviços, infraestrutura, investimentos, produção, acesso, consumo, agentes, programas, instituições e gestão cultural, entre outros, e estará disponível ao público e integrado aos Sistemas Estadual e Nacional de Informações e Indicadores Culturais.\n§ 2º.O processo de estruturação do Sistema Municipal de Informações e Indicadores Culturais - SMIIC terá como referência o modelo nacional, definido pelo Sistema Nacional de Informações e Indicadores Culturais - SNIIC.\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. O Sistema Municipal de Informações e Indicadores Culturais - SMIIC tem como objetivos:\nI - coletar, sistematizar e interpretar dados, fornecer metodologias e estabelecer parâmetros à mensuração da atividade do campo cultural e das necessidades sociais por cultura, que permitam a formulação, monitoramento, gestão e avaliação das políticas públicas de cultura e das políticas culturais em geral, verificando e racionalizando a implementação do Plano Municipal de Cultura - PMC e sua revisão nos prazos previstos;\nII - disponibilizar estatísticas, indicadores e outras informações relevantes para a caracterização da demanda e oferta de bens culturais, a construção de modelos de economia e sustentabilidade da cultura e a adoção de mecanismos de indução e regulação da atividade econômica no campo cultural, dando apoio aos gestores culturais públicos e privados, no âmbito do Município;\nIII - exercer e facilitar o monitoramento e avaliação das políticas públicas de cultura e das políticas culturais em geral, assegurando ao poder público e à sociedade civil o pleno acompanhamento do desempenho do Plano Municipal de Cultura-PMC.\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "Art. 55. O Sistema Municipal de Informações e Indicadores Culturais-SMIIC fará levantamentos para realização de mapeamentos culturais para conhecimento da diversidade cultural local e transparência dos investimentos públicos no setor cultural.\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56. O Sistema Municipal de Informações e Indicadores Culturais-SMIIC estabelecerá parcerias com os Sistemas Nacional e Estadual de Informações e Indicadores Culturais e com institutos de pesquisa, para desenvolver uma base consistente e contínua de informações relacionadas ao setor cultural e elaborar indicadores culturais que contribuam tanto para a gestão das políticas públicas da área, quanto para fomentar estudos e pesquisas nesse campo.\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "## SUBSEÇÃO IV DO PROGRAMA MUNICIPAL DE FORMAÇÃO NA ÁREA DA CULTURA-PROMFAC Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt. 57. Cabe à Fundação Itabunense de Cultura e Cidadania-FICC elaborar, regulamentar e implementar o Programa Municipal de Formação na Área da Cultura - PROMFAC, em articulação com os demais entes federados e parceria com a Secretaria Municipal de Educação e instituições educacionais, tendo como objetivo central capacitar os gestores dos setores público e privado e conselheiros de cultura responsáveis pela formulação e implementação das políticas públicas de cultura, no âmbito do Sistema Municipal de Cultura.\n"
+      },
+      "art-0058": {
+       "label": "Art. 58",
+       "kind": "article",
+       "text": "Art. 58. O Programa Municipal de Formação na Área da Cultura-PROMFAC deve promover:\nI - a qualificação técnico-administrativa e capacitação em política cultural dos agentes envolvidos na formulação e na gestão de programas, projetos e serviços culturais oferecidos à população;\nII - a formação nas áreas técnicas e artísticas.\n"
+      },
+      "art-0059": {
+       "label": "Art. 59",
+       "kind": "article",
+       "text": "## SEÇÃO V DOS SISTEMAS SETORIAIS\nArt. 59. Para atender à complexidade e especificidades da área cultural são constituídos Sistemas Setoriais como subsistemas do Sistema Municipal de Cultura - SMC.\n"
+      },
+      "art-0060": {
+       "label": "Art. 60",
+       "kind": "article",
+       "text": "Art. 60. Constituem-se Sistemas Setoriais integrantes do Sistema Municipal de Cultura -SMC:\nI - Sistema Municipal de Patrimônio Cultural - SMPC;\na) Arquivo Público Municipal José Dantas de Andrade;\nb) Outros que venham a ser identificados ou constituídos;\nII - Sistema Municipal de Museus - SMM;\nIII - Sistema Municipal de Bibliotecas, Livro, Leitura e Literatura - SMBLLL;\nIV - outros que venham a ser constituídos.\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "Art. 61. As políticas culturais setoriais devem seguir as diretrizes gerais advindas da Conferência Municipal de Cultura-CMC e do Conselho Municipal de Política Cultural-CMPC consolidadas no Plano Municipal de Cultura - PMC.\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "Art. 62. Os Sistemas Municipais Setoriais constituídos e os que venham a ser criados integram o Sistema Municipal de Cultura-SMC conformando subsistemas que se conectam à estrutura federativa, à medida que os sistemas de cultura nos demais níveis de governo forem sendo instituídos.\n"
+      },
+      "art-0063": {
+       "label": "Art. 63",
+       "kind": "article",
+       "text": "Art. 63. As interconexões entre os Sistemas Setoriais e o Sistema Municipal de Cultura -SMC são estabelecidas por meio das coordenações e das instâncias colegiadas dos Sistemas Setoriais.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0064": {
+       "label": "Art. 64",
+       "kind": "article",
+       "text": "Art. 64. As instâncias colegiadas dos Sistemas Setoriais devem ter participação da sociedade civil e considerar o critério territorial na escolha dos seus membros.\n"
+      },
+      "art-0065": {
+       "label": "Art. 65",
+       "kind": "article",
+       "text": "Art. 65. Para assegurar as conexões entre os Sistemas Setoriais, seus colegiados e o Sistema Municipal de Cultura - SMC, as coordenações e as instâncias colegiadas setoriais devem ter assento no Conselho Municipal de Política Cultural - CMPC com a finalidade de propor diretrizes para elaboração das políticas próprias referentes às suas áreas e subsidiar nas definições de estratégias de sua implementação.\n"
+      },
+      "art-0066": {
+       "label": "Art. 66",
+       "kind": "article",
+       "text": "## TÍTULO IV DO FINANCIAMENTO\n## CAPÍTULO I DOS RECURSOS\nArt. 66. O Fundo Municipal da Cultura- FMC e o orçamento da Fundação Itabunense de Cultura e Cidadania-FICC e as instituições a ela vinculadas são as principais fontes de recursos do Sistema Municipal de Cultura.\n"
+      },
+      "art-0067": {
+       "label": "Art. 67",
+       "kind": "article",
+       "text": "Art. 67. O financiamento das políticas públicas de cultura estabelecida no Plano Municipal de Cultura far-se-á com os recursos públicos do Município, do Estado e da União e da iniciativa privada, além dos demais recursos que compõem o Fundo Municipal da Cultura- FMC.\n"
+      },
+      "art-0068": {
+       "label": "Art. 68",
+       "kind": "article",
+       "text": "Art. 68. O Município deverá destinar recursos do Fundo Municipal da Cultura-FMC, para uso como contrapartida de transferências dos Fundos Nacional e Estadual de Cultura.\n§1º. Os recursos previstos no caput deste artigo serão destinados a:\nI - políticas, programas, projetos e ações previstas no Plano Municipal de Cultura;\nII - para o financiamento de projetos culturais.\n§ 2º. A gestão municipal dos recursos oriundos de repasses do Fundo Nacional e Estadual de Cultura deverá ser submetida ao Conselho Municipal de Política Cultural - CMPC.\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69. Os critérios de aporte de recursos do Fundo Municipal da Cultura- FMC deverão considerar a participação dos diversos segmentos culturais e territórios na distribuição total de recursos municipais para a cultura, com vistas a promover a desconcentração do investimento, cabendo estabelecer um percentual anual mínimo para cada segmento/território, a ser definido pelo Conselho Municipal de Política Cultural - CMPC.\n"
+      },
+      "art-0070": {
+       "label": "Art. 70",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA GESTÃO FINANCEIRA Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt. 70. Os recursos financeiros da Cultura serão depositados em conta específica, do Fundo Municipal da Cultura de Itabuna e serão administrados pelo Diretor-Presidente da Fundação Itabunense de Cultura e Cidadania-FICC, sob fiscalização do Conselho Municipal de Política Cultural - CMPC.\nParágrafo único. A Fundação Itabunense de Cultura e Cidadania-FICC acompanhará a programação aprovada para a aplicação dos recursos repassados ao Município de Itabuna pela União e Estado.\n"
+      },
+      "art-0071": {
+       "label": "Art. 71",
+       "kind": "article",
+       "text": "Art. 71.O Município assegurará condições mínimas para receber repasses dos recursos da União, no âmbito do Sistema Nacional de Cultura, com a efetiva instituição e funcionamento dos componentes mínimos do Sistema Municipal de Cultura e a alocação de recursos próprios destinados à Cultura na Lei Orçamentária Anual-LOA e no Fundo Municipal da Cultura de Itabuna.\n"
+      },
+      "art-0072": {
+       "label": "Art. 72",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO PLANEJAMENTO E DO ORÇAMENTO\nArt. 72. O processo de planejamento e do orçamento do Sistema Municipal de Cultura -SMC deve buscar a integração do nível local ao estadual e nacional, ouvidos seus órgãos deliberativos, compatibilizando-se as necessidades da política de cultura com a disponibilidade de recursos próprios do Município, as transferências do Estado e da União e outras fontes de recursos.\nParágrafo único. O Plano Municipal de Cultura será à base das atividades e programações do Sistema Municipal de Cultura e seu financiamento será contemplado no Plano Plurianual- PPA, na Lei de Diretrizes Orçamentárias -LDO e na Lei Orçamentária Anual - LOA.\n"
+      },
+      "art-0073": {
+       "label": "Art. 73",
+       "kind": "article",
+       "text": "Art. 73. As diretrizes para a elaboração do Plano Municipal de Cultura serão propostas pela Conferência Municipal de Cultura e pelo Conselho Municipal de Política Cultural - CMPC.\n"
+      },
+      "art-0074": {
+       "label": "Art. 74",
+       "kind": "article",
+       "text": "## TÍTULO V DAS DISPOSIÇÕES FINAIS\nArt. 74. O Município de Itabuna se integrará ao Sistema Nacional de Cultura-SNC por meio da assinatura do termo de adesão voluntária, na forma desta Lei.\n"
+      },
+      "art-0075": {
+       "label": "Art. 75",
+       "kind": "article",
+       "text": "Art. 75. Esta Lei será regulamentada no prazo de 60 (sessenta) dias, contado da data de sua publicação.\n"
+      },
+      "art-0076": {
+       "label": "Art. 76",
+       "kind": "article",
+       "text": "Art. 76. Esta Lei entra em vigor na data de sua publicação.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0077": {
+       "label": "Art. 77",
+       "kind": "article",
+       "text": "Art. 77. Ficam revogadas as disposições em contrário, em especial a Lei Municipal nº 1.577, de 08 de junho de 1992 - Criação do Conselho Municipal de Cultura.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 25 de junho de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.274, de 25 de junho de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02273",
+   "short": "Lei 2273/2014",
+   "title": "Lei nº 2.273, de 25 de junho de 2014",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/132",
+   "first_law": "lei-2014-02273",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-06-27",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2014/132/lei_n_2.273_-_2014.pdf",
+     "sha256": "e86239264bda4c328409f2ca36eac4e06e507e4b36abe895548b563ba88470c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.273, de 25 de junho de 2014 EMENTA: Dispõe sobre a organização do Sistema Municipal de Defesa do Consumidor - SMDC - instituição do Conselho Municipal de Proteção e Defesa do Consumidor - CONDECON, e do Fundo Municipal de Proteção e Defesa do Consumidor - FMDC - e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DO CONSELHO MUNICIPAL DE PROTEÇÃO E DEFESA DO CONSUMIDOR - CONDECON\nArt. 1º - Fica instituído no âmbito do Município de Itabuna, o Conselho Municipal de Proteção de Defesa do Consumidor - CONDECON.\nParágrafo único - O Conselho Municipal de que trata o \"caput\" deste artigo tem como atribuições especificas:\nI - atuar na formulação de estratégias e diretrizes para a política municipal de defesa do consumidor;\nII - administrar e gerir financeira e economicamente os valores e recursos depositados no Fundo Municipal de Proteção e Defesa do Consumidor - FMDC, bem como deliberar sobre a forma de aplicação e destinação dos recursos na reconstituição dos bens lesados e na prevenção de danos, zelando pela aplicação dos recursos na consecução dos objetivos previstos nesta Lei, bem como nas Leis nº 7.347/85 e 8.078/90 e seu Decreto Regulamentador;\nIII - prestar e solicitar a cooperação e a parceria de outros órgãos públicos;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\nIV - elaborar, revisar e atualizar as normas referidas no § 1º do art. 55 da Lei nº 8.078/90.\nV - aprovar e fiscalizar o cumprimento de convênios e contratos com representante do Município de Itabuna, objetivando atender o disposto no item II deste artigo;\nVI - examinar e aprovar projetos de caráter científico e de pesquisa visando ao estudo, proteção e defesa do consumidor;\nVII - aprovar e publicar em um dos veículos da imprensa oficial contemplados na Lei Orgânica do Município de Itabuna, a prestação de contas anual do Fundo Municipal de Proteção e Defesa do Consumidor - FMDC, dentro de 60 (sessenta) dias do início do ano subsequente;\nVIII - Elaborar seu Regimento Interno.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O CONDECON será composto por representantes do Poder Público e entidades representativas de fornecedores e consumidores, assim discriminados:\nI - um (01) representante da Coordenadoria Municipal de Proteção e Defesa do Consumidor PROCON;\nII - um (01) representante da Vigilância Sanitária;\nIII - um (01) representante da Secretaria Municipal da Fazenda;\nIV - um (01) representante da Procuradoria Geral do Município;\nV - um (01) representante indicado pelo Clube de Diretores Lojistas e Associação Comercial de Itabuna;\nVI - dois (02) representantes indicados pelas Associações Civis de Defesa e Proteção do Consumidor, regularmente constituídas, e que atendam aos requisitos constantes do inciso IV do art. 82 da Lei Nacional nº. 8.078/1990;\nVII - um (01) representante da Ordem dos Advogados do Brasil - OAB;\n§ 1º - O CONDECON elegerá o seu Presidente dentre os representantes de órgãos públicos.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 2º - Ficam asseguradas a participação e manifestação dos representantes do Ministério Público Estadual e da Defensoria Pública Estadual nas reuniões do CONDECON.\n§ 3º - As indicações para nomeação ou substituição de conselheiros serão feitas pelas entidades ou órgãos na forma de seus estatutos.\n§ 4º - Para cada membro será indicado um suplente que substituirá, com direito a voto, nas ausências ou impedimentos do titular.\n§ 5º - Perderá a condição de membro do CONDECON e deverá ser substituído o representante que, sem motivo justificado, deixar de comparecer a 3 (três) consecutivas ou a 4 (quatro) reuniões alternadas no período de 1 (um) ano.\n§ 6º - Os órgãos e entidades relacionados neste artigo poderão, a qualquer tempo, propor a substituição de seus respectivos representantes, obedecendo o disposto no § 3º deste artigo.\n§ 7º - As funções dos membros do Conselho Municipal de Proteção e Defesa do Consumidor não serão remuneradas, sendo seu exercício considerado relevante serviço a promoção e preservação da ordem econômica e social local.\n§ 8º - Os membros do Conselho Municipal de Proteção e Defesa do Consumidor e respectivos suplentes, terão mandato de 02 (dois) anos, permitida a recondução de maneira ilimitada.\n§ 9º - Fica facultada a indicação de entidade civil de Direitos Humanos ou de Direitos Sociais nos casos de inexistência de associação de consumidores, prevista no inciso VI deste artigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O conselho reunir-se-á ordinariamente 01 (uma) vez por mês e extraordinariamente sempre que convocado pelo seu Presidente ou Coordenador do PROCON ou, ainda, por solicitação da maioria dos seus membros, em sua sede ou outro local previamente comunicado.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nParágrafo único - As sessões plenárias do Conselho Municipal de Proteção e Defesa do Consumidor instalar-se-ão com a maioria dos seus membros, que deliberarão pela maioria dos votos presentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DO FUNDO MUNICIPAL DE PROTEÇÃO E DEFESA DO CONSUMIDOR - FMDC\nArt. 4º - Fica instituído o Fundo Municipal de Proteção e Defesa do Consumidor - FMDC, nos termos do art. 57, da Lei Federal nº 8.078, de 11 de setembro de 1990, regulamentada pelo Decreto Federal nº 2.181, de 20 de março de 1997, com o objetivo de receber recursos destinados ao desenvolvimento das ações e serviços de proteção e defesa dos direitos dos consumidores.\nParágrafo único - O FMDC será gerido pelo Presidente do CONDECON e fiscalizado pelos demais membros do Conselho.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O FMDC terá o objetivo de prevenir e reparar os danos causados à coletividade de consumidores no âmbito do Município Itabuna.\n§ 1º - Os recursos do Fundo ao qual se refere este artigo, serão aplicados:\nI - na reparação dos danos causados à coletividade de consumidores do Município de Itabuna;\nII - na promoção de atividades e eventos educativos, culturais e científicos e na edição de material informativo relacionado à educação, proteção e defesa do consumidor;\nIII - no custeio de exames periciais, estudos e trabalhos técnicos necessários à instrução de inquérito civil ou procedimento investigatório preliminar instaurado para a apuração de fato ofensivo ao interesse difuso ou coletivo;\nIV - na modernização administrativa do PROCON;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nV - no financiamento de projetos relacionados com os objetivos da Política Nacional das Relações de Consumo;\nVI - no custeio de pesquisas e estudos sobre o mercado de consumo municipal, elaborados por profissional de notória especialização ou por instituição sem fins lucrativos, incumbida regimental ou estatutariamente da pesquisa, ensino ou desenvolvimento institucional;\nVII - no custeio da participação de representantes do Sistema Municipal de Defesa do Consumidor - SMDC em reunião, encontros e congressos relacionados à proteção e defesa do consumidor, e ainda investimentos em materiais educativos e de orientação ao consumidor.\n§ 2º- na hipótese do inciso III deste artigo, deverá o CONDECON considerar a existência de fontes alternativas para custeio da perícia a sua relevância, a sua urgência e as evidências de sua necessidade.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Constituem recursos do Fundo Municipal de Proteção e Defesa do Consumidor - FMDC o produto da arrecadação:\nI - das condenações judiciais de que tratam os arts. 11 e 13, da Lei Federal nº 7.347, de 24 de julho de 1985;\nII - as transferências orçamentárias;\nIII - as transferências orçamentárias provenientes de outras entidades públicas ou privadas;\nIV - os rendimentos decorrentes de depósitos bancários e aplicações financeiras, observadas as disposições legais pertinentes;\nV - as doações de pessoas físicas e jurídicas nacionais e estrangeiras;\nVI - outras receitas que vierem a ser destinadas ao fundo.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - As receitas descritas no artigo anterior serão depositadas obrigatoriamente em conta específica do Fundo Municipal de Proteção e Defesa do Consumidor - FMDC, sob à gestão do Presidente do CONDECON e fiscalização de seus membros.\n§ 1º - As empresas infratoras comunicarão no prazo de 10 (dez) dias, ao CONDECON, os depósitos realizados a crédito do FMDC, com especificação da origem.\n§ 2º - Fica autorizada a aplicação financeira das disponibilidades do Fundo Municipal de Proteção e Defesa do Consumidor - FMDC em operações ativas, de modo a preservá-las contra eventual perda do poder aquisitivo da moeda.\n§ 3º - O saldo credor do FMDC, apurado em balanço, no término de cada exercício financeiro, será transferido para o exercício seguinte, a seu crédito.\n§ 4º - Fica o Presidente do CONDECON, obrigado a publicar mensalmente os demonstrativos de receita e despesa gravadas nos recursos do Fundo Municipal de Proteção e Defesa do Consumidor - FMDC, repassando cópia aos demais conselheiros na primeira reunião subsequente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA MACRORREGIÃO\nArt. 8º - O Poder Executivo Municipal poderá propor a celebração de consórcios públicos ou convênios de cooperação com outros municípios, visando estabelecer mecanismos de gestão associada e atuação em conjunto para a implementação de macrorregiões de proteção e defesa do consumidor, nos termos da Lei Federal nº 11.107, de 06 de abril de 2005.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - O Protocolo de Intenções que anteceder à contratação de consórcios públicos de defesa do consumidor definirá o local de sua sede, que poderá ser Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna estabelecida em quaisquer dos municípios consorciados, bem como a sua denominação obrigatória de PROCON REGIONAL, com competência para atuar em toda a extensão territorial dos entes consorciados.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DISPOSIÇÕES FINAIS\nArt. 10 - O Poder Executivo Municipal prestará apoio administrativo e fornecerá os recursos humanos e materiais ao CONDECON e ao FMDC, que serão administrados por uma Secretaria Executiva.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - No desempenho de suas funções, os órgãos do Sistema Municipal de Defesa do Consumidor poderão manter convênios de cooperação técnica entre si, com outros órgãos e entidades integrantes do Sistema Nacional de Defesa do Consumidor e Universidades Públicas ou Privadas, no âmbito de suas respectivas competências, observado o disposto no art. 105, da Lei Federal nº 8.078, de 11 de setembro de 1990.\nParágrafo único - O Sistema Municipal de Proteção e Defesa do Consumidor integra o Sistema Estadual de Proteção e Defesa do Consumidor, podendo estabelecer convênios para o desenvolvimento de ações e programas de defesa do consumidor.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Consideram-se colaboradores do Sistema Municipal de Defesa do Consumidor as universidades públicas ou privadas, que desenvolvam estudos e pesquisas relacionados ao mercado de consumo.\nParágrafo único - Entidades, autoridades, cientistas e técnicos poderão ser convidados para colaborar em estudos ou participar de comissões instituídas pelo órgão de proteção ao consumidor.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - As despesas decorrentes da aplicação desta Lei, ocorrerão por conta das dotações orçamentárias do Município.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - O Poder Executivo Municipal aprovará mediante Decreto, o Regimento Interno do PROCON municipal, definindo a sua subdivisão administrativa, bem como as competências e atribuições específicas das unidades e cargos.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 25 de junho de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.273, de 25 de junho de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02267",
+   "short": "Lei 2267/2014",
+   "title": "Lei nº 2.267, de 28 de fevereiro de 2014",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/129",
+   "first_law": "lei-2014-02267",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-02-28",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2014/129/lei_n_2.267_-_2014.pdf",
+     "sha256": "faa9bd486007d8365a9ede21289ab3c70115bc7d3ed4ab4cda83839280bb854f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.267, de 28 de fevereiro de 2014 EMENTA: Altera a Lei Municipal nº 2.114, de 1º de janeiro de 2009 - Estrutura Administrativa do Município de Itabuna na parte e forma que indica; extingue a Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS ALTERAÇÕES\nArt. 1º - A Secretaria Municipal de Assuntos Governamentais e Comunicação Social, criada pela Lei Municipal nº 2.114, de 1º de janeiro de 2009 - Estrutura Administrativa do Município de Itabuna, fica, com base no que dispõe esta Lei desmembrada, passando, doravante, a vigorar como Secretaria Municipal de Governo e Secretaria Municipal de Comunicação.\nParágrafo único - Em decorrência da alteração de que trata esta Lei, incidindo sobre a denominação dada à Secretaria Municipal de Assuntos Governamentais e Comunicação Social, deverá ser alterada ao longo do texto da Lei nº 2.114/2009, a expressão Secretaria Municipal de Assuntos Governamentais e Comunicação Social para Secretaria Municipal de Governo e Secretaria Municipal de Comunicação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Estrutura Administrativa das Secretarias constantes dos ANEXOS I e II que integram esta Lei, e as atribuições e competências dos cargos criados por esta, respeitando-se no que concerne a remuneração, quantidade e salários, serão regulados mediante Decreto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A Secretaria Municipal de Governo por efeito do disposto nesta Lei terá a seguinte estrutura orgânica:\nI - Gabinete da Secretaria\na) Secretário Municipal de Governo.\nII - Chefia de Gabinete\na) Chefe de Gabinete Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\nIII - Assessorias\na) Assessoria de Assuntos Estratégicos 1 - Assessor\nb) Assessoria de Captação de Novos Projetos 1 - Assessor\nc) Assessoria Especial de Ações Governamentais 1 - Assessor 2 - Assessor Adjunto\nIV - Departamento de Assuntos Administrativos e Legislativos\na) Diretoria do Departamento 1 - Diretor;\nb) Setor de Apoio Administrativo 1 - Chefe do Setor de Apoio Administrativo;\n2 - Auxiliar de Assuntos Administrativos.\nV - Administração Regional\na) Coordenador Administrativo de Ferradas;\nb) Administrador Regional de Itamaracá;\nc) Administrador Regional de Mutuns.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A Secretaria Municipal de Comunicação por efeito do disposto nesta Lei terá a seguinte estrutura orgânica:\nI - Gabinete da Secretaria\nb) Secretário Municipal de Comunicação.\nII - Chefia de Gabinete\nc) Chefe de Gabinete\nIII - Departamento de Jornalismo\na) Diretor do Departamento de Jornalismo\nb) Assessor de Jornalismo\nc) Assistente de Jornalismo\nd) Assistente Adjunto de Jornalismo\nIV - Departamento de Marketing Institucional\na) Diretor do Departamento de Marketing Institucional Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nV - Assessoria de Transparência Municipal\na) Assessor de Transparência Municipal\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - São cargos isolados de provimento em comissão da Estrutura Administrativa das Secretarias Municipais de Governo e de Comunicação, com suas denominações, símbolos, números de vagas e níveis de vencimentos, os constantes dos ANEXOS I e II, que integram esta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA EXTINÇÃO\nArt. 6º - Fica extinta a Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI, entidade autárquica integrante da Administração Descentralizada deste Município, criada pela Lei Municipal nº 1.806, de 03 de março de 2000.\nParágrafo único - Por força da extinção da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI, nos termos de que trata o \"caput\" deste artigo, fica o Poder Executivo Municipal devidamente autorizado a dispor mediante a expedição de decreto sobre as questões atinentes aos servidores e empregados integrantes do Quadro de Pessoal da Autarquia ora extinta por esta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Em decorrência da extinção da Agência de Regulação, Controle e Fiscalização dos Serviços Públicos do Município de Itabuna - ARSEPI de que trata esta Lei, as atribuições e serviços conferidos à referida Autarquia Municipal, passarão a ser cumpridos e executados por órgãos e setores da Administração Municipal Centralizada e Descentralizada, no que for pertinente à sua área de atuação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Fica o Poder Executivo Municipal autorizado a utilizar-se das dotações orçamentárias previstas no Orçamento Municipal de 2014 - Lei nº 2.265, de 26 de dezembro de 2013, para atender despesas com a Secretaria Municipal de Comunicação criada por esta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Fica o Chefe do Executivo Municipal autorizado a abrir dotações orçamentárias para contemplar ações, programas, projetos e atividades da Secretaria Municipal de Governo e da Secretaria Municipal de Comunicação, inserindo-se as alterações nas Leis Municipais nºs: 2.238 de 09.08.2013 - Diretrizes Orçamentárias/2014; 2.862 de 23.12.2013 - Plano Plurianual - Exercício 2014-2017 e 2.265 de 26.12.2013 - Lei Orçamentária Anual/2014.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPITULO III DAS DISPOSIÇÕES FINAIS Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt. 10 - Esta Lei entra em vigor na data de sua publicação\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - Ficam revogadas as disposições em contrário, especialmente, a Lei Municipal nº 1.806, de 03 de março de 2000 e o Decreto Municipal nº 8.840, de 16 de dezembro de 2009, e em sua redação original os dispositivos da Lei Municipal nº 2.114, de 1º de janeiro de 2009, alterados por esta Lei.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 28 de fevereiro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.267, de 28 de fevereiro de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

@@ -1,0 +1,2042 @@
+{
+ "country": {
+  "code": "BR-BA-ITABUNA",
+  "name": "Itabuna",
+  "slug": "brazil-itabuna-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Itabuna (SAPL)",
+   "email": "sapl@itabuna.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Itabuna, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Itabuna, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.itabuna.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "24 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2014-02266": {
+   "label": "Lei nº 2.266, de 13 de janeiro de 2014",
+   "title": "Dispõe sobre a obrigatoriedade de exposição em Quadro Informativo, de nomes dos profissionais de saúde, especialidades, carga-horária, número de atendimentos, nos locais que especifica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-01-13",
+   "published": "2014-03-12",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/128",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02262": {
+   "label": "Lei nº 2.262, de 23 de dezembro de 2013",
+   "title": "Dispõe sobre o Plano Plurianual do Município de Itabuna - PPA, para o Quadriênio 2014-2017, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-12-23",
+   "published": "2014-01-16",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/41",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02261": {
+   "label": "Lei nº 2.261, de 23 de dezembro de 2013",
+   "title": "Dispõe sobre a criação do \"BAIRRO MANOEL LEÃO\" neste Município, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-12-23",
+   "published": "2013-12-27",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/40",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02258": {
+   "label": "Lei nº 2.258, de 27 de novembro de 2013",
+   "title": "Dispõe sobre a Avaliação Periódica dos Prédios Escolares da Rede Municipal de Ensino da Cidade de Itabuna e dá outras providências",
+   "kind": "law",
+   "enacted": "2013-11-27",
+   "published": "2013-12-13",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/37",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02255": {
+   "label": "Lei nº 2.255, de 20 de novembro de 2013",
+   "title": "Altera a Lei Municipal nº 1.774, de 25 de setembro de 1998, na forma que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-11-20",
+   "published": "2013-11-22",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/34",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02254": {
+   "label": "Lei nº 2.254, de 20 de novembro de 2013",
+   "title": "Institui o Programa Municipal de Incentivo ao Desenvolvimento Econômico-Industrial do Município de Itabuna, visando estimular a geração do Emprego e Renda, suprir aos setores deficientes da cadeia produtiva e de serviços no âmbito Municipal e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-11-20",
+   "published": "2013-11-22",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/33",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02252": {
+   "label": "Lei nº 2.252, de 13 de novembro de 2013",
+   "title": "Altera denominação de logradouros públicos e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-11-13",
+   "published": "2013-11-14",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/10",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02251": {
+   "label": "Lei nº 2.251, de 13 de novembro de 2013",
+   "title": "Dispõe sobre a revisão, aumento salarial e concessão de garantias trabalhistas aos Conselheiros Tutelares do Município de Itabuna e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-11-13",
+   "published": "2013-11-22",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/32",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02249": {
+   "label": "Lei nº 2.249, de 14 de outubro de 2013",
+   "title": "Cria \"PROGRAMA ALONGAMENTO E AERÓBICA PARA TODOS\" no âmbito do Município de Itabuna, na forma que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-10-14",
+   "published": "2013-10-18",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/30",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02248": {
+   "label": "Lei nº 2.248, de 14 de outubro de 2013",
+   "title": "Cria diretamente vinculada à Secretaria Municipal de Administração a GUARDA CIVIL MUNICIPAL DE ITABUNA - GCMI; Altera a Lei Municipal nº 2.114, de 1º de janeiro de 2009, na parte que indica e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-10-14",
+   "published": "2013-10-31",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/29",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02247": {
+   "label": "Lei nº 2.247, de 4 de outubro de 2013",
+   "title": "Autoriza o Executivo Municipal a instituir o Programa \"FAIXA DA VIDA\", e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-10-04",
+   "published": "2013-11-01",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/28",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02245": {
+   "label": "Lei nº 2.245, de 4 de outubro de 2013",
+   "title": "Cria o \"Programa Gostar de Ler\" no Município de Itabuna e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-10-04",
+   "published": "2013-10-14",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/26",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02244": {
+   "label": "Lei nº 2.244, de 4 de outubro de 2013",
+   "title": "Proíbe o uso de aparelhos com amplificação de som no interior dos veículos do Sistema de Transporte Coletivo, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-10-04",
+   "published": "2013-10-14",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/25",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02243": {
+   "label": "Lei nº 2.243, de 4 de outubro de 2013",
+   "title": "Dispõe sobre colocação de banheiros químicos adaptados aos deficientes nos eventos realizados no Município de Itabuna, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-10-04",
+   "published": "2013-10-14",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/24",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02242": {
+   "label": "Lei nº 2.242, de 30 de setembro de 2013",
+   "title": "Dispõe sobre a denominação de logradouro público municipal e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-09-30",
+   "published": "2013-10-02",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/8",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02241": {
+   "label": "Lei nº 2.241, de 30 de setembro de 2013",
+   "title": "Dispõe sobre a criação do \"BAIRRO JARDIM SÃO JOÃO\" neste Município, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-09-30",
+   "published": "2013-10-02",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/7",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02240": {
+   "label": "Lei nº 2.240, de 19 de setembro de 2013",
+   "title": "Cria a COORDENADORIA DE DEFESA CIVIL do Município de Itabuna e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-09-19",
+   "published": "2013-09-26",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/23",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02235": {
+   "label": "Lei nº 2.235, de 29 de julho de 2013",
+   "title": "Dispõe sobre a revisão e aumento dos valores financeiros relativos aos vencimentos dos professores da rede municipal de ensino, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-07-29",
+   "published": "2013-08-05",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/20",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02234": {
+   "label": "Lei nº 2.234, de 29 de julho de 2013",
+   "title": "Dispõe sobre denominação de logradouro público municipal, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-07-29",
+   "published": "2013-08-05",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/19",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02233": {
+   "label": "Lei nº 2.233, de 18 de junho de 2013",
+   "title": "A Lei Municipal nº 1.749, de 28 de agosto de 1997 - Conselho Municipal de Saúde de Itabuna, passa a vigorar, em toda sua extensão, com os termos desta Lei e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-06-18",
+   "published": "2013-08-23",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/45",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02231": {
+   "label": "Lei nº 2.231, de 14 de maio de 2013",
+   "title": "Dispõe sobre denominação da Unidade Administrativa onde funciona a Assessoria de Comunicação Social do Poder Legislativo deste Município, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-05-14",
+   "published": "2013-05-17",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/17",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02230": {
+   "label": "Lei nº 2.230, de 14 de maio de 2013",
+   "title": "Dispõe sobre divulgação de precatórios devidos pelo município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-05-14",
+   "published": "2013-05-17",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/16",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02229": {
+   "label": "Lei nº 2.229, de 14 de maio de 2013",
+   "title": "Autoriza o Poder Executivo Municipal firmar acordo de Parcelamento/Reparcelamento de dívida para com o Fundo de Garantia por tempo de Serviço - FGTS e, dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-05-14",
+   "published": "2013-05-17",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/15",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02226": {
+   "label": "Lei nº 2.226, de 19 de abril de 2013",
+   "title": "Reconhece de Utilidade Pública a entidade que indica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-04-19",
+   "published": "2013-04-26",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/14",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2014-02266",
+   "short": "Lei 2266/2014",
+   "title": "Lei nº 2.266, de 13 de janeiro de 2014",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/128",
+   "first_law": "lei-2014-02266",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-03-12",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2014/128/lei_n_2.266_-_2014.pdf",
+     "sha256": "42c5e85fe451261ea3c95e015cf200d2b47f4a9c808c8bc5ccfc9b8f46d3781b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.266, de 13 de janeiro de 2014 EMENTA: Dispõe sobre a obrigatoriedade de exposição em Quadro Informativo, de nomes dos profissionais de saúde, especialidade, carga-horária, número de atendimentos, nos locais que especifica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - É obrigatório no Pronto-Socorro (pronto atendimento) dos hospitais, emergências, clínicas de especialidades e postos de saúde (Unidades Básicas de Saúde), no município de Itabuna, a divulgação, via mural (placa), em local visível, na sala de espera, dos nomes dos profissionais que atendem a comunidade diariamente.\n§ 1º - Ficam definidos como profissionais, conforme referidos no \"caput\" deste artigo: médicos (diversas especialidades), dentistas, fisioterapeutas, enfermeiros, nutricionistas, psicólogos e educadores físicos.\n§ 2º - Na divulgação dos nomes de profissionais de saúde, também serão indicados o local de trabalho, dia e a especialidade (no caso de médicos), carga-horária de trabalho (médico da família).\n§ 3º - No que se refere aos profissionais de saúde (médico, dentista, fisioterapeuta, nutricionista e psicólogo), que não trabalham no programa institucional \"Saúde da Família\", serão informados a quantidade de atendimentos que serão realizados, bem como horário de chegada para o exercício profissional diário, e o horário de distribuição de senha para atendimento.\n§ 4º - Em se tratando de profissional de Educação Física, deverá ser apresentado o horário em que o mesmo estará prescrevendo exercícios físicos, e sua quantidade de atendimentos ou ministração de atividades físicas para segmentos específicos (gestantes, diabéticos, hipertensos e idosos), com seus respectivos horários.\n§ 5º - Quando do afastamento dos profissionais de saúde mencionados no § 1º deste artigo, para o intervalo de café, almoço ou jantar, deverá constar nos locais referidos no art. 1º desta Lei para conhecimento, o horário dos respectivos intervalos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Deverão constar no local (mural-placa), números de telefone da Ouvidoria dos seguintes órgãos: Prefeitura Municipal de Itabuna, Secretaria Municipal de Saúde, Secretaria Municipal de Indústria, Comércio e Turismo e da Coordenadoria de Proteção e Defesa do Consumidor - PROCON, e respectivos emails.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: LNYCQGPFWIWCPA7NQSCXKQ Leis\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - No caso da ausência de um dos profissionais de saúde para atendimento, o responsável pela administração do local (art. 1º), ou seu substituto imediato, informará sobre a ausência do profissional, por meio escrito ou digitalizado, via mural-placa.\nParágrafo único - Na hipótese de licença médica do profissional, deverá ser divulgado por escrito ou digitalizado, apresentando o período do afastamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A fiscalização dos estabelecimentos previstos nesta Lei, ficará a cargo da Secretaria Municipal de Indústria, Comércio e Turismo, sujeitando o infrator pelo seu descumprimento, a multa diária de 100 (cem) UFMs por informação não apresentada ao público.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entrará em vigor na data de sua publicação, que deverá se processar nos termos do art. 107, da Lei Orgânica do Município de Itabuna - LOMI, e por meio eletrônico, através do site da Prefeitura Municipal de Itabuna, sendo que os locais previstos no art. 1º desta Lei terão 45 (quarenta e cinco) dias para se adequarem às normas estabelecidas nesta lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 13 de janeiro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.266, de 13 de janeiro de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02262",
+   "short": "Lei 2262/2013",
+   "title": "Lei nº 2.262, de 23 de dezembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/41",
+   "first_law": "lei-2013-02262",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-01-16",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/41/lei_n_2.262_-_2013.pdf",
+     "sha256": "b0a9ddac7962b101e6fa788a984da079df7d8c037e560463e282b336cbd591a7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.262, de 23 de dezembro de 2013 EMENTA: Dispõe sobre o Plano Plurianual do Município de Itabuna - PPA, para o Quadriênio 2014-2017, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído o Plano Plurianual do Município de Itabuna - PPA, para o Quadriênio 2014/2017, estabelecendo, em observância às disposições contidas na Lei Orgânica do Município de Itabuna - LOMI, as diretrizes, objetivos e metas da Administração Pública Municipal para as despesas de capital e outras delas decorrentes, bem como para as relativas aos programas de duração continuada, na forma em que dispõem os anexos integrantes desta Lei, conforme abaixo referidos:\nI - Estrutura do PPA do Município de Itabuna;\nII - Projeção das Receitas - 2014/2017;\nIII- Estratégias e Macro-objetivos;\nIV - Programas por Macro-objetivos;\nV - Órgãos Responsáveis por Programas;\nVI- Detalhamento dos Programas;\nVII- Detalhamento das Ações.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As Leis Orçamentárias Anuais ajustarão para os exercícios correspondentes ao período de que trata o art. 1º desta Lei, as metas da Administração Municipal, compatibilizadas, segundo os parâmetros que vierem a ser estabelecidos nas respectivas Leis de Diretrizes Orçamentárias, inclusive aquelas constantes da LDO de 2014, obedecidas as disponibilidades previstas dos recursos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os valores financeiros, metas físicas e períodos de execução para as ações orçamentárias são estimativos, não se constituindo em limites rígidos à programação das despesas expressas nas leis orçamentárias e em seus créditos adicionais.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: DNEH/3MP1/3KZBRC4L7ZRA Leis\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O Plano Plurianual instituído por esta Lei, poderá sofrer revisões, submetidas à apreciação da Câmara Municipal, visando ajustá-lo ao contexto macroeconômico, ou às necessidades sociais e/ou econômicas do Município.\n§ 1º - A criação ou exclusão de programas do PPA poderão ser aprovadas mediante lei específica de alteração do Plano Plurianual.\n§ 2º - As inclusões, alterações ou exclusões de atributos dos programas poderão ser aprovados por intermédio de lei, inclusive das leis de diretrizes orçamentárias, orçamentárias anuais e dos créditos adicionais.\n§ 3º - A inclusão, exclusão ou alteração de ações ou de seus atributos no Plano Plurianual poderá ocorrer por intermédio das leis de diretrizes orçamentárias, orçamentária anual ou de seus créditos adicionais, ajustando-se ao respectivo programa, as modificações conseqüentes.\n§ 4º - Fica o Poder Executivo Municipal autorizado, desde que as modificações contribuam para a realização do Programa a:\nI - alterar os indicadores dos programas e seus respectivos índices;\nII - alterar, incluir ou excluir produtos e respectivas metas das ações do Plano Plurianual;\nIII - transpor, remanejar ou transferir Programas e/ou Ações entre os diversos órgãos, entidades e fundos da Administração Pública Municipal e\nIV - adequar às metas físicas das ações orçamentárias às alterações aprovadas nos termos dos §§ 2º e 3º deste artigo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 23 de dezembro de 2013\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.262, de 23 de dezembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02261",
+   "short": "Lei 2261/2013",
+   "title": "Lei nº 2.261, de 23 de dezembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/40",
+   "first_law": "lei-2013-02261",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-12-27",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/40/lei_n_2.261_-_2015.pdf",
+     "sha256": "60bb93ee8eaf5d2250386b0e5783dd92029c0d14a3533717975124386a08c8f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.261, de 23 de dezembro de 2013 EMENTA: Dispõe sobre a criação do \"BAIRRO MANOEL LEÃO\" neste Município, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - Fica criado e denominado de BAIRRO MANOEL LEÃO, o logradouro público conhecido como Loteamento Emanoel Leão, situado nesta Cidade de Itabuna, Estado da Bahia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Bairro Manoel Leão criado por esta Lei, possui as seguintes delimitações específicas:\nI - ao Norte, com o Bairro Lomanto e Zona Rural;\nII - ao Sul, com o Bairro Odilon;\nIII - ao Leste, com a BR 101; e\nIV - ao Oeste, com a Zona Rural.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Poder Executivo Municipal após a publicação desta Lei, através do setor competente colocará placas indicativas com a inscrição Bairro Manoel Leão, nas vias de acesso ao mencionado Bairro.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Caberá ao Poder Executivo Municipal informar, através do Departamento de Cadastro Imobiliário, à Coelba, Emasa, Correios e Telefonia, a respeito da criação do Bairro de que trata esta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Ficam revogadas as disposições em contrário GABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 23 de dezembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.261, de 23 de dezembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02258",
+   "short": "Lei 2258/2013",
+   "title": "Lei nº 2.258, de 27 de novembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/37",
+   "first_law": "lei-2013-02258",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-12-13",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/37/lei_n_2.258_-_2013.pdf",
+     "sha256": "2a36d46c41538c1de954360a6ea30be48a23aab81e82feaa93b02f7387eaa2d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 2.258, de 27 de novembro de 2013 EMENTA: Dispõe sobre a Avaliação Periódica dos Prédios Escolares da Rede Municipal de Ensino da Cidade de Itabuna e dá outras providências O PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Os prédios escolares da rede municipal de ensino deverão ser avaliados anualmente por Comissão Multidisciplinar de Infraestrutura Escolar, a ser constituída pelo Poder Público Municipal.\n§ 1º - A Comissão Multidisciplinar de Infraestrutura Escolar referida no \"caput\" deste artigo deverá ser composta de engenheiros, arquitetos, profissionais de educação, Técnico em Segurança do Trabalho e administradores, com o objetivo de avaliar e elaborar diretrizes de padrões de infraestrutura para uma educação de qualidade.\n§ 2º - Os profissionais que farão parte da Comissão Multidisciplinar de Infraestrutura Escolar definidas no \"caput\" artigo serão escolhidos entre os funcionários de carreira do Município.\n§ 3º - A coordenação geral da Comissão Multidisciplinar de Infraestrutura Escola - CMIE, deverá ficar sob a responsabilidade dos Serviços Especializados em Engenharia de Segurança, e em Medicina do Trabalho - SESMT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As atribuições da Comissão Multidisciplinar de Infraestrutura Escolar compreendem:\nI - avaliar as condições físicas e ambientais das unidades escolares da rede municipal de ensino;\nII - elaborar relatório detalhado da situação estrutural de cada unidade educacional e suas condições de funcionamento;\nIII - elaborar as diretrizes das reformas a serem executadas, considerando de forma integrada, a realidade local de cada unidade: características de espaço físico, modalidade de ensino, metodologias educacionais e condições estruturais e ambientais para o desenvolvimento e aprendizagem dos educandos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- O Poder Público Municipal encaminhará para a Comissão de Educação da Câmara Municipal de Itabuna e para o Conselho Municipal de Educação os relatórios da situação das unidades escolares, assim como as diretrizes das reformas a serem executadas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O projeto final de reforma de cada unidade educacional, elaborado pela comissão referida nos arts. 1º e 2º desta lei, será submetido à aprovação do Conselho de Escola da respectiva unidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta lei será regulamentada pelo Executivo Municipal no prazo de 90 (noventa) dias, da data de sua promulgação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º- As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 27 de novembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.258, de 27 de novembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02255",
+   "short": "Lei 2255/2013",
+   "title": "Lei nº 2.255, de 20 de novembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/34",
+   "first_law": "lei-2013-02255",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-11-22",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/34/lei_n_2.255_-_2013.pdf",
+     "sha256": "aa4992a39416cb4377b653aa8cbbaed626346a611c1714c7bc1b07df6fedf789",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.255, de 20 de novembro de 2013 EMENTA: Altera a Lei Municipal nº 1.774, de 25 de setembro de 1998, na forma que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O art. 2º da Lei Municipal nº 1.774, de 25 de setembro de 1998, passa a vigorar com a seguinte redação:\n\"Art. 2º - Fica o Chefe do Executivo autorizado a doar áreas de terra do Patrimônio Público Municipal para fins de instalação de Indústrias, Empresas de Distribuição, Logísticas e Call Centers, ou, para legalizar a transferência do domínio de áreas públicas onde já se encontrem instaladas a partir de janeiro de 1997 .\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Parágrafo único do art. 2º da Lei Municipal nº 1.774, de 25 de setembro de 1998, passa a vigorar com a seguinte redação:\n\"Parágrafo único - As áreas de terra objeto de doação de que trata o \"caput\" deste artigo, reincorporarão ao Patrimônio Público Municipal se, no prazo de 02 (dois) anos, contados da data da Escritura Pública de Doação, Indústrias, Empresas de Distribuição, Logísticas e Call Centers, não estiverem instaladas na respectiva área.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 20 de novembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.255, de 20 de novembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02254",
+   "short": "Lei 2254/2013",
+   "title": "Lei nº 2.254, de 20 de novembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/33",
+   "first_law": "lei-2013-02254",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-11-22",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/33/lei_n_2.254_-_2013.pdf",
+     "sha256": "a07a2adae460faa6f70eacad24de95a2185da671efa501d7dba03dd1f6c5cc52",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.254, de 20 de novembro de 2013 EMENTA:\nInstitui o Programa Municipal de Incentivo ao Desenvolvimento Econômico-Industrial do Município de Itabuna, visando estimular a geração do Emprego e Renda, suprir aos setores deficientes da cadeia produtiva e de serviços no âmbito Municipal e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica instituído o Programa Municipal de Incentivo ao Desenvolvimento Econômico-Industrial do Município de Itabuna visando estimular a geração do Emprego e Renda, suprir aos setores deficientes da cadeia produtiva e de serviços no âmbito do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Programa de incentivo que trata esta lei, se constitui na concessão de benefício fiscal, na forma de isenção, no percentual de até 100% (cem por cento) do Imposto Sobre Serviços de Qualquer Natureza - ISSQN, limitados ao prazo máximo de 10 (dez) anos, a serem concedidos às NOVAS INDÚSTRIAS, EMPRESAS DE LOGÍSTICA E DE CALL CENTER'S, que venham a se instalar, ou que já se encontram instaladas, e ainda ampliar suas instalações e atividades neste Município, tudo, desde que, seus investimentos sejam comprovadamente relevantes para a geração de divisas, ampliação da repartição de receitas tributárias entre os entes federados, geração de emprego e renda, e acima de tudo, assegurem qualidade de vida à população, através da proteção e conservação ambiental.\n§ 1º - A isenção concedida nos termos do disposto no \"caput\" deste artigo é extensiva às prestadoras de serviços, relacionadas à construção ou ampliação das INDÚSTRIAS, EMPRESAS DE LOGÍSTICA E DE CALL CENTER'S, durante o período da construção.\n§ 2º - O incentivo fiscal que trata esta Lei será concedido em escala gradativa de 10% (dez por cento) a 100% (cem por cento), às Empresas que venham a se instalar no Município, dependendo do porte da Empresa e do número de empregos a serem gerados constantes da Carta de Intenção.\n3º - As Empresas já instaladas atualmente só receberão o benefício fiscal se ampliarem suas instalações e aumentarem o número de vagas de emprego comprovadamente, através dos meios legais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O procedimento para concessão do benefício de que trata esta Lei, obedecerá aos requisitos e etapas abaixo indicados:\nI - solicitação formal do benefício, com apresentação de Carta de Intenção, justificativa e declaração de que cumprirá todos os requisitos exigidos nesta Lei e na sua regulamentação, dirigida à Secretaria Municipal de Indústria, Comércio e Turismo;\nII - apresentação de Contrato Social ou registro equivalente;\nIII - apresentação de título dominial no Município, quando for o caso, termo de compromisso da instalação do empreendimento no Município que, em caso de não cumprimento, enseja o ressarcimento ao Município dos benefícios concedidos ou, eventuais, investimentos realizados;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nIV - cronograma de execução do empreendimento com a previsão de seu início, que não poderá ser superior a 120 (cento e vinte) dias, contados da data da solicitação formal, podendo ser prorrogado por igual período mediante justificativa;\nV - pareceres prévios das Secretarias Municipais de: Indústria, Comércio e Turismo, Fazenda, Desenvolvimento Urbano e Agricultura e Meio Ambiente;\nVI - apresentação das seguintes certidões: negativa de Protestos, de distribuição de processos judiciais cíveis, trabalhistas e criminais referente a empresa e seus diretores e responsáveis, certidões negativas de débitos tributários municipal, estadual, federal e negativas do INSS e FGTS;\nVII - declaração da empresa requerente de que dará preferência para a aquisição de matérias primas no Município, em igualdade de condições e preços de fornecedores de fora do território municipal;\nVIII - apresentação do projeto do empreendimento e dos projetos paisagísticos de arborização e ajardinamento; e\nIX - outros documentos determinados pelo Município, conforme regulamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O pedido de concessão do benefício que trata esta Lei, será indeferido se o projeto for considerado inadequado no que se refere à salubridade, segurança, geração de emprego, geração de divisas, estética, local impróprio, agressão ambiental, e outras situações que forem consideradas nocivas ou prejudiciais à sociedade; quando não apresentar relevância para a economia do Município ou quando vier a prejudicar o equilíbrio das contas públicas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O benefício tributário referido nesta Lei, somente, poderá ser concedido após o cumprimento dos requisitos citados nos incisos I a IX do art. 3º desta Lei e, principalmente, após a manifestação da Secretaria da Fazenda no que tange ao equilíbrio das contas públicas e deferimento do Prefeito Municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O benefício previsto nesta Lei perderá sua eficácia automaticamente e será objeto de cobrança das respectivas despesas e/ou tributo que eventualmente não tenham sido pagos, via lançamento de ofício, em valores atualizados acrescidos das penalidades legais, quando:\nI - decorrido o prazo de 120 (cento e vinte) dias após a realização de terraplanagem, não forem iniciadas as obras;\nII - for alterada a destinação do projeto ou sua originalidade, sem anuência do Município;\nIII - não forem cumpridos os objetivos propostos;\nIV - no curso da benesse, reduzir a oferta de empregos\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - A cessação da isenção fiscal, objeto desta lei, dar-se-á através de processos administrativos próprios, nos quais será garantido o contraditório e ampla defesa.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Os incentivos tributários previstos nesta Lei serão concedidos nos prazos estipulados, e após lançados na previsão orçamentária da Administração Municipal.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Após a concessão do benefício fiscal previsto nesta Lei o Executivo Municipal, através do setor competente realizará reavaliação da concessão anualmente para verificar o atendimento aos requisitos propostos no ato da concessão do benefício fiscal por parte das Empresas beneficiadas.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Após a concessão do benefício fiscal de ISSQN previsto nesta Lei o Executivo Municipal deverá enviar a Câmara Municipal de Itabuna, relatório consubstanciado informando o nome da Empresa beneficiada e todos os requisitos relativos à concessão.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - O Poder Executivo deverá expedir as normas indispensáveis à aplicação desta Lei, no prazo de até 60 (sessenta dias), contados da data de sua publicação.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 20 de novembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.254, de 20 de novembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02252",
+   "short": "Lei 2252/2013",
+   "title": "Lei nº 2.252, de 13 de novembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/10",
+   "first_law": "lei-2013-02252",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-11-14",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/10/lei_n__2.252_-_2013.pdf",
+     "sha256": "09ef28563f58769c51795a78ace6ed276a8caf7d6240e39dffb2cfcf2b87ad8e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.252, de 13 de novembro de 2013 EMENTA:\nAltera denominação de logradouros públicos e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - As vias públicas identificadas como Ruas \"A\", \"B\", \"C\" e \"E\", situadas no Loteamento Largo dos Eucalyptos, Bairro da Conceição, nesta Cidade, passam por força desta Lei a denominar-se:\nI - Rua \"A\": Professora Maria Monte;\nII - Rua \"B\": Professora Juliana Larchet;\nIII - Rua \"C\": Professor Vieira Lima;\nIV - Rua \"E\": Joaquim da Silva Pereira.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Chefe do Poder Executivo Municipal determinará ao setor competente a afixação de placas nominativas nas vias públicas denominadas nos termos do art. 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Presidente da Câmara de Vereadores adotará medidas objetivando dar conhecimento do disposto nesta Lei às agências de correio, agências bancárias, concessionárias e permissionárias de serviços públicos, federais, estaduais e municipais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Esta Lei entrará em vigor na data de sua publicação, que deverá se processar nos termos do art. 107 da Lei Orgânica de Itabuna, e por meio eletrônico através do site da Prefeitura de Itabuna.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 13 de novembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.252, de 13 de novembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02251",
+   "short": "Lei 2251/2013",
+   "title": "Lei nº 2.251, de 13 de novembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/32",
+   "first_law": "lei-2013-02251",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-11-22",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/32/lei_n_2.251_-_2013.pdf",
+     "sha256": "f9050979ef7add1a9c8205112fd0413d09ab10ae7101654423b4b1e0cdd171e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 2.251, de 13 de novembro de 2013 EMENTA: Dispõe sobre a revisão, aumento salarial e concessão de garantias trabalhistas aos Conselheiros Tutelares do Município de Itabuna e, dá outras providências.\nO PREFEITO DO MUNICÍPIO DE ITABUNA faz saber que a Câmara Municipal de Itabuna aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Em cumprimento ao estabelecido no art. 37, inciso X, da Constituição Federal/88, no art.\n40, da Lei Municipal nº 2.219, de 04 de setembro de 2012, fica o Chefe do Executivo Municipal autorizado a promover revisão dos valores financeiros relativos aos salários dos Conselheiros Tutelares do Município de Itabuna, num percentual de 5,8386%, com base no IPCA correspondente a inflação acumulada, apurada no exercício de 2012.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica concedido um reajuste no percentual de 4,1614%, incidente sobre os valores dos salários, dos Conselheiros Tutelares, pagos em agosto de 2013.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O mandato dos Conselheiros Tutelares será de 04 (quatro) anos, sendo possível uma recondução pelo mesmo período, mediante um novo processo de escolha.\n§ 1º - O processo de escolha dos membros do Conselho Tutelar do Município de Itabuna ocorrerá no primeiro domingo do mês de outubro do ano subsequente ao da eleição presidencial.\n§ 2º - Os Conselheiros Tutelares em exercício no Município de Itabuna, terão seus mandatos prorrogados em 15 (quinze) meses, com término em 09 de janeiro de 2016, para alinhamento às eleições nacionais.\n§ 3º - A posse dos Conselheiros Tutelares ocorrerá no dia 10 de janeiro do ano subsequente ao processo de escolha.\n§ 4º - O exercício do mandato de Conselheiro Tutelar exige dedicação exclusiva, não havendo possibilidade de acumulação, remunerada ou não, com qualquer outro cargo ou função pública nos termos exigidos pelo Conselho Nacional dos Direitos da Criança e do Adolescente.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\n§ 5º - Durante o exercício dos seus mandatos os Conselheiros Tutelares serão incluídos na folha de pagamento na condição de agentes políticos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O Conselho Tutelar funcionará na sua sede nos dias úteis, no horário das 08:00 às 12:00 h. e das 13:00 às 17:00 h., e nos demais dias e horários, em regime de plantão ou sobreaviso, para os casos emergenciais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A jornada de trabalho do Conselheiro Tutelar é de 40 (quarenta) horas semanais, e o labor além desta jornada assegura aos Conselheiros Tutelares o regular direito a percepção de horas extras.\n§ 1º - O Regimento Interno do Conselho Tutelar definirá a forma de atendimento, no que se refere ao horário normal de trabalho, bem como o horário de plantão ou sobreaviso, explicitando os procedimentos a serem adotados.\n§ 2º - O exercício da função de Conselheiro Tutelar exige, além da carga horária semanal de trabalho, seja no expediente diário, ou seja no plantão ou sobreaviso, sua participação, a critério da maioria dos membros do Conselho Tutelar, de reuniões de trabalho fora da sede do Conselho, e sua eventual presença em atos públicos.\n§ 3º - Fica garantido aos Conselheiros Tutelares a eventual percepção de adicionais por labor extraordinário e em horário noturno.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Aos Conselheiros Tutelares ficam assegurados os seguintes direitos:\nI - cobertura previdenciária;\nII - gozo de férias anuais remuneradas, acrescidas de 1/3 (um terço) do valor da remuneração mensal;\nIII - licença maternidade;\nIV - licença paternidade;\nV - gratificação natalina.\nParágrafo único - Os Conselheiros Tutelares terão direito a diárias ou ajuda de custo para assegurar a indenização de suas despesas pessoais quando fora do seu município, participar de eventos de formação, seminários, conferências, encontros e outras atividades semelhantes, e quando nas situações de representação do Conselho.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - A aplicação do disposto nesta Lei, com a concessão do reajuste, no percentual definido em seu art. 1º, caput, observará o disposto no art. 169, da Constituição Federal/88 e as normas, diretrizes e restrições pertinentes à Lei Complementar n° 101, de 04 de maio de 2000 - Lei de Responsabilidade Fiscal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - As despesas resultantes desta Lei ocorrerão por conta da Dotação Orçamentária:\nVencimentos e Vantagens Fixas, consignada na Lei Orçamentária Municipal em vigor.\nParágrafo único - Constará da Lei Orçamentária Anual Municipal previsão de recursos necessários ao funcionamento do Conselho Tutelar, bem como à remuneração e formação continuada dos conselheiros tutelares.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Ficam revogadas as disposições em contrário, em especial, a Lei Municipal nº 2.103, de 14 de novembro de 2008.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.251, de 13 de novembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02249",
+   "short": "Lei 2249/2013",
+   "title": "Lei nº 2.249, de 14 de outubro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/30",
+   "first_law": "lei-2013-02249",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-10-18",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/30/lei_n_2.249_-_2013.pdf",
+     "sha256": "4505223ac7ad450469776c28db293ad0db231f64b285e7b71c3cd0f11a70c603",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.249, 14 de outubro de 2013 EMENTA: Cria Programa no âmbito do Município de Itabuna, na forma que indica, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica criado no âmbito do Município de Itabuna, diretamente vinculado e desenvolvido pela Secretaria Municipal de Esporte e Recreação, o \"PROGRAMA ALONGAMENTO E AERÓBICA PARA TODOS\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O PROGRAMA ALONGAMENTO E AERÓBICA PARA TODOS de que trata o artigo anterior, contemplará atividades motoras, exercícios físico-esportivos e de movimento, consoante a nomenclatura específica e avaliação dos interessados em participar do referido programa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As atividades contempladas pelo PROGRAMA ALONGAMENTO E AERÓBICA PARA TODOS serão coordenadas e desenvolvidas por profissionais da área de Educação Física, servidores do quadro permanente do Município de Itabuna e/ou que vierem a ser contratados sob o regime Especial de Direito Administrativo, para atuar no programa.\nParágrafo único - As aulas de alongamento e aeróbica acontecerão 03 (três) vezes por semana, em dias alternados, nos turnos matutino e noturno.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A Secretaria Municipal de Esporte e Recreação, estabelecerá parcerias com os Conselhos Municipais da Juventude, do Idoso, de Saúde e de Educação, bem como Associações de Moradores de Bairros, Unidades Básicas de Saúde, Clínicas e Hospitais sediados neste Município, Academias, Empresas Privadas e com a comunidade local, para viabilizar a realização das atividades, e ainda, para aquisição e manutenção de equipamentos e despesas decorrentes da implantação deste Programa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entrará em vigor na data de sua publicação, devendo se processar nos termos do art. 107 da Lei Orgânica do Município de Itabuna, e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 14 de outubro de 2013.\nCLAUDEVANE MOREIRA LEITE Prefeito CLEIDE SOUSA DE OLIVEIRA Leis 18 de Outubro de 2013\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.249, de 14 de outubro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02248",
+   "short": "Lei 2248/2013",
+   "title": "Lei nº 2.248, de 14 de outubro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/29",
+   "first_law": "lei-2013-02248",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-10-31",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/29/lei_n_2.248_-_2013.pdf",
+     "sha256": "ae979fd3d963b419213a05692a6c3e9d6f63c4de9eeb5d9ce64b7d3d17ba9a0e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.248, 14 de outubro de 2013 EMENTA: Cria diretamente vinculada à Secretaria Municipal de Administração a GUARDA CIVIL MUNICIPAL DE ITABUNA - GCMI; Altera a Lei Municipal nº 2.114, de 1º de janeiro de 2009, na parte que indica e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DA GUARDA CIVIL MUNICIPAL DE ITABUNA- GCMI\n## SEÇÃO I DISPOSIÇÕES PRELIMINARES\nArt. 1º- Fica criada no âmbito territorial e administrativo do Município de Itabuna, Estado da Bahia, nos termos em que dispõe o § 8º do art. 144 da Constituição Federal promulgada em 1988, a GUARDA CIVIL MUNICIPAL DE ITABUNA - GCMI, diretamente vinculada a Secretaria Municipal de Administração como um de seus órgãos, tendo como função e atividades específicas o patrulhamento comunitário preventivo para proteção e preservação dos bens, serviços e instalações pertencentes e ou integrantes do Patrimônio Público deste Município, inclusive àqueles colocados è disposição e utilizados pelos órgãos e setores da Administração Pública Municipal, Centralizada, Descentralizada, Fundacional e pelo Poder Legislativo de Itabuna, bem como, sua atuação, em colaboração com as demais Forças de Seguranças Estadual, Federal e Órgãos da Justiça e Ministérios Públicos Federal e Estadual em eventos oficiais zelando pela proteção e segurança do Prefeito Municipal e dos Agentes Públicos Municipais em serviço.\nParágrafo único - Em nenhuma hipótese a GCMI será empregada em serviços de natureza pessoal ou particular.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A GCMI exercerá suas atividades especificas de forma ostensiva e preventiva, quando uniformizado, no âmbito de sua competência, em toda extensão territorial do Município de Itabuna, assegurando inclusive a ordem nas salas, plenários e repartições públicas no âmbito dos Poderes Executivo e Legislativo, para o pleno exercício das funções dos Poderes Municipais constituídos, zelando, em colaboração com as Forças de Seguranças Estadual e Federal, pela proteção e segurança dos munícipes.\nParágrafo único - A GCMI, exercerá também como atividades específicas, consoante a competência do art.\n225 da Constituição Federal de 1988, funções de policiamento de proteção ambiental, protegendo o meio ambiente, bem de uso comum do povo, patrimônio público municipal natural e patrimônio cultural, em interação com os agentes públicos ambientais das esferas governamentais estaduais e federais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para a realização de suas funções e atividades especificas a GCMI fica constituída como uma corporação uniformizada, armada, treinada e devidamente aparelhada para exercer suas funções e preencher os fins para os quais foi criada.\n§ 1º - A utilização de armamento pela GCMI, nos termos que dispõe o caput deste artigo será permitida apenas no desempenho das funções específicas atribuídas à Guarda, e quando seus agentes estiverem devidamente uniformizados.\n§ 2º - A GCMI utilizará no exercício de suas funções material bélico constituído de armas de emprego individual e de uso e porte permitido pela legislação pertinente, em nível federal, nos termos em que dispõe a Lei Federal nº 10.826 - Estatuto do Desarmamento.\n§ 3º - A aquisição de armas, equipamentos específicos e munição para a GCMI serão adquiridos com rigorosa observação da legislação federal pertinente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- O Executivo Municipal celebrará CONVÊNIOS e ou CONSÓRCIOS, com os Municípios circunvizinhos e demais Municípios do Estado da Bahia, no interesse da segurança pública, objetivando ação conjunta de suas Leis Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Guardas Civis Municipais para atuação nos respectivos Municípios conveniados ou consorciados, objetivando a realização das atividades especificas atinentes às GCMs, nos termos do disposto nesta Lei e nas Leis especificas dos conveniados e consorciados, atinentes às suas Guardas Civis Municipais.\n§ 1º - Para efeito da norma disposta no caput deste artigo fica vedado a celebração de convênios e ou consórcios para a cessão definitiva ou permuta de servidor da GCMI.\n§ 2º - Admitir-se-á a cessão temporária de servidor da GCMI para cumprimento do que dispõe o caput deste artigo.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A Guarda Civil Municipal de Itabuna integrará o Sistema Municipal de Segurança Pública, a ser instituído no Município de Itabuna.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Ficam aprovados, o Hino, Bandeira, Brasão, Patentes e Fardamento da Guarda Civil Municipal de Itabuna - GCMI, conforme modelos contidos no ANEXO II que integra esta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## SEÇÃO II DO REGIME DE TRABALHO DA GCMI\nArt. 7º - A GCMI será regida pela Consolidação das Leis do Trabalho - CLT, Decreto-Lei nº 5.452, de 1º de maio de 1943, e suas ulteriores alterações; por esta Lei, e pelo seu Regimento Interno, aplicando-se aos casos específicos, no que couber e não for conflitante, a legislação federal, estadual e municipal pertinentes.\nParágrafo único - O Regime Jurídico da GCMI só poderá ser alterado por lei especial e mediante prévio Acordo Coletivo de Trabalho, firmado entre o Executivo Municipal e o Sindicato da categoria, anuindo este com a alteração.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## SEÇÃO III DO QUADRO DE PESSOAL E DA FORMA DE PRESTAÇÃO DOS SERVIÇOS DA GCMI\n## SUBSEÇÃO I DO QUADRO DE PESSOAL\nArt. 8º - A GCMI terá QUADRO DE PESSOAL, referente a empregos, cargos, funções, número de vagas, vencimentos e piso salarial estabelecidos nesta Lei, e regulamentado em seu REGIMENTO INTERNO, expedido na forma do disposto neste diploma legal.\n§ 1º - O Quadro de Pessoal da GCMI de que trata o parágrafo anterior, está descriminado, com suas respectivas denominações, funções, número de vagas, níveis de vencimentos, e piso salarial, no ANEXO I que integra esta Lei.\n§ 2º - Fica fixado o efetivo da GCMI no limite máximo de 380 (trezentos e oitenta) Guardas Civis Municipais, limite este que poderá ser renovado a cada biênio, mediante a edição de Decreto, do Executivo Municipal deferindo requerimento do Secretário Municipal de Administração, caso se faça necessário.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## SUBSEÇÃO II DA PRESTAÇÃO DOS SERVIÇOS DA GCMI\nArt. 9º - O efetivo da GCMI exercerá suas funções especificas em órgãos e setores da Administração Pública Municipal, Centralizada, Descentralizada e Fundacional, e órgãos e setores do Poder Legislativo Municipal, na forma do disposto no artigo 1º desta Lei.\n§ 1º - O efetivo da GCMI que servirá, na forma do disposto no caput deste artigo, ao Poder Legislativo Municipal será de 3% (três por cento) do total de efetivos da corporação.\n§ 2º - A contrapartida devida pela Câmara Municipal de Itabuna, na cessão de efetivos da GCMI, será o fornecimento de \"tickets-refeições\", na forma e valor estabelecidos no Convênio a ser celebrado entre o Executivo Municipal e o Poder Legislativo, nos termos do estabelecido nesta Lei.\n§ 3º - As condições específicas para prestação dos serviços executados pela GCMI ao Poder Legislativo Municipal, dependerá de requisição ao Executivo, e serão estabelecidas mediante celebração de Convênio entre o Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Executivo Municipal e o Poder Legislativo, observando-se, rigorosamente no que se refere a cessão, o disposto no § 1º do art. 9º desta Lei.\n§ 4º - Observar-se-á no que couber e não for conflitante, no caso de cessão de componente da GCMI, para órgãos, setores e serviços específicos do Legislativo Municipal, nos termos do disposto nesta Lei, as normas estabelecidas no Decreto nº 8.579, de 17 de abril de 2009-Cessão de Servidor.\n"
+      },
+      "art-0010": {
+       "label": "Art.10",
+       "kind": "article",
+       "text": "## SUBSEÇÃO III DA JORNADA DE TRABALHO DO PESSOAL DA GCMI\nArt.10 - Os componentes da GCMI terão jornada de trabalho diferenciada, em Regime de Revezamento de:\n6/18, 12/36, 12/60, 24/72 horas diárias, ficando a jornada de trabalho assim constituída:\nI - 12/36, considerando 12 (doze) horas de trabalho por 36 (trinta e seis) de folga;\nII-12/60, considerando 12 (doze) horas de trabalho por 60 (sessenta) de folga;\nIII-24/72, considerando 24 (vinte e quatro) horas de trabalho por 72 (setenta e duas) de folga;\nIV- 6/18, escala especifica no Regime de Revezamento, referido no caput deste artigo a ser regulamentada no Regimento Interno da GCMI.\n§ 1º - Por decisão conjunta do Secretário Municipal de Administração e do Sindicato da categoria poderá ser estabelecida a Jornada de Trabalho de 06 (seis) horas diárias, já aplicada aos demais servidores municipais.\n§ 2º - O prazo para alteração da Jornada de Trabalho dos servidores efetivos da GCMI, será de 02 (dois) anos.\n§ 3º - A jornada de trabalho dos servidores municipais integrantes da GCMI, será regulamentada em seu Regimento Interno, elaborado, discutido e aprovado na forma do estabelecido nesta Lei.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## SEÇÃO IV DO PISO SALARIAL DOS SERVIDORES PÚBLICOS INTEGRANTES DA GCMI\nArt. 11 - O Piso Salarial dos servidores públicos que compõe a GCMI, fica estabelecido no valor de R$ 800,00 (oitocentos reais).\n§ 1º - O Piso Salarial dos servidores municipais integrantes da GCMI, acrescidos dos percentuais e de suas respectivas classes está discriminado no ANEXO I que integra esta Lei.\n§ 2º - Anualmente, através de Lei Municipal específica, será atualizado o Piso Salarial dos componentes da GCMI.\n"
+      },
+      "art-0012": {
+       "label": "Art.12",
+       "kind": "article",
+       "text": "## SEÇÃO V DA ADICIONAL DE RISCO E DO AUXÍLIO FARDAMENTO\n## SUBSEÇÃO I DA ADCIONAL DE RISCO\nArt.12 - Fica assegurado aos componentes da GCMI, quando no exercício de suas funções específicas, perceber ADICIONAL DE RISCO, nos termos e que sobre a matéria dispõe a Consolidação das Leis do Trabalho CLT - art. 193 e seguintes.\n§ 1º - São consideradas atividades de risco nos termos desta Lei, aquelas que por sua natureza podem expor o servidor a situações que resultam colocar em risco sua vida, saúde e integridade física e psíquica.\n§ 2º - O Adicional de Risco de que trata o \"caput\" deste artigo será concedido pelo Executivo Municipal mediante decreto, no valor progressivo de até 50% (cinquenta por cento) sobre o salário-base do servidor, observando-se o que sobre a matéria dispõe a Consolidação das Leis do Trabalho e a legislação municipal atinente a matéria, no que couber e não for conflitante ao servidor que a requerer, devendo o requerimento ser encaminhado ao Chefe do Executivo Municipal pelo Secretário Municipal da Administração, na forma do estilo.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 3º - O Adicional de Risco será concedido inicialmente em 30% (trinta por cento) do salário-base do servidor municipal efetivo da GCMI, observando-se a progressão do grau de risco ao qual estiver exposto, conforme abaixo estabelecido:\nI - Os Guardas Civis Municipais - GCM,s que prestarem serviços nas dependências dos órgãos da Administração Municipal, perceberão adicional de risco no percentual mínimo de 30% (trinta por cento); conforme estabelecido no § 3º, deste dispositivo legal.\nII - Os GCM,s que prestarem serviços nas vias públicas portando arma e guarnecendo o patrimônio externo do município, perceberão adicional de risco no percentual de 40% (quarenta por cento);\nIII - Os GCM,s que prestarem serviços nos grupamentos especiais, plantões operacionais e em direção veicular, perceberão adicional de risco no percentual de 50% (cinqüenta por cento).\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## SUBSEÇÃO II DO AUXÍLIO FARDAMENTO\nArt. 13 - Fica assegurado aos servidores municipais efetivos componentes da GCMI, AUXÍLIO FARDAMENTO, correspondente a 5% (cinco por cento) do salário base dos referidos servidores, para que possam manter a uniformidade e conservação do seu fardamento, independentemente do que for reservado para este fim pelo Poder Público Municipal.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS PRINCIPIOS, FINALIDADE, OBJETIVOS E COMPETENCIAS DA GCMI\n## SEÇÃO I DOS PRINCÍPIOS E FINALIDADE\nArt. 14 - A organização funcional, operacional e técnica da GCMI tem como princípios básicos a hierarquia e a disciplina.\n§ 1 º - Considera-se hierarquia nos termos desta Lei, a disposição da autoridade em níveis diferenciados de poder e mando, dentro da estrutura administrativa e orgânica da GCMI.\n§ 2 º - A disciplina é a fiel observância e o acatamento que se deve ter pelas leis, normas jurídicas, regulamento e atos administrativos que fundamentam e dão esteio fático e legal à GCMI, traduzindo-se este princípio pelo mais absoluto cumprimento do dever de respeitar os princípios norteadores do Estado legal e democrático por parte de todos e de cada um dos integrantes desta organização.\n§ 3 º - São fundamentos da disciplina e da hierarquia:\nI - respeito à dignidade humana;\nII - respeito à cidadania;\nIII - respeito à legalidade democrática;\nIV - respeito à coisa pública.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - Nos termos em que dispõe o § 8º do art. 144 da Constituição Federal/88 a GCMI, tem como finalidade específica a proteção e preservação dos bens patrimoniais, serviços e instalações do Município de Itabuna, em nível do Poder Executivo e Legislativo e de suas respectivas unidades administrativas, distritos, bem como do meio-ambiente, nos termos do disposto no artigo 225 e seguintes da Constituição Federal/88.\n"
+      },
+      "art-0016": {
+       "label": "Art.16",
+       "kind": "article",
+       "text": "## SEÇÃO II DAS COMPETENCIAS E OBJETIVOS\n## SUBSEÇÃO I DOS OBJETIVOS Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nArt.16 - São objetivos da GCMI além de outros consignados em seu Regimento interno, os seguintes:\nI - realizar patrulhamento permanente em todo território do Município de Itabuna interagindo quando solicitada com as policias estaduais, visando a proteção da população agindo junto a comunidade para diminuir a violência e a criminalidade, promovendo a mediação dos conflitos e o respeito aos direitos fundamentais do cidadão;\nII- prevenir e inibir atos delituosos que atentem contra as pessoas, os bens, serviços e instalações municipais, priorizando a segurança escolar e a defesa do meio ambiente;\nIII - atuar em colaboração com os órgãos públicos em níveis municipal, estadual e federal, na manutenção da ordem e da segurança pública, atendendo a situações excepcionais;\nIV - colaborar com a Secretaria Municipal de Transporte e Trânsito na fiscalização do trânsito municipal, observando, nesta atividade especifica as disposições da Lei nº 9.503, de 23 de setembro 1997, CÓDIGO NACIONAL DE TRÂNSITO e suas ulteriores alterações;\nV - atender a população do Município de Itabuna, em situações danosas e emergenciais, em colaboração com os órgãos e setores da Administração Municipal, Centralizada Descentralizada e Fundacional;\nVI - proteger o patrimônio ecológico, ambiental cultural e arquitetônico do Município, adotando medidas preventivas e educativas, conforme o estabelecido no Regimento Interno da Corporação;\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## SUBSEÇÃO II DAS COMPETENCIAS\nArt. 17 - Compete a GCMI além das atribuições que lhe são deferidas em seu Regimento Interno as seguintes:\nI - fiscalizar, proteger e promover a vigilância da utilização de parques, jardins, praças públicas e outros bens integrantes do patrimônio material do Município de Itabuna;\nII - colaborar com os órgãos de fiscalização e segurança do Município de Itabuna, bem como com a Defesa Civil ou Órgãos e entidades civis equivalentes, na execução de suas tarefas;\nIII - promover em colaboração com as policias civil e militar, atividades e serviços de segurança dos dirigentes políticos e dos servidores municipais, no exercício de suas funções em prédios e instalações da Administração Pública Centralizada, Descentralizada e Fundacional, bem como do Poder Legislativo Municipal;\nIV - fiscalizar o cumprimento das leis e regulamentos municipais quanto aos assuntos reservados à competência municipal, referente a trânsito e estacionamento público;\nV - auxiliar mediante solicitação especifica de cada órgão ou setor da Administração Pública Municipal Centralizada, Descentralizada e Fundacional, as policias civil e militar, por ocasião de festejos populares, cívicos e religiosos, a realizar-se no Município de Itabuna;\n"
+      },
+      "art-0018": {
+       "label": "Art.18",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO SISTEMA ADMINISTRATTIVO E ORGÂNICO DA GCMI\n## SEÇÃO I DO SISTEMA ADMINISTRATIVO DA GCMI\nArt.18 - A GCMI possui Sistema Administrativo constituído na forma abaixo:\nI - Estrutura Orgânica\na) cargos; e\nb) funções.\nII - Setor de Acompanhamento Técnico/Administrativo\na) Núcleos setoriais:\n1 - Núcleo Operacional;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna 2 - Núcleo de Inteligência;\n3 - Núcleo Educacional;\n4 - Núcleo Ambiental;\n5 - Núcleo Cultural;\nIII - Corregedoria para Assuntos Disciplinares.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## SEÇÃO II DA ESTRUTURA ORGÂNICA\nArt. 19 - A GCMI possui estrutura orgânica hierarquicamente constituída, com a seguinte composição:\nI - Chefe do Executivo Municipal;\nII - Secretário Municipal de Administração;\nIII - Comandante;\nIV - Subcomandante;\nV - Inspetor;\nVI - Guarda Municipal Classe I\nVII - Guarda Municipal Classe II;\nVIII - Guarda Municipal Classe III;\nIX - Guarda Municipal Aluno - Inicial de Carreira.\n§ 1º - Os cargos da Guarda Civil Municipal, constante dos incisos V a IX deste artigo serão de PROVIMENTO EFETIVO, providos, em inicial de carreira através de Concurso Público de provas e/ou de provas e títulos, devidamente regulamentado no Regimento Interno da GCMI, observando-se quando da regulamentação o que sobre a matéria dispõe a Lei Orgânica do Município de Itabuna - inciso VI, art. 91.\n§ 2º - O Comandante e Subcomandante da GCMI, serão designados por Decreto do Executivo Municipal para o exercício de função comissionada símbolo CC-1 e CC-2, respectivamente, indicados pelo Chefe do Poder Executivo dentre os componentes da GCMI, de maior patente ou classe.\n§ 3 º - O Inspetor da GCMI será designando por Portaria do Executivo Municipal para o exercício de Função Gratificada, Símbolo FG -1.\n§ 4 º - Os critérios, condições e exigências para promoção na carreira de Guarda Civil Municipal serão estabelecidas no Regimento Interno da GCMI.\n§ 5 º - Os cargos, funções, períodos de promoção, número de vagas da GCMI estão descriminados no ANEXO I que integra esta Lei.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20 - A promoção de integrantes da GCMI, à classe superior, poderá ser feita á titulo de reconhecimento aos bons serviços, atos meritórios e trabalhos relevantes prestados por servidores do quadro efetivo da Guarda Civil Municipal de Itabuna, em beneficio da coletividade e da corporação.\n§ 1º - Nos termos em que consta do \"caput\" deste artigo poderá ser conferida ao servidor efetivo da GCMI, os seguintes méritos:\nI - promoção por serviços prestados voluntariamente em prol do coletivo;\nII - condecoração por reconhecimento.\n§ 2º - A promoção e a condecoração referidas nos incisos supracitados ocorrerão mediante ato formal por iniciativa do Comandante da Guarda Civil Municipal, através de solicitação dirigida ao Titular da Secretaria Municipal de Administração, observado as qualidades morais e profissionais do servidor efetivo da GCMI.\n§ 3º - A solicitação de promoção e/ou condecoração após apreciada pelo Titular da Secretaria Municipal de Administração será dirigida ao Chefe do Poder Executivo Municipal para devida homologação, que concordando à encaminhará para a competente publicação no Diário Oficial Eletrônico do Município e registro no prontuário do servidor.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n§ 4º - Os demais aspectos legais para a concessão da promoção e/ou condecoração referidas neste artigo, serão regulados no Regimento Interno da GCMI.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## SEÇÃO III DO SETOR DE ACOMPANHAMENTO TÉCNICO ADMINISTRATIVO\nArt. 21 - Integram o Setor de Acompanhamento Técnico/Administrativo do Sistema Administrativo da GCMI aqueles definidos no art. 18, inciso II, alínea \"a\", itens 1 a 5 desta Lei.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## SUBSEÇÃO I DOS NÚCLEOS SETORIAIS\nArt. 22 - Os Núcleos Setoriais são órgãos do Sistema Administrativo e Orgânico da GUARDA CIVIL MUNICIPAL DE ITABUNA-GCMI, integrando a Estrutura Administrativa da Secretaria Municipal de Administração, criados por esta Lei, para viabilizar a formação profissional, qualificação dos integrantes da GCMI e planejamento das ações e atividades especificas desenvolvidas pela Corporação.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23 - Os Núcleos Setoriais da GCMI serão titularizados por:\nI - 01 (um) Chefe de Setor;\nII - 01 (um) Auxiliar de Chefia.\n§ 1º - O Chefe de Setor e o Auxiliar de Chefia dos Núcleos Setoriais da GCMI, serão designados por Portaria do Executivo Municipal, atendendo a indicação do Secretário Municipal de Administração, devendo este incidir exclusivamente, sobre servidor efetivo da GCMI.\n§ 2º - O funcionamento dos Núcleos Setoriais, competências e atribuições dos seus titulares serão estabelecidos no Regimento Interno da GCMI.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "## SUBSEÇÃO II DA CORREGEDORIA DA GCMI\nArt. 24 - A Corregedoria é órgão da Guarda Civil Municipal de Itabuna - GCMI, constituída como um setor autônomo diretamente vinculada à Procuradoria Geral do Município de Itabuna, criada por esta Lei com respaldo legal no que dispõe o art. 44 e seguintes do Decreto Federal nº 5.123/2004, com a finalidade específica de apurar e decidir, sobre infrações disciplinares dos servidores públicos efetivos integrantes do Quadro de Pessoal da GCMI.\nParágrafo único - A Corregedoria da GCMI será regulamentada mediante a expedição de Decreto do Executivo Municipal, até 30 (trinta) dias após a publicação desta lei, mediante proposta expedida na forma de Resolução Normativa da Procuradoria Geral do Município de Itabuna.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "## SEÇÃO IV DAS ATRIBUIÇÕES DOS COMPONENTES DA ESTRUTURA ORGÂNICA E HIERARQUICA DA GCMI\nArt. 25 - O Chefe do Executivo Municipal de Itabuna, é o dirigente máximo da GCMI, competindo-lhe em relação a esta Corporação, além das atribuições estabelecidas no art. 66 e seguintes da Lei Orgânica do Município de Itabuna - LOMI, a expedição de medidas e/ou estabelecimento de providências que se façam necessárias ao pleno funcionamento da GCMI.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26 - A GCMI está diretamente vinculada administrativamente à Secretaria Municipal de Administração, e seu efetivo subordinado hierarquicamente ao Secretário Municipal de Administração.\n§ 1º - As competências específicas da Secretaria Municipal de Administração, em relação á GCMI, serão estabelecidas em seu Regimento Interno, discutido e aprovado, nos termos do disposto nesta Lei.\n§ 2º - As competências e atribuições específicas dos órgãos e setores da Estrutura Administrativa e funcional da GCMI, e de seus respectivos titulares serão estabelecidas e reguladas no Regimento Interno da Corporação.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "## SEÇÃO V DO REGIMENTO INTERNO DA GCMI\nArt. 27 - O REGIMENTO INTERNO da GCMI, documento legal que regulamentará esta Lei, será expedido através de Resolução Normativa da Secretaria Municipal de Administração, devidamente homologada pelo Chefe do Executivo Municipal, mediante Decreto, nos termos em que dispõe o Decreto nº 6.484, de 30 de Outubro de 2002 - Procedimentos Administrativos.\n§ 1º - Participará da elaboração, discussão e aprovação do Regimento Interno da GCMI, uma Comissão Temporária, composta de 07 (sete) membros, presidida pelo Titular da Secretaria Municipal de Administração.\n§ 2º - A Comissão Temporária de que trata o parágrafo anterior ficará constituída na forma abaixo:\nI - 01 (um) representante da Secretaria Municipal de Administração;\nII - 01 (um) representante da Secretaria Municipal de Assuntos Governamentais e Comunicação Social;\nIII - 01 (um) representante da Procuradoria Jurídica Trabalhista;\nIV - 02 (dois) representantes dos servidores municipais integrantes da GCMI;\nV - 02 (dois) representantes da entidade sindical da categoria;\n§ 3º - Os membros da Comissão Temporária serão designados mediante Decreto do Chefe do Executivo, observando rigorosamente as indicações dos órgãos públicos e entidades com assento no Colegiado.\n§ 4º - A aprovação da Resolução Normativa de que trata o \"caput\" deste artigo será feita por maioria absoluta de seus membros.\n§ 5º - A cada representante Titular das entidades e órgãos públicos, com assento na Comissão Temporária, corresponderá a um Suplente, que se presente às reuniões da Comissão terá direito a voz e na ausência do Titular a voz e voto.\n§ 6º - O Presidente da Comissão votará apenas em caso de desempate.\n§ 7º - O Regimento Interno da GCMI, deverá estar aprovado, homologado e publicado, até 30 (trinta) dias da data de publicação desta Lei.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA ALTERAÇÃO DA LEI Nº 2.114, DE 1º DE JANEIRO DE 2009\nArt. 28 - Por força do disposto nesta Lei, o art. 13, inciso V, da Lei Municipal nº 2.114, de 1º de janeiro de 2009 - Policia Administrativa, doravante, passará a vigorar com a redação seguinte:\n(...) Art. 13 -.................................................................................................................................\nV - Guarda Civil Municipal de Itabuna-GCMI\nParágrafo único - A Lei Municipal nº 2.114, de 1º de janeiro de 2009, ora alterada pelo disposto nesta Lei, deverá ser republicada com as devidas \"notações\", referente ao dispositivo ora alterado em sua redação original.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 29 - Os atuais ocupantes do efetivo da Policia Administrativa, criada pela Lei Municipal nº 2.042, de 18 de junho de 2007 - Quadro Geral de Pessoal do Município de Itabuna, passarão doravante a integrar a Guarda Civil Municipal de Itabuna - GCMI, sem prejuízo do direito adquirido e da coisa julgada.\nParágrafo único - Os atuais servidores municipais integrantes do efetivo da Policia Administrativa criada pela Lei Municipal nº 2.042/2007- Quadro Geral de Pessoal do Município de Itabuna, conforme a disponibilidade do cargo e Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna cumprimento dos requisitos inerentes à função, serão enquadrados nesta Lei, mediante a expedição de Decreto ao cargo equiparado às suas atribuições anteriores.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30 - As despesas decorrentes da aplicação desta Lei, ocorrerão por conta das verbas específicas para o setor, consignadas em Lei Orçamentária Municipal, podendo, caso seja necessário fazer uso dos mecanismos especiais estabelecidos na Lei Federal nº 4.320, de 17 de março de 1964 - Lei Orçamentária Nacional, no caso especifico, do Crédito Adicional, em sua modalidade, Especial, art. 43 e seguintes desse Diploma Legal, observando-se, rigorosamente, as restrições, exigências e requisitos da Lei Complementar nº 101, de 04 de maio de 2000 - Lei de Responsabilidade Fiscal.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31 - Esta Lei entrará em vigor na data de sua publicação devendo esta se processar nos termos do art.\n107 da Lei Orgânica de Itabuna e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32 - Ficam revogadas as disposições em contrário, especialmente a Lei Municipal nº: 1.448, de 03 de maio de 1989 - Guarda Municipal de Itabuna, e os dispositivos das Leis Municipais nºs: 2.042, de 18 de junho de 2007e 2.114, de 1º de janeiro de 2009, que foram alterados em sua redação original, por força desta Lei.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 14 de outubro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.248, de 14 de outubro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02247",
+   "short": "Lei 2247/2013",
+   "title": "Lei nº 2.247, de 4 de outubro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/28",
+   "first_law": "lei-2013-02247",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-11-01",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/28/lei_n_2.247_-_2013.pdf",
+     "sha256": "303902b000b907f572a635c7403697d97e147df1a2b06a6be4e362814da201f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.247, de 04 de outubro de 2013 EMENTA: Autoriza o Executivo Municipal a instituir o Programa \"FAIXA DA VIDA\", e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Executivo Municipal autorizado a instituir o PROGRAMA FAIXA DA VIDA, que consiste em humanizar o trânsito da cidade de Itabuna, tendo como prioridade o pedestre.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Programa reúne ações conjuntas de engenharia, educação e fiscalização do trânsito, a serem desenvolvidas pelo Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para cumprimento do disposto no art. 2º desta Lei - a proposta de mudança de comportamento do pedestre, ciclistas, motoqueiros e de motoristas, serão distribuídos panfletos e outros meios de avisos chamativos, explicando sobre a importância do respeito à faixa de pedestre.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Nas áreas escolares e em pontos mais críticos da cidade, a serem definidos pela Secretaria de Transporte e Trânsito de Itabuna - SETTRAN, as faixas para pedestres serão pintadas sobre um fundo vermelho.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Para as atividades de rua, alertando as pessoas sobre a importância do respeito à travessia de pedestre, o programa de que trata esta Lei, criará o personagem \"HOMEM FAIXA\".\nParágrafo único - O \"HOMEM FAIXA\" de que trata o caput deste artigo, será representado por uma pessoa vestida com roupa especialmente confeccionada, lembrando faixas para pedestres.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Será realizado um trabalho de mobilização junto aos professores da Rede Municipal de Ensino, por meio de seminários e encontros, para enfatizar a importância de se levar aos alunos e aos seus pais, a proposta de humanização do trânsito.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - No âmbito da Rede Municipal de Ensino, para auxiliar o professor, além do panfleto, e outros recursos contidos no art. 3º desta Lei, o Programa poderá ser apresentado por meio de representações teatrais, cuja realização e organização caberá à Fundação Itabunense de Cultura e Cidadania - FICC.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Para a execução do Programa, o Município poderá contar com a colaboração de voluntários não remunerados.\nLeis Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - As despesas decorrentes da execução desta Lei ocorrerão à conta das dotações orçamentárias disponíveis, devendo constar da Lei de Diretrizes Orçamentárias - LDO e Plano Plurianual do Município - PPA.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - A pintura das faixas destinadas ao uso dos pedestres, de que trata esta Lei, deverá ser executada utilizando-se de material especial que assegure longa durabilidade, contendo micro partículas de cristais.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - As faixas destinadas ao uso dos pedestres nos termos do art. 4º desta lei, deverão ser elevadas em relação a pista de rolamento de veículos.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 04 de outubro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.247, de 4 de outubro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02245",
+   "short": "Lei 2245/2013",
+   "title": "Lei nº 2.245, de 4 de outubro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/26",
+   "first_law": "lei-2013-02245",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-10-14",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/26/lei_n_2.245_-_2013.pdf",
+     "sha256": "8b02d6b471b065222ba67189b9cd40ccf187a586a2f9efebcc71dd4f2912b606",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.245, de 04 de outubro de 2013 EMENTA: Cria o \"Programa Gostar de Ler\" no Município de Itabuna e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica criado o programa \"Gostar de Ler\", em forma de parcerias entre o agente municipal e a iniciativa privada, a fim de promover a utilização e modernização dos acervos bibliográficos dos espaços públicos municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Constitui-se o programa na promoção de semanas culturais, num total de 1 (uma) por semestre, envolvendo os jovens e crianças regularmente matriculados nas escolas do Município de Itabuna.\nI - durante estes períodos serão realizadas seções de leitura de obras literárias de autores brasileiros, cujo enfoque prime pelo aprimoramento da língua portuguesa, que deverão ocorrer em dependências de espaços públicos municipais que poderão ser escolas e ou bibliotecas e ou centros culturais. Uma vez encerrado o ciclo de leituras, cada participante elaborará uma resenha literária referente ao texto lido.\nII - os melhores trabalhos serão premiados e os contemplados terão seus nomes divulgados entre todos os participantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - À iniciativa privada caberá fornecer os prêmios aos vencedores, em troca do direito de exploração publicitária de seu nome e marca em todo o material de divulgação do programa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Ao ente público municipal caberá divulgar o programa entre os alunos e posteriormente julgar os trabalhos apresentados, em banca a ser composta conforme sua deliberação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Eventuais custos que envolvam a implantação deste programa ocorrerão por conta de dotações orçamentárias próprias, conforme previstas no orçamento anual.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entrará em vigor na data de sua publicação que deverá se processar nos termos do art. 107 da Lei Orgânica do Município de Itabuna e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 04 de outubro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.245, de 4 de outubro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02244",
+   "short": "Lei 2244/2013",
+   "title": "Lei nº 2.244, de 4 de outubro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/25",
+   "first_law": "lei-2013-02244",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-10-14",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/25/lei_n_2.244_-_2013.pdf",
+     "sha256": "758d2d7d582c27eb75fd26dee0bf4c041495810f25182b6047535156257193bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.244, de 04 de outubro de 2013 EMENTA: Proíbe o uso de aparelhos com amplificação de som no interior dos veículos do Sistema de Transporte Coletivo, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica proibido o uso de telefone celular, similares, ou qualquer outro aparelho com sistema de reprodução e ampliação de som no interior dos ônibus do Sistema de Transporte Público no Município.\nParágrafo único - Excetua-se da proibição o uso de qualquer equipamento com o fone de ouvido.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O descumprimento desta Lei implicará nas seguintes penalidades:\nI - Solicitação para que o passageiro desligue o aparelho sonoro; e\nII - Havendo recusa, o condutor deverá solicitar a saída do passageiro infrator do ônibus.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Fica a Secretaria Municipal de Transporte e Trânsito responsável pala sinalização adequada no interior dos veículos, inclusive com o número de telefone para denuncias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - As empresas que operam o Sistema de Transporte Público do Município disporão do prazo de 90 (noventa) dias para adequarem seus veículos aos ditames desta Lei, a contar da sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 04 de outubro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.244, de 4 de outubro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02243",
+   "short": "Lei 2243/2013",
+   "title": "Lei nº 2.243, de 4 de outubro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/24",
+   "first_law": "lei-2013-02243",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-10-14",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/24/lei_n_2.243_-_2013.pdf",
+     "sha256": "c1131a89666460f16a63ef582cd3510086e28ec1cea2bd2dfb8e4e6e0e34a9cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.243, de 04 de outubro de 2013 EMENTA: Dispõe sobre colocação de banheiros químicos adaptados aos deficientes nos eventos realizados no Município de Itabuna, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Nos eventos realizados no Município de Itabuna, em que haja colocação de banheiros químicos, será garantida a instalação de banheiros adaptados aos deficientes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O banheiro químico adaptado nos termos referidos no art. 1º desta Lei, será utilizado exclusivamente pelos deficientes, exceto acompanhante.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A quantidade de banheiros adaptados a ser instalados, nunca menor do que 5% (cinco por cento) do quantitativo de banheiros a serem instalado ou construído e/ou obrigatoriamente 1 (um) para cada grupo de até 20 (vinte) banheiros químicos (móveis) ou banheiros fixos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O descumprimento do disposto nesta Lei pelas entidades ou empresas promotoras dos eventos de que trata esta Lei, sujeitará ao pagamento de multa equivalente a 58 (cinqüenta e oito) UFM's - Unidade Fiscal Municipal, por cada banheiro adaptado não instalado, considerando o quantitativo proporcional estabelecido no art. 3º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação que deverá se processar nos termos do termos do art. 107 da Lei Orgânica de Itabuna e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 04 de outubro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.243, de 4 de outubro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02242",
+   "short": "Lei 2242/2013",
+   "title": "Lei nº 2.242, de 30 de setembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/8",
+   "first_law": "lei-2013-02242",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-10-02",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/8/lei__n_2.242_-_2013.pdf",
+     "sha256": "b00eb5f05e70652aaafc54b3ffa72bd60acf5e855b43061a9f724c9a70a8a663",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.242, de 30 de setembro de 2013 EMENTA: Dispõe sobre a denominação de logradouro público municipal e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado de PRAÇA ENGENHEIRO ANTÔNIO ALONSO FERNANDES, o logradouro situado na confluência das Ruas \"D\", \"G\" e \"H\", Loteamento Jardim Cordier, nesta Cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação, devendo ser procedida nos termos do disposto art. 107, da Lei Orgânica Municipal e por meio eletrônico, através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 30 de setembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.242, de 30 de setembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02241",
+   "short": "Lei 2241/2013",
+   "title": "Lei nº 2.241, de 30 de setembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/7",
+   "first_law": "lei-2013-02241",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-10-02",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/7/lei__n_2.241_-_2013.pdf",
+     "sha256": "34344a50ee0653791003bcedb935f5114ae33c7440b710309b1f0807a489a4e5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.241, de 30 de setembro de 2013 EMENTA: Dispõe sobre a criação do \"BAIRRO JARDIM SÃO JOÃO\" neste Município, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica criado e denominado de BAIRRO JARDIM SÃO JOÃO, o logradouro público conhecido como Loteamento Jardim São João, situado nesta cidade de Itabuna, Estado da Bahia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Bairro Jardim São João, criado por esta Lei, possui as seguintes limitações:\nI - ao norte, limita-se com os Bairros Novo Horizonte e São Roque pela Travessa dos Trovadores;\nII - ao sul, com o Bairro Pontalzinho pelas Ruas Bartolomeu Mariano e Ramiro Nunes;\nIII - ao leste, com o Bairro Castália pelas Ruas Bartolomeu Mariano e Ramiro Nunes;\nIV - ao oeste, com o Bairro Santo Antonio pela Rua Ramiro Nunes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Poder Executivo Municipal após a publicação desta Lei, deverá colocar placas indicativas no logradouro público denominado na forma em que dispõe esta Lei, com a denominação \"BAIRRO JARDIM SÃO JOÃO\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação, devendo ser procedida nos termos do disposto no art. 107, da Lei Orgânica Municipal, e por meio eletrônico, através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 30 de setembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.241, de 30 de setembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02240",
+   "short": "Lei 2240/2013",
+   "title": "Lei nº 2.240, de 19 de setembro de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/23",
+   "first_law": "lei-2013-02240",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-09-26",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/23/lei_n_2.240_-_2013.pdf",
+     "sha256": "8d09a2c857289443517768708aacf1dfdff2a13870ada3a9478f1dded676fcd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.240, de 19 de setembro de 2013 EMENTA: Cria a COORDENADORIA DE DEFESA CIVIL do Município de Itabuna e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DA COORDENDORIA MUNICIPAL DE DEFESA CIVIL - COMDEC\nArt. 1º - Fica criada no âmbito da Estrutura Organizacional - Administrativa do Poder Executivo do Município de Itabuna, a Coordenadoria Municipal de Defesa Civil - COMDEC, diretamente subordinada à Secretaria de Assuntos Governamentais e Comunicação Social, à qual compete coordenar, em nível municipal, todo o Sistema de Defesa Civil, implementando uma política de prevenção, socorro, assistencia e reconstrução, para evitar ou minimizar desastres naturais, incidentes tecnológicos e ou restabelecer a normalidade social, promovendo a proteção de defesa civil à população.\nParágrafo único - A Coordenadoria Municipal de Defesa Civil - COMDEC, funcionará como unidade gestora de orçamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para os efeitos desta Lei, denomina-se:\nI - Defesa Civil: o conjunto de ações preventivas, de socorro, assistenciais e reconstrutivas, destinadas a evitar ou minimizar os desastres, preservar o moral da população e restabelecer a normalidade social.\nII - Desastre: o resultado de eventos adversos, naturais ou provocados pelo homem, sobre um ecossistema, causando danos humanos, materiais ou ambientais e consequentes prejuízos econômicos e sociais;\nIII - Situação de Emergência: reconhecimento legal pelo poder público, através da edição de decreto, de situação anormal, provocada por desastre, causando danos suportáveis à comunidade afetada;\nIV - Estado de Calamidade Pública: reconhecimento legal pelo poder público, através da edição de decreto, de situação anormal, provocada por desastre, causando sérios danos à comunidade afetada, inclusive à incolumidade ou à vida de seus integrantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A Coordenadoria de Defesa Civil do Município de Itabuna manterá com os demais órgãos congêneres municipais, estaduais e federais, estreito intercâmbio com o objetivo de receber e fornecer subsídios técnicos para esclarecimentos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A Coordenadoria de Defesa Civil do Município de Itabuna constitui órgão integrante do Sistema Nacional de Defesa Civil.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A Coordenadoria de Defesa Civil do Município de Itabuna, criada nos termos em que dispõe esta Lei, terá a seguinte Estrutura Administrativa:\nI - COORDENADORIA:\na) Coordenador Municipal de Defesa Civil;\nb) Coordenador Adjunto Municipal de Defesa Civil.\nII - CONSELHO MUNICIPAL.\nIII - SETOR TÉCNICO-OPERATIVO:\na) Chefe do setor Técnico-Operativo.\nParágrafo único - Os cargos isolados de provimento em comissão (CC), da Coordenadoria de Defesa Civil do Município de Itabuna, com suas denominações, símbolos, números de vagas e níveis de vencimentos são os constantes do ANEXO I que integra esta Lei.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna Leis\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Fica o Poder Executivo Municipal autorizado, mediante decreto, a regulamentar a estrutura funcional da Coordenadoria de Defesa Civil do Município de Itabuna, definido as atribuições de cada setor.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Os integrantes da Coordenadoria de Defesa Civil do Município de Itabuna, serão indicados pelo Chefe do Executivo Municipal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Para os fins de que trata esta Lei, deverão constar, obrigatoriamente, dos currículos escolares dos estabelecimentos de ensino da rede municipal, noções gerais sobre procedimentos de cidadania e defesa civil.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - O Conselho Municipal integrante da Estrutura Administrativa da Coordenadoria de Defesa Civil do Município de Itabuna, de que trata esta Lei, será composto por representantes das Secretarias Municipais indicados pelo Chefe do Poder Executivo Municipal e da Sociedade Civil Organizada.\n§ 1º - Cada Secretaria Municipal terá 01 (um) representante - Titular e Suplente.\n§ 2º - A Sociedade Civil Organizada terá 02 (dois) representantes - Titulares e Suplentes.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Serão designados servidores públicos municipais para colaborar nas ações emergenciais, os quais exercerão essas atividades sem prejuízo das funções que ocupam, e não farão jus a qualquer espécie de gratificação ou remuneração especial.\nParágrafo único - A colaboração de que trata o caput deste artigo, será considerada prestação de serviço relevante e constará dos assentamentos dos respectivos servidores designados.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - São atribuições da Coordenadoria Municipal de Defesa Civil - COMDEC, dentre outras que vierem a lhes ser atribuídas por Legislação Federal, Estadual e ou Municipal, bem assim para cumprimento dos objetivos descritos no artigo primeiro desta Lei:\nI.\nexecutar ações de prevenção, mitigação, preparação, resposta e recuperação voltadas à proteção da sociedade;\nII.\npromover a integração entre todos os entes públicos, privados, organizações não governamentais e sociedades civis organizadas, para redução de desastres e apoio às comunidades atingidas;\nIII.\nprestar socorro e assistência às populações atingidas por desastres;\nIV.\nestimular o desenvolvimento de comunidades resilientes e os processos sustentáveis de urbanização;\nV.\npromover a identificação e avaliação das ameaças, suscetibilidades e vulnerabilidades a desastres, de modo a evitar ou reduzir suas ocorrências;\nVI.\nmonitorar os eventos meteorológicos, hidrológicos, geológicos, biológicos, nucleares, químicos e outros potencialmente causadores de desastres;\nVII.\nestimular iniciativas que resultem na destinação de moradia em local seguro;\nVIII. desenvolver consciência acerca dos riscos de desastre;\nIX. executar a Política Nacional de Proteção e Defesa Civil - PNPDEC em âmbito local;\nX. coordenar as ações do Sistema Nacional de Proteção e Defesa Civil - SINPDEC no âmbito local, em articulação com a União e os Estados;\nXI. incentivar a incorporação de ações de proteção e defesa civil no planejamento municipal;\nXII. identificar e mapear as áreas de risco de desastres;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nXIII. propor ao chefe do Executivo Municipal a decretação de Situação de Emergência e Estado de Calamidade Pública;\nXIV. vistoriar edificações e áreas de risco e promover, quando for o caso, a intervenção preventiva e a evacuação da população das áreas de alto risco ou das edificações vulneráveis;\nXV. propor a abertura de pontos de apoio ou abrigos provisórios, para assistência à população em situação de alto risco ou desastre;\nXVI. manter a população informada sobre áreas de risco e ocorrência de eventos extremos, bem como, sobre protocolos de prevenção e alerta e sobre as ações emergenciais em circunstâncias de desastres;\nXVII. mobilizar e capacitar os radioamadores para atuação na ocorrência de desastre;\nXVIII. elaborar o Plano de Contingência de Proteção e Defesa Civil;\nXIX. realizar regularmente exercícios simulados, conforme Plano de Contingência de Proteção e Defesa Civil;\nXX. proceder à avaliação de danos e prejuízos das áreas atingidas por desastres;\nXXI. manter a União e o Estado informados sobre a ocorrência de desastres e as atividades de proteção civil no Município;\nXXII. estimular a participação de entidades privadas, associações de voluntários, Clubes de serviços, organizações não governamentais e associações de classe e comunitárias nas ações de Defesa Civil e promover o treinamento de associações de voluntários para atuação conjunta com as comunidades apoiadas;\nXXIII. capacitar profissionais para ações específicas em Proteção e Defesa Civil.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Fica instituído no âmbito do município de Itabuna, o dia 29 do mês de outubro de cada ano, como o Dia Municipal de Redução de Desastres Naturais.\nParágrafo único - Na data designada no \"caput\" deste artigo a COMDEC, promoverá atividades de conscientização da população, sobre ações que envolvam prevenção, mitigação e enfrentamento aos eventos de desastres naturais.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - A COMDEC terá o poder de polícia administrativa para notificar, multar, interditar, demolir, requisitar, penetrar na propriedade e remover pessoas nas seguintes condições:|\n§ 1º- Das Notificações:\nI - A COMDEC poderá notificar os proprietários, possuidores, ou responsáveis por imóveis a apresentarem documentos e/ou cumprirem as exigências técnicas determinadas pelos Agentes de Proteção e Defesa Civil, necessárias a prevenir e mitigar os riscos apontados no local ou que comprometam a segurança de terceiros;\nII - O prazo do cumprimento às exigências contidas na Notificação poderá ser de imediato até 30 (trinta) dias úteis, levando em conta a natureza e o grau de risco constatado ou em maior espaço de tempo a depender da situação identificada;\nIII - O descumprimento acarretará sanção administrativa de multa, conforme valor definido na notificação.\n§ 2º- Das Interdições:\nI - INTERDIÇÃO CAUTELAR: determinada por Agentes de Proteção e Defesa Civil aos proprietários ou possuidores de imóveis que estiverem em risco iminente, conforme avaliação preliminar. A Interdição Cautelar será autuada formalmente ou, na impossibilidade, informada verbalmente e terá duração de até 24h (vinte e quatro horas), devendo formalmente ser ratificada ou cancelada por Técnicos de Proteção e Defesa Civil;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nII - AUTO DE INTERDIÇÃO: determinada por Técnicos de Proteção e Defesa Civil aos proprietários ou possuidores de imóveis que estiverem em risco, irregulares ou em desconformidade a legislação, conforme avaliação técnica. Os ocupantes deverão deixar o imóvel e seguir todas as instruções ditadas pelo Técnico da COMDEC. A Interdição será autuada formalmente e terá efeito imediato, com duração indeterminada, podendo ser permanente ou condicionada ao cumprimento de requisitos essenciais à proteção, prevenção e ou mitigação dos riscos contemplados;\na) O Auto de Interdição será registrado na COMDEC, em arquivo próprio, publicado num veículo de imprensa definido no Diário Oficial do Município ou noutro veículo de imprensa definido no art. 107, caput, da Lei Orgânica do Município de Itabuna, averbado na Secretaria Municipal com competência para dispor sobre normas de construção civil e comunicado ao Setor de Cadastro Imobiliário da Prefeitura de Itabuna, para o devido assentamento do gravame;\nb) Será concedido o prazo de até 15 (quinze) dias, para a apresentação de Defesa Prévia do proprietário ou possuidor do imóvel interditado. A Defesa Prévia deve ser apresentada, através do competente processo administrativo municipal e destinada à COMDEC;\nc) O descumprimento do Auto de Interdição acarretará sanção administrativa de Multa, conforme valor definido no Auto de Interdição, sem prejuízo das sanções previstas na legislação cível e penal;\nIII - DESINTERDIÇÃO: o proprietário ou possuidor do imóvel interditado, após cumprir todos os requisitos e demais exigências contidas no Auto de Interdição, poderá requerer a Desinterdição, apresentando justificativas e provas em Laudo Técnico, elaborado por profissional competente, através de processo administrativo municipal e destinado à COMDEC. Em caso de deferimento, a COMDEC publicará no Diário Oficial do Município ou noutro veículo de imprensa definido no art. 107, caput, da Lei Orgânica do Município de Itabuna e averbará na Secretaria Municipal com competência para dispor sobre normas de construção civil, comunicando o Registro Geral de Imóveis para a retirada do assentamento do gravame;\nIV - DEMOLIÇÃO E RECUPERAÇÃO DE ÁREAS DEGRADADAS: o proprietário ou possuidor do imóvel interditado poderá ser notificado a prover a demolição do imóvel e/ou a reconstituição da área remanescente em questão, de acordo com Laudo Técnico ou Registro de Ocorrência emitido por Técnico de Proteção e Defesa Civil.\nCaso as ações determinadas não sejam cumpridas no prazo, que poderá ser de imediato até 30 (trinta) dias úteis, levando em conta a natureza e o grau de risco constatado ou em maior ou menor espaço de tempo, a depender da situação identificada, fica o Município autorizado a proceder, de ofício, ações necessárias à demolição e/ou a recuperação da área degradada. Todos os custos inerentes aos procedimentos executados pelo Município para prover a demolição do imóvel e/ou a reconstituição da área remanescente serão devidamente cobrados do proprietário ou possuidor do imóvel ou área objeto das ações.\n§ 3º- Das Requisições:\nI - Os Agentes e Técnicos de Proteção e Defesa Civil, diretamente responsáveis pelas ações de resposta aos desastres ou eventos adversos, em casos de risco iminente, observada a Constituição da República Federativa do Brasil e o Código Penal, terão a incumbência de:\na) Penetrar nos imóveis, a qualquer hora do dia ou da noite, mesmo sem o consentimento dos moradores, para prestar socorro ou para determinar a pronta evacuação dos mesmos;\nb)Requisitar o emprego de recursos humanos da administração pública ou de particular, além do uso da propriedade móvel ou imóvel, inclusive particular, em circunstâncias que possam provocar danos ou prejuízos ou comprometer a segurança de pessoas, instalações, serviços e outros bens;\nII - O descumprimento da Ordem de Requisição, Penetração nos Imóveis e Evacuação, importará em imputação de crimes previstos na Legislação Penal, além de sanção administrativa de multa.\n§ 4º- Das Multas:\nI - pelas infrações às disposições previstas nesta Lei serão aplicadas Multas na forma prevista no Código de Obras do Município, tendo como critério o grau de risco constatado no Laudo Técnico;\nII - no caso de cada reincidência a multa será aplicada no dobro, na forma prevista no Código de Obras do Município, tendo como critério o grau de risco constatado no Laudo Técnico, tendo a mesma lugar em qualquer época, durante ou depois de constatada a infração;\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nIII - o pagamento da multa não ilide a infração, ficando o infrator na obrigação de cumpri-la;\nIV - assiste ao infrator o direito de Defesa Prévia dentro do prazo de 30 (trinta) dias, contra o auto de infração, que poderá ser apresentada através do competente processo administrativo municipal e destinada ao Coordenador da COMDEC, que a julgará.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - Para efeitos desta lei são considerados:\nI - Agentes de Proteção e Defesa Civil: todos os servidores públicos lotados na COMDEC, independente da função que exerçam;\nII - Técnicos de Proteção e Defesa Civil: os engenheiros, arquitetos e geólogos, lotados ou não na COMDEC, pertencentes a órgão municipal diverso, quando temporariamente autorizados por delegação e imbuídos de prestar serviço de Proteção e Defesa Civil;\nIII - Auxiliares Técnicos de Proteção e Defesa Civil: técnicos em construção civil, técnicos em edificações, tecnólogos em meio ambiente ou compatíveis, meteorologistas ou técnicos em meteorologia, lotados na COMDEC ou pertencentes a órgão municipal diverso, quando temporariamente autorizados por delegação e imbuídos de prestar serviço de Proteção e Defesa Civil;\nIV - Voluntários de Proteção e Defesa Civil: Pessoa Física ou Jurídica, previamente capacitada e treinada, que presta serviço voluntário através de atividade não remunerada à COMDEC, que tenha objetivos cívicos, culturais, educacionais, científicos, recreativos ou de assistência social, inclusive mutualidade. O serviço voluntário não gera vínculo empregatício, nem obrigação de natureza trabalhista, previdenciária ou afim.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO II DO FUNDO MUNICIPAL DE DEFESA CIVIL - FUMDEC\nArt. 15 - Fica criado o Fundo Municipal de Defesa Civil - FUMDEC, vinculado à Coordenadoria Municipal de Defesa Civil - COMDEC, o qual será gerenciado por esta Unidade Administrativa.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 - O FUMDEC tem por finalidade captar, controlar e aplicar, juntamente com o Prefeito Municipal, recursos financeiros, de modo a garantir a execução de ações preventivas, de socorro e de assistência emergencial às populações atingidas por desastres naturais, incidentes tecnológicos e ou restabelecer a normalidade social, promovendo a proteção de defesa civil à população.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17 - Compete ao Gestor do FUMDEC:\nI - administrar, juntamente com o Prefeito Municipal os recursos financeiros;\nII - cumprir as instruções e executar as diretrizes estabelecidas pela COMDEC;\nIII - preparar e encaminhar a documentação necessária para efetivação dos pagamentos a serem efetuados;\nIV - prestar contas da gestão financeira;\nV - desenvolver outras atividades estabelecidas pelo Chefe do Executivo, compatíveis com os objetivos do FUMDEC;\nVI - implementar meios de captação de recursos junto ao poder público, bem como a particulares, instituições e empresas nacionais e internacionais, para aplicação nas ações de educação, planejamento, prevenção, socorro, assistência e recuperação, desenvolvidas pela COMDEC-ITABUNA;\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18 - Constituem receitas do FUMDEC:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nI - as dotações orçamentárias consignadas anualmente no orçamento geral do Município e os créditos adicionais que lhe forem atribuídos;\nII - os recursos transferidos da União, Estado e ou Município;\nIII - os auxílios, doações, subvenções e contribuições de entidades públicas ou privadas, nacionais ou estrangeiras, destinados à prevenção de desastres, socorros, assistências e reconstruções;\nIV - os recursos provenientes de doações e contribuições de pessoas físicas e jurídicas;\nV - a remuneração decorrente de aplicações no mercado financeiro;\nVI - os saldos dos créditos extraordinários e especiais, abertos em decorrência de calamidade pública, não aplicados e ainda disponíveis;\nVII - os saldos apurados no exercício anterior; e\nVIII - outros recursos que lhe forem legalmente atribuídos.\nParágrafo único - Os recursos do FUMDEC serão movimentados em conta corrente específica, pelo Prefeito Municipal em conjunto com o Coordenador Municipal de Defesa Civil.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19 - Com relação ao FUMDEC, além de supervisionar e fiscalizar os recursos empregados, compete ao Coordenador Municipal de Defesa Civil:\nI - fixar as diretrizes operacionais do FUMDEC;\nII - ditar normas e instruções complementares disciplinadoras da aplicação dos recursos financeiros disponíveis;\nIII - sugerir o plano de aplicação para o exercício seguinte;\nIV - disciplinar e fiscalizar o ingresso de receitas;\nV - decidir sobre a aplicação dos recursos;\nVI - analisar e aprovar mensalmente as contas do FUMDEC;\nVII - promover o desenvolvimento do FUMDEC e exercer ações para que seus objetivos sejam alcançados;\nVIII - apresentar, anualmente, relatório de suas atividades;\nIX - definir critérios para aplicação de recursos nas ações preventivas.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20 - Os recursos do FUMDEC poderão ser utilizados para as seguintes despesas:\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna\nI - diárias e transporte;\nII - aquisição de material de consumo;\nIII - serviços de terceiros;\nIV - aquisição de bens de capital (equipamentos e instalações e material permanente); e\nV - obras e reconstrução.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21 - A comprovação das despesas realizadas à conta do FUMDEC será feita mediante os seguintes documentos:\nI - fatura e nota fiscal eletrônica;\nII - balancete evidenciando receita e despesa e;\nIII - nota de pagamento.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS DISPOSIÇÕES GERAIS E FINAIS\nArt. 22 - O Poder Executivo, em tempo oportuno, providenciará as necessárias adequações na Lei de Diretrizes Orçamentárias - LDO e Plano Plurianual - PPA, exercício 2014-2017, com vistas ao atendimento do constante do inciso I, art. 18 desta Lei, ficando autorizado a abrir créditos adicionais necessários à instituição orçamentária própria para o FUMDEC, até o limite previsto na futura Lei Orçamentária - exercício de 2014.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23 - Compete à Coordenadoria Municipal de Defesa Civil apresentar à Coordenadoria Nacional de Defesa Civil, programas e projetos visando obtenção de recursos, com expressa obediência, no que couber.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24 - O Chefe do Poder Executivo Municipal no prazo de até 60 (sessenta) dias, contados da data de publicação desta legislação regulamentará, no que couber e se fizer necessário, por meio de Decreto esta Lei.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25 - Esta Lei entrará em vigor na data de sua publicação, que deverá se processar nos termos do art. 107, da Lei Orgânica do Município de Itabuna e por meio eletrônico, através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26 - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 19 de setembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.240, de 19 de setembro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02235",
+   "short": "Lei 2235/2013",
+   "title": "Lei nº 2.235, de 29 de julho de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/20",
+   "first_law": "lei-2013-02235",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-08-05",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/20/lei_n_2.235_-_2013.pdf",
+     "sha256": "fa13894260976f5262b431bc4313ef2f341a334105502ebc1ebc6591d765483f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.235, de 29 de julho de 2013 EMENTA: Dispõe sobre a revisão e aumento dos valores financeiros relativos aos vencimentos dos Professores da Rede Municipal de Ensino, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Em cumprimento ao estabelecido no art. 37, inciso X, da Constituição Federal/88, e art. 40, da Lei Municipal nº 2.219, de 04 de setembro de 2012, fica o Chefe do Executivo Municipal autorizado a promover revisão dos valores financeiros relativos aos vencimentos dos profissionais em educação, componentes do Quadro de Pessoal do Magistério do Município de Itabuna, num percentual de 5,57% (cinco vírgula cinqüenta e sete por cento), por conta do índice inflacionário de 5,8386% (cinco vírgula oitenta e três e oitenta e seis por cento), apurado pelo IPCA, correspondente à inflação apurada no exercício financeiro de 2012, que incidirá, para efeito de cálculo, sobre o valor do vencimento pago no mês de abril de 2013.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica concedido, a titulo de complementação do índice inflacionário de 5,8386% apurado pelo IPCA correspondente a inflação apurada no exercício financeiro de 2012, mais um percentual de 0,2687%, incidirá, para efeito de calculo, sobre o valor do vencimento pago no mês de abril de 2013.\nParágrafo único - O pagamento do percentual de 0,2687% de que trata o caput deste artigo será efetuado no mês de setembro de 2013.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Fica concedido um aumento no percentual de 4,1613%, que será pago em 02 (duas) parcelas, sendo a 1ª (primeira) de 2,08065% no mês de setembro/2013, e a 2ª (segunda) de 2,08065% no mês de novembro/2013, incidente sobre os valores de vencimentos pagos no mês de abril de 2013.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O percentual de 5,57% relativo à revisão mencionada no art. 1º desta Lei, será pago da seguinte forma:\nI - 2,785% pago no mês de junho/2013, que incidirá, para efeito de cálculo, sobre o valor do vencimento pago no mês de abril de 2013.\nII - 2,785% pago no mês de julho/2013, que incidirá, para efeito de cálculo, sobre o valor do vencimento pago no mês de abril de 2013.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5°- As despesas decorrentes da aplicação desta Lei, ocorrerão por conta das dotações orçamentárias consignadas no orçamento em vigor.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Ficam revogadas as disposições em contrário.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna GABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 29 de julho de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.235, de 29 de julho de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02234",
+   "short": "Lei 2234/2013",
+   "title": "Lei nº 2.234, de 29 de julho de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/19",
+   "first_law": "lei-2013-02234",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-08-05",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/19/lei_n_2.234_-_2013.pdf",
+     "sha256": "5d63aafe6b20fc2c769478a7d345a186b226745f9181c9911eaf95310ba0744b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.234, de 29 de julho de 2013 EMENTA: Dispõe sobre denominação de logradouro público municipal, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - Fica denominado de PRAÇA ARQUITETA CLARA KAUARK, o logradouro público situado no Bairro Zildolândia, nesta Cidade, na confluência das Ruas: Zildo Guimarães, Isolina Guimarães e Glicério de Lima.\nParágrafo único - Fica o Poder Executivo Municipal autorizado a determinar ao setor competente da Administração Municipal a confecção e colocação de Placa Indicativa no logradouro público, denominado nos termos em que dispõe o caput deste artigo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, nos termos do art. 107, da Lei Orgânica do Município de Itabuna - LOMI, bem como por meio eletrônico, no site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 29 de julho de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.234, de 29 de julho de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02233",
+   "short": "Lei 2233/2013",
+   "title": "Lei nº 2.233, de 18 de junho de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/45",
+   "first_law": "lei-2013-02233",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-08-23",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/45/lei_n2.233_-_2013.pdf",
+     "sha256": "9b2e50bdea13404da77b59f2d2bb6e2c87c81b5dee0209679c0a869f6cb6a6c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº. 2.233, de 18 de junho de 2013 EMENTA: A Lei Municipal nº 1.749, de 28 de agosto de 1997 - Conselho Municipal de Saúde de Itabuna, passa a vigorar, em toda sua extensão, com os termos desta Lei e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES PRELIMINARES\nArt. 1º - O Conselho Municipal de Saúde de Itabuna - CMSI, órgão colegiado, autônomo, deliberativo, fiscalizador, integrante do Sistema Único de Saúde - SUS, vinculado a estrutura básica da Secretaria de Saúde do Município de Itabuna, e com composição, organização e competência definidas nesta Lei e, no que couber na Lei Federal nº 8.142, de 28 de dezembro de 1990 e na Resolução nº 453/2012, do Conselho Nacional de Saúde.\nParágrafo único - O Conselho Municipal de Saúde consubstancia a participação da sociedade organizada na administração da saúde, como Subsistema da Seguridade Social, propiciando seu controle social, sendo integrado por representantes do governo, prestadores de serviços, profissionais da saúde e usuários do Sistema Único de Saúde - SUS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA CONFERÊNCIA MUNICIPAL DE SAÚDE - CMS\nArt. 2º - A Conferência Municipal de Saúde reunir-se-á a cada 04 (quatro) anos ou extraordinariamente, conforme análise e consideração da situação de saúde do município pela plenária do Conselho Municipal de Saúde, na cidade de Itabuna, com a finalidade de avaliar e propor as diretrizes para a formulação das políticas de saúde do Município, devendo ser convocada pelo Poder Executivo ou pelo Conselho Municipal de Saúde.\n§ 1º - A Conferência Municipal de Saúde, contará com representações de vários segmentos sociais sediados nesse Município, bem como, com representações dos órgãos públicos federais, estaduais e entidades dos setores público e privado, ligadas a área de saúde, sediadas em outros municípios.\n§ 2º - Na organização da Conferência, será garantido o pluralismo político e a participação proporcional, através de delegados, considerando-se os vários recortes da população, assegurando-se a paridade das representações dos usuários ao conjunto dos demais segmentos.\n§ 3º - Quando de sua convocação, deverá ser estabelecido o Tema Central da Conferência Municipal de Saúde.\n§ 4º - A Conferência Municipal de Saúde será presidida pelo Secretário Municipal de Saúde e na sua ausência ou impedimento eventual, pelo Presidente do Conselho Municipal de Saúde.\n§ 5º - O Conselho Municipal de Saúde de Itabuna coordenará e supervisionará a realização da Conferência Municipal de Saúde, e criará Comissão Especial para organizar e definir normas de funcionamento da Conferência Municipal de Saúde, através da elaboração do Regimento próprio que será discutido e aprovado pela Plenária do Conselho Municipal de Saúde.\n§ 6º - O Poder Executivo Municipal repassará ao Conselho Municipal de Saúde de Itabuna - CMSI, os recursos necessários à realização da Conferência, de acordo com Lei Orçamentária Anual - LOA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA FINALIDADE\nArt. 3º - O Conselho Municipal de Saúde tem por finalidade atuar na formulação de estratégias e propostas da política municipal de saúde e no controle da sua execução, inclusive quanto aos seus aspectos econômicos e financeiros.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DIRETRIZES\nArt. 4º - As Resoluções do Conselho Municipal de Saúde serão obrigatoriamente homologadas pelo Secretário da Saúde, e publicadas na forma determinada pelo art. 107 da Lei Orgânica do Município de Itabuna, no prazo de até 10 (dez) dias.\nPrefeitura Municipal Av. Princesa Isabel, 678 - Centro Administrativo Municipal Firmino Alves - São Caetano CERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS COMPETÊNCIAS\nArt. 5º - Ao Conselho Municipal de Saúde compete:\nI - implementar a mobilização e articulação contínuas da sociedade, na defesa dos princípios constitucionais que fundamentam o Sistema Único de Saúde - SUS, para o efetivo controle social na saúde;\nII - discutir, elaborar e aprovar proposta de implementação das diretrizes aprovadas pelas Conferências de Saúde;\nIII - fiscalizar e acompanhar o desenvolvimento das ações e dos serviços de saúde, encaminhando as denúncias e os indícios de irregularidades aos órgãos competentes, conforme legislação vigente;\nIV - estabelecer critérios para a determinação de periodicidade das Conferências de Saúde, propor sua convocação, estruturar a comissão organizadora, submeter o respectivo regimento e programa ao Plenário do Conselho Municipal de Saúde, explicitando deveres e papéis dos Conselheiros nas Pré-Conferências e Conferências de Saúde;\nV - estimular a articulação e o intercâmbio entre o Conselho de Saúde e entidades governamentais, não-governamentais, privadas e movimentos sociais, visando à promoção da saúde;\nVI - estabelecer ações de informação, educação popular e comunicação em saúde e divulgar as funções e competências do Conselho Municipal de Saúde, seus trabalhos e decisões por todos os meios de comunicação, incluindo informações sobre as agendas, datas e local das reuniões;\nVII - formular, apoiar e promover a educação permanente para o controle social, constando, no conteúdo programático, os fundamentos teóricos da saúde, a situação epidemiológica, a organização do Sistema Único de Saúde - SUS, a situação real de funcionamento dos serviços do SUS, as atividades e competências do Conselho Municipal de Saúde, bem como a legislação do SUS, suas políticas de saúde, orçamento e financiamento;\nVIII - acompanhar a implementação das deliberações constantes do relatório das Plenárias do Conselho de Saúde;\nIX - atuar na formulação e no controle da execução da política de saúde, incluindo todos os seus aspectos, fiscalizando a sua aplicação nos setores públicos e privados;\nX - definir diretrizes para a elaboração dos planos de saúde e sobre eles deliberar, conforme as diversas situações epidemiológicas e a capacidade organizacional dos serviços;\nXI - contribuir com a elaboração, discutir e aprovar o Plano Municipal de Saúde, propor e promover a sua revisão periódica.\nXII - deliberar sobre os programas de saúde e aprovar projetos a serem encaminhados ao Poder Legislativo, de acordo com critérios definidores de qualidade e resolutividade, atualizando-os face ao processo de incorporação dos avanços científicos e tecnológicos, na área da saúde;\nXIII - estabelecer estratégias e procedimentos de acompanhamento da gestão do Sistema Único de Saúde - SUS, articulando-se com os demais colegiados como os de seguridade, meio ambiente, justiça, educação, trabalho, agricultura, idosos, criança, adolescente e outros;\nCERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\nXIV - estimular, apoiar e promover estudos e pesquisas sobre assuntos e temas na área de saúde pertinente ao desenvolvimento do Sistema Único de Saúde - SUS;\nXV - acompanhar as diretrizes e critérios operacionais relativos à localização e ao tipo de unidades prestadoras de serviços de saúde públicos e privados, no âmbito do Sistema Único de Saúde - SUS, tendo em vista o direito ao acesso universal às ações de promoção, proteção e recuperação da saúde em todos os níveis de complexidade dos serviços, sob a diretriz da hierarquização/regionalização da oferta e demanda de serviços, conforme o princípio da equidade;\nXVI - avaliar e deliberar sobre contratos e convênios, conforme as diretrizes do Plano Municipal de Saúde;\nXVII - propor critérios para programação e execução financeira e orçamentária do Fundo Municipal de Saúde - FMS/Itabuna, e acompanhar a movimentação e destinação dos recursos;\nXVIII - analisar, discutir e aprovar o relatório de gestão, com a prestação de contas e informações financeiras, repassadas em tempo hábil aos Conselheiros, acompanhado do devido assessoramento;\nXIX - fiscalizar e controlar gastos e deliberar sobre critérios de movimentação de recursos da saúde, incluindo o Fundo Municipal de Saúde - FMS/Itabuna, os próprios transferidos pelo Estado e União;\nXX - acompanhar a distribuição e execução de recursos financeiros de origem federal destinadas para o Município;\nXXI - as Comissões Técnicas poderão criar Grupos de Trabalho, se necessário, para discussão de temas específicos, e para a apresentação de sugestões destinadas à subsidiar decisões pertinentes aos respectivos temas ou áreas, visando melhorar o funcionamento do Conselho Municipal de Saúde e do Sistema Único de Saúde - SUS;\nXXII - aprovar, encaminhar e avaliar a política para os Recursos Humanos do Sistema Único de Saúde - SUS;\nXXIII - elaborar e aprovar o seu Regimento Interno e outras normas de funcionamento;\nXXIV - exercer outras atividades correlatas.\nXXV - incentivar e acompanhar a criação das Comissões Locais de Saúde, contribuindo e apoiando o funcionamento destas.\nXXVI - analisar quadrimestralmente a prestação de Contas do Fundo Municipal de Saúde - FMS/Itabuna, através da apresentação pelo gestor de relatório detalhado sobre a execução do Plano Municipal de Saúde e da Programação Anual, dados sobre o montante e a forma de aplicação dos recursos, as auditorias iniciadas e concluídas no período, assim como a produção e a oferta de serviços na rede própria, contratada e conveniada , de acordo com o art. 12, da Lei nº 8.689/93 e Lei Complementar nº 141 de 13/01/2012.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DA COMPOSIÇÃO\nArt. 6º - O Conselho Municipal de Saúde de Itabuna será composto por 24 (vinte e quatro) representantes, respeitando o disposto na Resolução nº 453/2012, do Conselho Nacional de Saúde - CNS, que determina a seguinte distribuição percentual:\nI - 25% (vinte e cinco por cento) de representação de governo (estadual e municipal), de prestadores de serviços públicos ou privados conveniados, ou sem fins lucrativos nas áreas de saúde;\nII - 25% (vinte e cinco por cento) de entidades de representação municipal dos trabalhadores na área da saúde;\nIII - 50% (cinquenta por cento) de entidades de representação municipal de usuários.\n§ 1º - Para efeitos da distribuição percentual consideram-se:\nI - representantes do Governo:\na) o Secretário de Saúde do Município de Itabuna;\nb) 01 (um) representante indicado pelo titular da Secretaria de Assistência Social;\nc) 01 (um) representante da 7ª DIRES;\nII - representantes de prestadores de serviços na área de saúde:\nCERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\na) 01 (um) representante dos prestadores de serviços de saúde filantrópicos;\nb) 01 (um) representante do Fórum da Comunidade Científica Público e Privado;\nc) 01 (um) representante do Hospital Público Municipal;\nIII - representantes de trabalhadores na área de saúde:\na) 03 (três) representantes de entidades congregadas em Sindicatos com atuação na área da saúde;\nb) 03 (três) representantes de Conselhos de Classe e demais Associações Profissionais da área da saúde;\nIV - representantes de usuários:\na) 01 (um) representante de Entidades de Patologias;\nb) 02 (dois) representantes de entidades congregadas em sindicatos de trabalhadores urbanos, exceto entidades da área de saúde;\nc) 01 (um) representante de entidades congregadas em sindicato de trabalhadores rurais, exceto entidades da área de saúde;\nd) 01 (um) representante e entidades de Pessoas com Deficiências;\ne) 01 (um) representante de entidades e Associações Patronais urbanas e rurais, exceto entidades patronais da área da saúde;\nf) 01 (um) representante de Entidades Religiosas;\ng) 01 (um) representante de entidades de Mulheres Organizadas na área de saúde;\nh) 01 (um) representante de sindicato de Aposentados ou Pensionistas;\ni) 01 (um) representante de movimento e organização de moradores;\nj) 01 (um) representante de movimento sociais e populares (negro e LGBT);\nl) 01 (um) representante de entidades de defesa do consumidor.\n§ 2º - Para cada titular corresponderá 01 (um) suplente representativo de cada entidade, ou instituição, obrigatoriamente do mesmo segmento.\n§ 3º - A representação dos usuários no Conselho Municipal de Saúde dar-se-á de forma paritária em relação ao conjunto dos demais segmentos, sendo resguardada a proporcionalidade entre os demais segmentos, nos termos da Resolução nº 453/2012, do Conselho Nacional de Saúde - CNS.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DA INDICAÇÃO E NOMEAÇÃO DE CONSELHEIROS\nArt. 7º - As entidades, em seus respectivos segmentos, escolherão seus representantes e respectivos suplentes, em assembléias de ampla e específica convocação, a serem regulamentadas pelo Conselho Municipal de Saúde, através de edital, devidamente publicado para este fim. Os representantes das entidades governamentais e da comunidade científica pública e privada serão indicados pelos seus respectivos dirigentes.\n§ 1º - O referido regulamento implica na criação de critérios de elegibilidade para as entidades participantes do processo eleitoral, em seus respectivos segmentos, garantindo a legitimidade do pleito e definindo as prerrogativas para o encaminhamento, juntamente com as respectivas atas e os nomes dos representantes eleitos, ao Secretário de Saúde, que os submeterá ao Chefe do Poder Executivo, para fins de nomeação. Em caso de empate na eleição em seu respectivo segmento será submetido à Plenária geral para eleição da representação.\n§ 2º - Somente serão aceitas inscrições de entidades estabelecidas no Município de Itabuna de acordo com a Lei Orgânica do Município de Itabuna.\n§ 3º - As entidades que pleitearem as respectivas vagas no Conselho Municipal de Saúde deverão apresentar no ato da inscrição, comprovação de estabelecimento no Município de Itabuna através do documento de CNPJ emitido pela Receita Federal, bem como ata de fundação/eleição e posse com registro em cartório da cidade de Itabuna, exceto representantes de entidades religiosas.\n§ 4º - As entidades sindicais deverão apresentar ainda registro sindical emitido pelo Ministério de Trabalho e Emprego - MTE através de carta sindical comprovando seu reconhecimento por este órgão público.\nCERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DOS CONSELHEIROS DE SAÚDE\nArt. 8º - Os Conselheiros titulares e seus respectivos suplentes serão nomeados por ato do Prefeito Municipal, para um mandato de 03 (três) anos, podendo ser reconduzidos por igual período, independentemente do mandato do Chefe do Poder Executivo.\nParágrafo único - Na hipótese do Prefeito não nomear os conselheiros indicado-eleitos, na forma estabelecida nesta lei, o fará o Presidente da Câmara, em igual prazo, através de ato.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Os Conselheiros de Saúde representarão as entidades, movimentos comunitários e órgãos governamentais com assento no Conselho Municipal de Saúde de Itabuna - CMSI.\n§ 1° - É vedada a acumulação de representações, observadas ainda, as restrições impostas nos parágrafos 8° e 10 deste artigo.\n§ 2° - Os Conselheiros de Saúde só poderão ser exonerados a pedido ou por decisão da maioria absoluta dos membros do Conselho, em processo regular disposto no Regimento Interno, com garantia de ampla defesa.\n§ 3° - Os membros do CMSI serão substituídos, caso faltem, sem motivo justificado, a três (3) reuniões consecutivas ou a seis (6) alternadas no prazo de doze (12) meses.\n§ 4° - Os Conselheiros de Saúde poderão ainda ser substituídos a qualquer tempo, mediante solicitação por requerimento expresso da entidade ou responsável pelo segmento que o Conselheiro representa.\n§ 5° - A solicitação de substituição de que trata o parágrafo anterior, será dirigida ao Conselho Municipal de Saúde e este encaminhará ao Prefeito Municipal via Secretaria Municipal de Saúde, para no prazo de três (3) dias proceder a nomeação do novo Conselheiro e de seu suplente, se for o caso.\n§ 6° - A substituição do Conselheiro titular não implica necessariamente a substituição do seu Suplente. Neste caso, o pedido deverá constar no requerimento de substituição\n§ 7° - Os Conselheiros não devem ter vínculo de dependência ou comunhão de interesses com qualquer um dos demais segmentos representados no Conselho, ressalvadas as hipóteses das representações sindicais.\n§ 8º - No caso de ocorrência de vagas no Conselho, o suplente, devidamente convocado, tomará posse e completará o mandato do titular, desde que devidamente confirmados pela instituição, a qual deverá indicar outro representante para assumir a suplência.\n§ 9º- A cada membro efetivo do CMSI corresponderá um Suplente, indicado junto com o titular, que o substituirá em suas faltas e impedimentos legais.\n§ 10 - O Suplente de Conselheiro presente as reuniões do Conselho, terá direito a voz e na ausência do titular, independentemente de convocações, terá direito a voto.\n§ 11 - O mandato de Conselheiro de Saúde será a título gratuito, considerado serviço relevante, gozando os Conselheiros das vantagens e prerrogativas de Lei.\n§ 12 - Os casos de vacância, licenciamento e substituição das representações das entidades com assento no CMSI e de seus titulares serão regulados no Regime Interno do Conselho.\n§ 13 - O Conselho Municipal de Saúde de Itabuna - CMSI, será instalado até quarenta e cinco (45) dias após a vigência desta Lei, na forma por ela regulada, quando ocorrerá a posse dos Conselheiros e a eleição da primeira Coordenação Executiva do Conselho para um mandato de três (03) anos.\n§ 14 - Nas investiduras subseqüentes, a eleição da Coordenação Executiva do CMSI e posse dos novos Conselheiros será regulamentada no Regimento Interno.\n§ 15 - Os direitos e deveres dos Conselheiros de Saúde serão regulados pelo Regimento Interno do Conselho.\n§ 16 - Os membros do Conselho Municipal de Saúde, quando no exercício de atividades específicas do Conselho, terão seus pontos ou frequências liberadas e abonadas, mediante declaração comprobatória.\nCERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\n§ 17 - Não serão permitidas participação dos Poderes Legislativo e Judiciário, e Ministério Público como conselheiros.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DA ESTRUTURA ORGÂNICA DO CONSELHO\nArt. 10 - O Conselho Municipal de Saúde tem a seguinte organização:\nI - Plenário;\nII - Coordenação Executiva;\nIII - Secretaria Executiva;\nIV - Comissões Técnicas;\nV - Grupos de Trabalho;\nVI - Comissão de Ética.\n§ 1º - A Comissão de Ética - inciso VI do art. 10 desta Lei terá caráter permanente, e tem como finalidade deliberar sobre questões disciplinares.\n§ 2º - As atribuições, composição, funcionamento e renovação dos membros da comissão de ética serão definidos no Regimento Interno desse colegiado.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - O Plenário do Conselho Municipal de Saúde é seu órgão deliberativo máximo e conclusivo, que se reunirá ordinariamente, extraordinariamente e em reunião especial, na forma como preceitua esta Lei.\n§ 1º - O Plenário do Conselho Municipal de Saúde de Itabuna - CMSI, será constituído pela totalidade dos representantes das entidades que o compõem.\n§ 2º- Integra o Plenário do CMSI com direito a voz, porém sem direito a voto, qualquer cidadão que, presente a reunião, esteja regularmente inscrito na forma regimental para fazer uso da palavra, ou para tal, convidado pelo Presidente do Conselho à solicitação de qualquer Conselheiro, ou entidade com assento no Conselho.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - As decisões do CMSI terão a forma de Resolução de caráter normativo ou de recomendação, aprovado pela maioria absoluta dos membros do Conselho, à exceção dos casos previstos nesta Lei, no Regimento Interno ou norma complementar, que exigem \"quorum\" especial.\n§ 1º - A homologação e publicação das Resoluções de que trata o art. 4º desta Lei, deverá ocorrer até 10 (dez) dias após o recebimento pelo Secretário de Saúde do Município da Resolução do Conselho, devidamente aprovada por sua Plenária.\n§ 2º - Decorrido o prazo do parágrafo anterior, sem a manifestação do Secretário de Saúde, considerar-se á, tacitamente homologada, a deliberação da Plenária do Conselho expressa na Resolução.\n§ 3º - As Resoluções do CMSI, bem como os temas tratados em Plenário, nas reuniões da Coordenação Executiva, Secretaria Executiva e Comissões Técnicas, deverão ser amplamente divulgadas.\n§ 4º - O Presidente do Conselho votará:\nI - Para exercer o voto de desempate;\nII - Nas votações que exigem \"quorum\" qualificado de dois terços (2\\3).\n§ 5º - O Presidente do Conselho Municipal de Saúde terá direito a voto de qualidade, bem como a prerrogativa de deliberar em casos de extrema urgência, ad referendum do Plenário, submetendo o seu ato para apreciação na reunião subseqüente.\nCERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\n§ 6º - Cada Conselheiro terá direito a um único voto nas sessões Plenárias do Conselho.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - Quando da abertura de qualquer reunião Plenária do CMSI, o Presidente designará dois (2) Conselheiros para respectivamente, exercerem as funções de Coordenador dos debates e Relator das matérias em discussão.\nParágrafo único - A tramitação das matérias colocadas à apreciação do Conselho será regulada no Regime Interno.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - Compete ao Plenário do Conselho, dentre outras atribuições, que lhe são deferidas no Regime Interno e na norma complementar:\nI - eleger trienalmente a Coordenação Executiva;\nII - escolher, na forma prevista nesta Lei, os membros das Comissões Técnicas por indicação da Coordenação Executiva;\nIII - aprovar, por maioria absoluta dos membros, o Regimento Interno e suas ulteriores alterações;\nIV - discutir e aprovar as propostas e sugestões das Comissões Técnicas;\nV - deliberar, por maioria absoluta dos seus membros, a respeito da exoneração do Conselheiro e\\ou destituição de membro da Coordenação Executiva;\nVI - deliberar, por maioria absoluta dos seus membros, a respeito de alteração, ampliação e redução na composição originária do Conselho;\nVIII - discutir e aprovar as matérias atinentes às suas atividades especificas;\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - A Coordenação Executiva terá a seguinte composição:\nI - Presidente;\nII- Vice Presidente;\nIII - Secretário Geral;\nIV - Secretário Adjunto.\n§ 1º - A referida Coordenação será eleita em reunião extraordinária do Conselho Municipal de Saúde, convocada para esse fim, sendo composta de 04 (quatro) Conselheiros, respeitada a paridade, dentre os membros do Plenário, para um período de 03 (três) anos, podendo haver 01 (uma) recondução.\n§ 2º - A formação de chapa deverá ocorrer em até 07 (sete) dias antes do referido pleito, e as inscrições devem se encerrar nas 24 (vinte e quatro) horas antecedentes ao horário estabelecido para a reunião, podendo se candidatar o Conselheiro que estiver regular em relação ao referido mandato no Conselho Municipal de Saúde.\n§ 3º - Em caso de vacância definitiva de qualquer um dos cargos da Coordenação Executiva no decorrer do mandato, será feita uma nova escolha para o cargo vacante, devendo o segmento correspondente que ocupava o cargo, num prazo máximo de 60 (sessenta) dias, indicar o representante substituto.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 - A Secretaria Executiva é a unidade de apoio administrativo e técnico ao Plenário e à Coordenação Executiva, e contará com:\nI - Coordenador;\nII - Corpo Técnico e Administrativo, integrado por Comissões Técnicas e pessoal administrativo.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## CAPÍTULO X DAS COMISSSÕES TÉCNICAS\nArt. 17 - As Comissões Técnicas do CMSI são órgãos de assessoramento e consulta do Plenário e da Coordenação Executiva, a quem estão diretamente vinculadas, competindo-lhe além de outras atribuições, emitir pareceres técnicos em matérias submetidas à apreciação do Conselho referentes às suas especialidades.\nCERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18 - Os membros das Comissões Técnicas do CMSI, serão escolhidos, na primeira reunião subsequente a eleição da Coordenação Executiva, pelo Plenário do Conselho, por maioria absoluta dos seus membros.\n§ 1º - Os assessores técnicos do Conselho, serão indicados ao Plenário pela Coordenação Executiva, através de lista tríplice para cada Comissão.\n§ 2º- As indicações de que trata o parágrafo anterior serão acompanhadas da anuência expressa dos indicados.\n§ 3º- Aplica- se à eleição das Comissões Técnicas do Conselho o disposto nesta Lei, para a eleição da Coordenação Executiva na primeira investidura.\n§ 4º - Cada Comissão Técnica será composta de três (3) membros recrutados entre profissionais de cada área, de reconhecida capacidade em sua especialização, sendo dois (2) deles filiados das entidades com assento no Conselho e um terceiro escolhido entre profissionais da respectiva área, residente no Município.\n§ 5º - As Comissões técnicas do CMSI reunir-se-ão isoladamente, podendo, porém, reunir-se em conjunto, sempre que tiver de apreciar matérias afetas a mais de duas (2) Comissões.\n§ 6º - Os Assessores Técnicos do Conselho, exercerão seus mandatos a titulo gratuito, gozando das mesmas prerrogativas e vantagens dos Conselheiros de saúde, por prestação de serviço relevante à comunidade.\n§ 7º- O mandato dos Assessores Técnicos do Conselho será de três (3) anos, sendo permitida a recondução por um período subseqüente.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19 - O Presidente do Conselho em caso de necessidade e urgência comprovada poderá solicitar parecer técnico de profissional ligado a área atinente a matéria objeto da consulta a titulo gratuito ou oneroso, dando-se prioridade aos profissionais filiados as entidades com assento no Conselho.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20 - O Conselho Municipal de Saúde de Itabuna terá as seguintes Comissões Técnicas:\nI - Comissão de Assuntos Jurídicos;\nII - Comissão de Assuntos Administrativo-financeiros e de Recursos Humanos;\nIII - Comissão de Comunicação;\nIV - Comissão para Assuntos de Saúde;\nV - Comissão de Assuntos Político-Social.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21 - As atribuições, competência e funcionamento das Comissões Técnicas serão definidos no Regimento Interno do Conselho.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## CAPÍTULO XI DAS REUNIÕES DO CONSELHO\nArt. 22 - O Conselho Municipal de Saúde de Itabuna terá sua sede instalada no espaço que lhe for reservado pela Administração Pública, quando de sua instalação.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23 - As reuniões do Conselho serão sempre realizadas em sua sede podendo, entretanto, ocorrer em outro local, excepcionalmente, por deliberação da maioria absoluta dos membros do CMSI, mediante solicitação de qualquer Conselheiro e/ou entidade com assento no Conselho.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24 - As reuniões referidas no artigo anterior são as seguintes:\nI - Ordinária;\nII - Extraordinária;\nIII - Especial.\n§ 1º - As reuniões ordinárias realizar-se-ão:\nCERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\nI - trienalmente, para renovação dos membros do Conselho, eleição e posse da nova diretoria.\nII - Na primeira sessão subseqüente a eleição da Coordenação Executiva para a escolha das Comissões Técnicas.\nIII - Anualmente, para apresentação:\na) do relatório da diretoria\nb) do balancete geral da tesouraria\nc) da prestação de contas da diretoria\nIV - Mensalmente, nos termos dispostos no Regimento Interno.\n§ 2º - As reuniões extraordinárias ocorrerão sempre que houver assunto de urgência e relevante interesse do Conselho, mediante convocação do presidente de \"ofício\" ou a requerimento de 1/3 dos Conselheiros.\n§ 3º - A convocação, de que trata o parágrafo anterior será feita por Edital e dela devera ser cientificado os Conselheiros de Saúde, caso a convocação não ocorra em reunião com no mínimo três (3) dias de antecedência, por oficio, ligação telefônica, fax, email, sem prejuízo da expedição do Edital.\n§ 4º - Nas reuniões extraordinárias serão dispensadas a leitura e aprovação da Ata da sessão anterior e o Expediente.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25 - As reuniões especiais são as realizadas fora da sede do Conselho, na forma estabelecida nesta Lei.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26 - Poderão ser realizadas no CMSI, reuniões solenes à requerimento de qualquer Conselheiro e/ou entidade e órgão publico com assento no Conselho, aprovado por maioria dos Conselheiros para fim de se prestar homenagem especiais ou comemorar datas cívicas ou de relevante significação para a comunidade.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27- As reuniões da Coordenação Executiva, das Comissões Técnicas do Conselho, serão realizadas sempre que houver necessidade a critério dos seus respectivos titulares.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28 - Qualquer reunião do CMSI será realizada com a presença de pelo menos um terço (1/3) de seus membros.\nParágrafo único- Se à hora aprazada para a reunião não se verificar o numero referido no \"caput\" deste artigo para instalação da Sessão, aguardar-se-á vinte (20) minutos pela formação de \"quorum\" e, se não ocorrer, o Conselho reunir-se-á com qualquer número de Conselheiros presentes, hipótese em que, não se exigirá os \"quoruns\" regimentais de deliberação para votação das matérias constantes da pauta da Ordem do Dia.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29 - As reuniões do CMSI terão duração de três (3) horas, com prorrogação por mais 30 (trinta) minutos.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30- As reuniões plenárias ordinárias e extraordinárias do Conselho, deverão ter ampla divulgação e amplo acesso assegurado ao público.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31 - O funcionamento das reuniões do CMSI, a ordem e disciplina dos trabalhos, discussão e votação das matérias serão reguladas no Regimento Interno.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "## CAPÍTULO XII DO PATRIMÔNIO DO CONSELHO\nArt. 32 - O Conselho Municipal de Saúde de Itabuna - CMSI, terá recursos próprios que lhe serão repassados pelo Fundo Municipal de Saúde, e patrimônio constituído de:\nI - dotações, legados e contribuições de qualquer espécie feitas ao Conselho;\nII - recursos repassados pelo Fundo Municipal de Saúde;\nIII - quaisquer outros rendimentos, inclusive os resultantes de campanhas para a arrecadação de fundos;\nCERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\nIV - bens móveis, equipamentos, utensílios e similares;\nV - bens imóveis adquiridos à qualquer título pelo Conselho ou direitos sobre imóveis;\nVI - títulos, ações e outros valores.\n§ 1º - A alienação dos bens imóveis e direitos sobre eles serão feitos por deliberação da Plenária do Conselho, pelo \"quorum\" de dois terços (2/3) de seus membros, com prévia autorização legislativa.\n§ 2º - Em caso de extinção, a Lei que extinguir o CMSI, determinará a integração do seu patrimônio ao do Município.\n§ 3º - A administração do patrimônio do Conselho e a aplicação dos seus recursos financeiros serão feitas por sua Coordenação Executiva, na forma descrita no Regimento Interno, respondendo os Coordenadores conjunta e solidariamente, pela má administração e inadequada aplicação dos recursos.\n§ 4º - A prestação de contas do CMSI será feita anualmente, na forma prevista nesta Lei, no Regimento Interno e nas normas complementares, através de seu tesoureiro, perante a Plenária do Conselho, que aprovará ou não, por deliberação da maioria de seus membros.\n§ 5º - Quando forem utilizados recursos públicos a prestação de contas será encaminhada ao Município ou ao órgão competente.\n§ 6º - A Coordenação do Conselho responderá conjuntamente pelo não cumprimento do disposto no parágrafo anterior.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "## CAPÍTULO XIII DA PROPOSTA ORÇAMENTÁRIA DO CONSELHO\nArt. 33 - Até o dia 30 de julho de cada exercício financeiro, o CMSI elaborará e aprovará a sua proposta orçamentária para o exercício financeiro subseqüente, por maioria absoluta de seus membros e a remeterá ao Executivo Municipal, para que seja integrada à proposta orçamentária do Município, e remetido à aprovação do Legislativo Municipal.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "## CAPÍTULO XIV DAS COMISSÕES LOCAIS DE SAÚDE\nArt. 34 - Vinculadas às unidades das redes de serviços de saúde (US), haverá Comissões Locais de Saúde - CLS, destinadas a possibilitar a participação e colaboração da comunidade no acompanhamento das unidades, com as seguintes atribuições:\nI - acompanhar as atividades da US, colaborando para seu bom funcionamento, discutindo seus problemas e propondo soluções;\nII - manter-se informada das condições de funcionamento da US, inclusive quanto aos serviços prestados, horário de funcionamento, turnos de trabalho, carga horária e escala de plantão;\nIII - divulgar para a comunidade, as condições de funcionamento da US e os serviços por esta prestados, orientando sobre sua importância e estimulando sua utilização;\nIV - despertar o interesse da comunidade, a fim de obter sua participação ativa e consciente para solução dos problemas de saúde na área de abrangência da US;\nV - recolher dos moradores das áreas de abrangência da US, sugestões, reivindicações, reclamações quanto aos problemas locais de saúde, qualidade e espécies dos serviços prestados pela Unidade, encaminhado-as para as autoridades competentes.\nParágrafo único - A organização e o funcionamento das Comissões Locais de Saúde serão disciplinados em Regimento Interno comum, aprovado pelo CMSI.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35 - A Comissão Local de Saúde será integrada por membros nomeados pelo Secretário de Saúde do Município de Itabuna, para um mandato de 03 (três) anos, permitida a recondução, sendo:\nI - 01 (um) representante de Secretaria Municipal de Saúde, indicado pelo Secretário de Saúde;\nII - 01 (um) representante dos trabalhadores do serviço, eleito pelo voto dos mesmos;\nCERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL\nIII - 02 (dois) representante eleitos pelo voto direto dos moradores das áreas de abrangência da US.\n§ 1º- Os membros referidos no inicio III, serão eleitos pelo voto secreto em eleição direta convocada pelo Secretario Municipal de Saúde e organizada pelas Associações de Moradores com atuação na área de abrangência da US observando os seguintes:\na) Poderão votar as pessoas maiores de 16 (dezesseis) anos, residentes na área de abrangência da US:\nb) Poderão candidatar-se pessoas maiores de 18 (dezoito) anos, residentes na área de abrangência da US, que não sejam servidores públicos federais, estaduais ou municipais do setor ou proprietários, acionistas, servidores ou empregados de entidades da US;\nc) Serão considerados eleitos os dois candidatos mais votados e suplentes, pela ordem de votação, sendo respectivamente, dois titulares e dois suplentes.\n§ 2º- O membro da CLS que, sem motivo justificado, faltar a três reuniões consecutivas, ou a seis intercaladas no período de um ano, perderá o mandato e será substituído pelo respectivo suplente.\n§ 3º - É expressamente vedado aos membros da CLS, obter ou tentar obter, junto a US, privilégios pessoais para si ou para terceiros e executar tarefas que sejam funções rotineiras dos servidores da Unidade.\n§ 4º - As funções de membros da CLS não são remuneradas, sendo seu exercício considerado relevantes serviços à prestação de saúde da população.\n§ 5º - O Presidente da CLS será eleito dentre seus membros na primeira reunião da Comissão.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36 - A Comissão Local de Saúde reunir-se-á na US, ordinariamente, uma vez por mês em dia e hora previamente designados e, extraordinariamente, convocada por seu Presidente ou a requerimento da maioria de seus membros, sempre que necessário.\n§ 1º - As reuniões de a CLS iniciar-se-ão com a presença da maioria absoluta de seus membros.\n§ 2º - A CLS decidirá por maioria de votos, presentes a maioria de seus membros, tendo cada um direito a um voto.\n§ 3º - O presidente terá voto comum e, em caso de empate, o de qualidade.\n§ 4º - A CLS poderá convocar o gerente da US para as reuniões que julgar necessária, caso este não seja representante dos trabalhadores no local.\n§ 5º - De cada reunião dos CLS será lavrada ata que, após aprovada, será assinada pelos membros presente à reunião.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "## CAPÍTULO XV DAS DISPOSIÇÕES FINAIS\nArt. 37 - A função de Conselheiro é de relevância pública, não remunerada, com garantia de dispensa do trabalho durante o período das reuniões, qualificações e ações específicas do Conselho Municipal de Saúde, sem prejuízo para o Conselheiro.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38 - A Secretaria Municipal de Saúde garantirá dotação orçamentária para o pleno funcionamento do Conselho Municipal de Saúde, sendo que este orçamento será gerenciado pelo próprio Conselho.\nParágrafo único - Caberá ao Fundo Municipal de Saúde - FMS/Itabuna, de acordo a dotação orçamentária prevista para este fim, prover os recursos necessários ao Conselho Municipal de Saúde, garantindo a autonomia deste colegiado conforme a sua natureza, em decorrência da relevância da sua competência e finalidade deste Regimento.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39 - O Plenário do Conselho Municipal de Saúde deverá adequar e aprovar o seu Regimento Interno no prazo de até 30 (trinta) dias, a contar da data da publicação desta Lei.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40 - Os casos omissos serão encaminhados ao Legislativo como proposta de modificação desta Lei.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41 - A Câmara Municipal de Itabuna sempre que estiver em tramitação, projeto de lei que diga respeito a área de atuação e competência do CMSI, remeterá ao mesmo, cópia do referido projeto a fim de que este se pronuncie analisando CERTIFICAÇÃO DIGITAL: Z6VR24ABXPRPMOOENO723G Esta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL e oferecendo sugestões, devendo ser estabelecido prazo de 7 (sete) dias a contar da data de recebimento do projeto para encaminhamento ao Conselho, e este enviará para a Câmara Municipal de Itabuna as considerações que achar pertinentes, no prazo de 07 (sete) dias.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42 - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43 - Ficam revogadas as disposições em contrário em especial àquelas constantes da Lei Municipal nº 1.749, de 28 de Agosto de 1997, ora alterada.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 18 de junho de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.233, de 18 de junho de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02231",
+   "short": "Lei 2231/2013",
+   "title": "Lei nº 2.231, de 14 de maio de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/17",
+   "first_law": "lei-2013-02231",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-05-17",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/17/lei_n_2.231_-_2013.pdf",
+     "sha256": "1cc4bca575f42a8ec226f15e08a39c1bdf5fe19ad75bed856716e234cb02e573",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.231, de 14 de maio de 2013 EMENTA:\nDispõe sobre denominação da Unidade Administrativa onde funciona a Assessoria de Comunicação Social do Poder Legislativo deste Município, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - A Câmara Municipal, por seus Vereadores e, consoante os termos desta Lei, denomina de \"Sala Jornalista Eduardo Silva da Anunciação\", a Unidade Administrativa onde funciona a Assessoria de Comunicação Social do Poder Legislativo deste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A sala anexa ao Plenário Vereador Raymundo de Oliveira Lima, da Câmara Municipal de Itabuna, destinada a acomodação de representantes da Imprensa, caracteriza-se como uma extensão da Unidade Administrativa onde funciona a Assessoria de Comunicação Social, devendo, portanto, a denominação definida no artigo primeiro desta Lei ser a ela destinada, ficando assim grafada: \"Anexo da Sala Jornalista Eduardo Silva da Anunciação\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Chefe do Poder Legislativo Municipal, observando as competências que lhes são imputadas em função do mandato, afixará placa nominativa, com as terminologias indicadas nos arts. 1º e 2º desta Lei, na Unidade Administrativa onde funciona a Assessoria de Comunicação Social deste Poder Legislativo e, do mesmo modo, na sala anexa ao Plenário Vereador Raymundo de Oliveira Lima, da Câmara Municipal de Itabuna, destinada a acomodação de representantes da Imprensa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação, devendo esta se processar nos termos do art. 107 da Lei Orgânica de Itabuna e por meio eletrônico através do site da Prefeitura Municipal de Itabuna.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 14 de maio de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.231, de 14 de maio de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02230",
+   "short": "Lei 2230/2013",
+   "title": "Lei nº 2.230, de 14 de maio de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/16",
+   "first_law": "lei-2013-02230",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-05-17",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/16/lei_n_2.230_-_2013.pdf",
+     "sha256": "725de8a8ea145e7b9c0d17694db5bbc36075e7d8bf24022d05f10c858dee6798",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.230, de 14 de maio de 2013 EMENTA:\nDispõe sobre divulgação de Precatórios devidos pelo Município e dá outras providências O PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Executivo Municipal obrigado a dar publicidade mensal, através do Diário Oficial da Cidade e página própria na Internet, da relação de processos que envolvem pagamento de precatórios, organizados, na forma da lei, pela ordem do pagamento.\nParágrafo único - A relação de nomes de pessoas ou empresas que têm precatórios a receber, deverá ser atualizada e divulgada mensalmente pelo Executivo Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 14 de maio de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.230, de 14 de maio de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02229",
+   "short": "Lei 2229/2013",
+   "title": "Lei nº 2.229, de 14 de maio de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/15",
+   "first_law": "lei-2013-02229",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-05-17",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/15/lei_n_2.229_-_2013.pdf",
+     "sha256": "26bc4909133dd9410c91410b7ba2fd1f5f6cba6944e4dbb456f4465ce90735c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I N.º 2.229, de 14 de maio de 2013 EMENTA: Autoriza o Poder Executivo Municipal firmar Acordo de Parcelamento/Reparcelamento De Dívida para com o Fundo de Garantia por tempo de Serviço - FGTS e, dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo autorizado a, em nome do MUNICÍPIO DE ITABUNA, firmar Acordo de Parcelamento/Reparcelamento com a Caixa Econômica Federal - CEF, relativo à dívida havida junto ao Fundo de Garantia por Tempo de Serviço - FGTS, abrangendo aquela originada dos Poderes Executivo e Legislativo Municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Efetivado o Acordo de Parcelamento/Reparcelamento de que trata o artigo antecedente, o Poder Executivo deverá iniciar o processo de individualização das Contas de FGTS dos Servidores Efetivos em até 03 (três) meses, a partir da data de publicação desta Lei.\nParágrafo único - Para cumprimento da norma do caput deste artigo, o Presidente da Câmara Municipal de Itabuna, no âmbito de sua competência, deverá no prazo de 60 (sessenta) dias, contados da data de publicação desta Lei, enviar ao Poder Executivo informações relativas à remuneração percebida por cada servidor efetivo da Casa Legislativa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para efeito da individualização das contas determinada pelo art. 2º, caput, desta Lei, deverá ser levantada a remuneração anual percebida pelos Servidores Efetivos dos Poderes Executivo e Legislativo, observando a data de suas admissões e ou opções, conforme cada caso.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Observada a competência dos meses a que se refere à parcela da dívida quitada para com o Fundo de Garantia por Tempo de Serviço, respeitado o direito dos agentes públicos efetivos que mantinham vínculo com os Poderes Executivo e Legislativo no respectivo período, bem como efetuados os depósitos nas contas daqueles servidores, os saldos financeiros remanescentes de cada parcela quitada deverá ser depositado, preferencialmente e na ordem abaixo, nas contas dos seguintes servidores municipais:\nI - aposentados que sejam, comprovadamente, portadores de deficiência ou de doenças graves definidas pela Organização Mundial de Saúde;\nII - aposentados;\nIII - que por sentença judicial transitado em julgado, obtiveram direito de depósito;\nIV - que já completaram mais de 50% (cinqüenta por cento) do tempo de serviço para efeito de aposentadoria.\nEsta edição encontra-se no site: www.itabuna.ba.io.org.br em servidor certificado ICP-BRASIL Itabuna CERTIFICAÇÃO DIGITAL: WQ829+LIZYGBJ8K1HEQABQ Leis\nParágrafo único - Para efeito do disposto no caput deste artigo, deverá ser observado sempre o ano e o mês de competência mais antigo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Para individualização das contas dos servidores efetivos, fica o Chefe do Poder Executivo autorizado a adotar todas as medidas necessárias visando a efetividade desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Trimestralmente, o Chefe do Poder Executivo enviará para a Câmara de Vereadores de Itabuna, demonstrativo do pagamento das três últimas parcelas e da individualização dos valores a elas correspondentes, nas contas dos servidores públicos efetivos, acompanhados dos documentos de quitação da parcela e da individualização do valor financeiro a ela correspondente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - O levantamento da remuneração dos servidores para efeito do Parcelamento/Reparcelamento a que alude esta Lei e a individualização das contas, será acompanhado por Comissão Mista designada e nomeada por ato próprio do Prefeito e do Presidente da Câmara, no âmbito de suas competências, sem prejuízo de integrar a comissão membros dos Sindicatos das Categorias Profissionais que representam os servidores e que detenha registro no Ministério do Trabalho e Emprego, desde que nesta hipótese haja manifestação formal dos representantes dessas instituições, no prazo de até 10 (dez) dias contados da publicação desta legislação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - O Poder Executivo Municipal, para garantia da avença, fica autorizado a vincular e utilizar cotas do Fundo de Participação dos Municípios - FPM, durante todo o prazo de vigência do ajuste.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Durante o prazo do Acordo de Parcelamento/Reparcelamento, o Poder Executivo Municipal, consignará, nos orçamentos anual e plurianual, dotações suficientes ao atendimento das prestações mensais oriundas do ajuste.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - Revogam-se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 14 de maio de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.229, de 14 de maio de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02226",
+   "short": "Lei 2226/2013",
+   "title": "Lei nº 2.226, de 19 de abril de 2013",
+   "url": "https://sapl.itabuna.ba.leg.br/norma/14",
+   "first_law": "lei-2013-02226",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-04-26",
+     "source_url": "https://sapl.itabuna.ba.leg.br/media/sapl/public/normajuridica/2013/14/lei_n.o_2.226_-_2013.pdf",
+     "sha256": "ca42f7776eb5ba5aef391556ac2d59f16b3d1de5bb8df74df7548ec817974499",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 2.226, de 19 de abril de 2013 EMENTA: Reconhece de Utilidade Pública a entidade que indica, e dá outras providências.\nO PREFEITO MUNICIPAL DE ITABUNA, faço saber que a Câmara de Vereadores aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - Fica reconhecida de Utilidade Pública, a Associação Itabunense de Atletismo, entidade fundada em 13 de maio de 2002, inscrita no Cadastro Nacional das Pessoas Jurídicas - CNPJ, sob o nº 07.143.719/0001-20, sediada nesta Cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Ficam revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL DE ITABUNA, em 19 de abril de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.226, de 19 de abril de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
